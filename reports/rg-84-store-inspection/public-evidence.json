@@ -1,0 +1,1771 @@
+{
+  "inspected_utc": "2026-11-29T07:22:43Z",
+  "scope": "anonymous public production; no submitted forms/orders/payments; staging separately labelled",
+  "sitemap_urls": [
+    "https://roungroun.com/",
+    "https://roungroun.com/terms-and-conditions/",
+    "https://roungroun.com/privacy-policy/",
+    "https://roungroun.com/refund-returns/",
+    "https://roungroun.com/shipping-policy/",
+    "https://roungroun.com/contact/",
+    "https://roungroun.com/about-roun-groun/",
+    "https://roungroun.com/shop/",
+    "https://roungroun.com/shop/",
+    "https://roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+    "https://roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+    "https://roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+    "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+    "https://roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+    "https://roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+    "https://roungroun.com/product-category/gym-tools-equipments/",
+    "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+    "https://roungroun.com/product-category/home-gym-essentials/"
+  ],
+  "pages": [
+    {
+      "requested": "https://roungroun.com/product-sitemap.xml",
+      "url": "https://roungroun.com/product-sitemap.xml",
+      "status": 200,
+      "title": null,
+      "headers": {
+        "x-robots-tag": "noindex",
+        "content-type": "text/xml; charset=UTF-8",
+        "cache-control": "no-cache, no-store, must-revalidate, max-age=0"
+      },
+      "canonical": [],
+      "robots": []
+    },
+    {
+      "requested": "https://roungroun.com/terms-and-conditions/",
+      "url": "https://roungroun.com/terms-and-conditions/",
+      "status": 200,
+      "title": "Terms & Conditions | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/terms-and-conditions/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/contact",
+      "url": "https://roungroun.com/contact/",
+      "status": 200,
+      "title": "Contact Roun Groun | Product Help & Order Support",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cache-control": "max-age=3600"
+      },
+      "canonical": [
+        "https://roungroun.com/contact/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/feedback/general-feedback-mk1/",
+      "url": "https://roungroun.com/my-account/?rgfs_return=https%3A%2F%2Froungroun.com%2Ffeedback%2Fgeneral-feedback-mk1%2F",
+      "status": 200,
+      "title": "My account » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+        "x-robots-tag": "noindex, nofollow"
+      },
+      "canonical": [],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/product_cat-sitemap.xml",
+      "url": "https://roungroun.com/product_cat-sitemap.xml",
+      "status": 200,
+      "title": null,
+      "headers": {
+        "x-robots-tag": "noindex",
+        "content-type": "text/xml; charset=UTF-8",
+        "cache-control": "no-cache, no-store, must-revalidate, max-age=0"
+      },
+      "canonical": [],
+      "robots": []
+    },
+    {
+      "requested": "https://roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+      "url": "https://roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+      "status": 200,
+      "title": "Liquid Chalk for Gym & Weightlifting, 50 ml | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "product_copy": " Home Gym Tools & Equipments Roun Groun Liquid Chalk, 50 ml Overview Technical details Contents & care Delivery & returns Reviews SMALL BOTTLE. BIG PLANS. Zoom Made for your next move. A closer look? Tap a photo to explore. YOUR NEXT REP STARTS HERE Roun Groun Liquid Chalk, 50 ml Magnesium carbonate grip for gymnastics & weightlifting. ₹ 489.00 50 ml · Bottle + carry clip Read or write a product review Check Pincode Roun Groun Liquid Chalk is a 50 ml magnesium carbonate grip formula for gymnastics, weightlifting and calisthenics. The compact bottle comes with a carry clip for your training bag. See specifications, materials & what’s included Magnesium carbonate formula 50 ml, ready to go Carry clip included In stock Roun Groun Liquid Chalk, 50 ml quantity Add to bag Ready? Buy now Secure checkout through the Roun Groun store Let’s get it to your doorstep. Check delivery availability and timing for your PIN code. Shipping in India Check your PIN code Returns & eligibility Policy applies Real humans Here to help Our commitment to transparency Liquid chalk specifications & product details Compare the bottle size, materials and formulation details before you buy. The complete specifications are shown below, without opening a tab or expanding a panel. Roun Groun Liquid Chalk, 50 ml — full specifications Specification Product information Brand Roun Groun Product type Liquid chalk Product code / SKU RG-LQC-801 Net quantity 50 ml Bottle length 11.5 cm Bottle width 5 cm Bottle depth 3.5 cm Listed item weight 80 g Bottle / case material ABS plastic Chalk component Refined magnesium carbonate (MgCO₃) Bonding agent listed Colophonium Other listed component Hydroxypropylcellulose Estimated servings 350; actual number depends on amount used In the package 1 bottle + carry clip / keychain Listed age range 15+ Country of origin India Dimensions, weight and estimated servings are taken from the current product information. Servings are an estimate, not a guaranteed dose count. Check the supplied bottle label for complete directions and warnings. ",
+      "schema": [
+        {
+          "@type": "Product",
+          "brand": {
+            "@type": "Brand",
+            "name": "Roun Groun"
+          },
+          "name": "Liquid Chalk for Gym &amp; Weightlifting, 50 ml | Roun Groun",
+          "description": "Roun Groun 50 ml liquid chalk for weightlifting, gymnastics and calisthenics. Magnesium carbonate grip formula in a compact bottle with a carry clip.",
+          "sku": "RG-LQC-801",
+          "category": "Gym Tools &amp; Equipments",
+          "mainEntityOfPage": {
+            "@id": "https://roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/#webpage"
+          },
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.08"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "3"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "12"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "489.00",
+            "priceCurrency": "INR",
+            "priceValidUntil": "2027-12-31",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "NewCondition",
+            "url": "https://roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+            "seller": {
+              "@type": "Organization",
+              "@id": "https://roungroun.com/",
+              "name": "ROUN GROUN",
+              "url": "https://roungroun.com",
+              "logo": "https://roungroun.com/wp-content/uploads/2026/11/cropped-Multicolour-Gradient-RG-Logo.webp"
+            }
+          },
+          "@id": "https://roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/#richSnippet"
+        }
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/product-category/home-gym-essentials/",
+      "url": "https://roungroun.com/product-category/home-gym-essentials/",
+      "status": 200,
+      "title": "Home Gym Essentials | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/product-category/home-gym-essentials/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/my-account/lost-password/",
+      "url": "https://roungroun.com/my-account/lost-password/",
+      "status": 200,
+      "title": "My account » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+        "x-robots-tag": "noindex"
+      },
+      "canonical": [],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/my-account/warranty-requests/",
+      "url": "https://roungroun.com/my-account/warranty-requests/",
+      "status": 200,
+      "title": "My account » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+        "x-robots-tag": "noindex, nofollow"
+      },
+      "canonical": [],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+      "url": "https://roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+      "status": 200,
+      "title": "Portable Butane Gas Camping Stove | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "product_copy": " Home Uncategorized Roun Groun Portable Butane Camping Stove Overview Technical details Contents & care Delivery & returns Reviews PACK LIGHT. COOK SOMETHING GOOD. Zoom Made for your next move. A closer look? Tap a photo to explore. TAKE THE KITCHEN OUTSIDE Roun Groun Portable Butane Camping Stove Adjustable flame. Built-in piezo ignition. Travel bag included. ₹ 3,299.00 Original price was: ₹3,299.00. ₹ 2,899.00 Current price is: ₹2,899.00. Choose your colour Read or write a product review Check Pincode A portable butane camping stove for outdoor cooking, with a stainless-steel case, adjustable flame and built-in piezo ignition. Supplied with a travel bag and manual. See specifications, materials & what’s included Adjustable flame Built-in piezo ignition Travel bag included Colours Choose an option KHAKI ARMY GREEN MATTE WHITE Clear Zoom Roun Groun Portable Butane Camping Stove quantity Add to bag Ready? Buy now Secure checkout through the Roun Groun store Let’s get it to your doorstep. Check delivery availability and timing for your PIN code. Shipping in India Check your PIN code Returns & eligibility Policy applies Real humans Here to help Our commitment to transparency Camping stove specifications & fuel requirements Check the folded dimensions, materials, fuel requirements and listed output in one place. Read the supplied manual to confirm fuel-can compatibility before use. Roun Groun Portable Butane Camping Stove — full specifications Specification Product information Brand Roun Groun Product type Portable butane camping stove Folded length 25 cm Folded width 8.3 cm Folded depth 11 cm Listed item weight 1,400 g Case material Stainless steel Bracket material Aluminium Gas tube material Copper Fuel type Butane Listed gas-can size 250 g; compatible camping-stove can required Listed maximum output 2,600 W Listed gas consumption 120 g/hour Ignition Built-in piezo ignition Available colours Khaki, Army Green, Matte White In the package 1 stove + travel bag + manual Listed age range 18+ Country of origin, as listed India & PRC Specifications are reproduced from the current product listing. Output and fuel consumption depend on operating conditions. Use the supplied manual to confirm the correct cartridge connection; can size alone does not establish compatibility. ",
+      "schema": [
+        {
+          "@type": "Product",
+          "brand": {
+            "@type": "Brand",
+            "name": "Roun Groun"
+          },
+          "name": "Portable Butane Gas Camping Stove | Roun Groun",
+          "description": "Portable butane camping stove with an adjustable flame, stainless-steel case and built-in piezo ignition. Includes a travel bag and manual.",
+          "category": "Camping and outdoor essentials",
+          "mainEntityOfPage": {
+            "@id": "https://roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/#webpage"
+          },
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "1.4"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "11"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "8.3"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "23"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "2899.00",
+            "priceValidUntil": "2027-12-31",
+            "priceCurrency": "INR",
+            "availability": "http://schema.org/InStock",
+            "seller": {
+              "@type": "Organization",
+              "@id": "https://roungroun.com/",
+              "name": "ROUN GROUN",
+              "url": "https://roungroun.com",
+              "logo": "https://roungroun.com/wp-content/uploads/2026/11/cropped-Multicolour-Gradient-RG-Logo.webp"
+            },
+            "url": "https://roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/"
+          },
+          "@id": "https://roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/#richSnippet"
+        }
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/product-category/gym-tools-equipments/",
+      "url": "https://roungroun.com/product-category/gym-tools-equipments/",
+      "status": 200,
+      "title": "Gym Tools & Training Equipment | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/product-category/gym-tools-equipments/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/sitemap_index.xml",
+      "url": "https://roungroun.com/sitemap_index.xml",
+      "status": 200,
+      "title": null,
+      "headers": {
+        "x-robots-tag": "noindex",
+        "content-type": "text/xml; charset=UTF-8",
+        "cache-control": "no-cache, no-store, must-revalidate, max-age=0"
+      },
+      "canonical": [],
+      "robots": []
+    },
+    {
+      "requested": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+      "url": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+      "status": 200,
+      "title": "Latex Resistance Bands Set of 5 for Home Gym | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "product_copy": " Home Gym Tools & Equipments Roun Groun Natural Latex Resistance Bands, Set of 5 Overview Technical details Contents & care Delivery & returns Reviews SMALL KIT. PLENTY OF POSSIBILITIES. Zoom Made for your next move. A closer look? Tap a photo to explore. MAKE ROOM FOR MOVEMENT Roun Groun Natural Latex Resistance Bands, Set of 5 Five resistance levels. One easy-to-pack set. ₹ 699.00 Set of 5 · Natural latex Read or write a product review Limited Period Offer !! Check Pincode Build your home workout around five levels of resistance. This Roun Groun natural latex resistance band set includes five compact bands for strength, mobility and controlled stretching. See specifications, materials & what’s included 5 resistance levels Natural latex Compact workout kit Colour Choose an option Pink/Red Beige/Black Clear Zoom Roun Groun Natural Latex Resistance Bands, Set of 5 quantity Add to bag Ready? Buy now Secure checkout through the Roun Groun store Let’s get it to your doorstep. Check delivery availability and timing for your PIN code. Shipping in India Check your PIN code Returns & eligibility Policy applies Real humans Here to help Our commitment to transparency Natural Latex Resistance Bands, Set of 5 — specifications The details below bring the product’s dimensions, materials and contents together in one visible place. Check them before choosing your gear. Roun Groun — complete product information Specification Product information Item Length 31.5 cm Item width 5 cm Item Thickness Incremental Item Weight 250 grams (Set) Material Natural Latex Tension 5 levels of tension Net quantity Set of 5 In the package 5 Bands Age Range 20+ Brand ROUN GROUN Country of origin INDIA Specifications are taken from the current product catalogue. Check the supplied product label and instructions for complete use and care information. ",
+      "schema": [
+        {
+          "@type": "Product",
+          "brand": {
+            "@type": "Brand",
+            "name": "Roun Groun"
+          },
+          "name": "Latex Resistance Bands Set of 5 for Home Gym | Roun Groun",
+          "description": "A set of five natural latex resistance bands for home strength work, mobility and controlled stretching, with five resistance levels.",
+          "category": "Home Gym Essentials",
+          "mainEntityOfPage": {
+            "@id": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/#webpage"
+          },
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.25"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "31"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "699.00",
+            "priceValidUntil": "2027-12-31",
+            "priceCurrency": "INR",
+            "availability": "http://schema.org/InStock",
+            "seller": {
+              "@type": "Organization",
+              "@id": "https://roungroun.com/",
+              "name": "ROUN GROUN",
+              "url": "https://roungroun.com",
+              "logo": "https://roungroun.com/wp-content/uploads/2026/11/cropped-Multicolour-Gradient-RG-Logo.webp"
+            },
+            "url": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/"
+          },
+          "@id": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/#richSnippet"
+        }
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/shipping-policy/",
+      "url": "https://roungroun.com/shipping-policy/",
+      "status": 200,
+      "title": "Shipping & Delivery Policy | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/shipping-policy/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/robots.txt",
+      "url": "https://roungroun.com/robots.txt",
+      "status": 200,
+      "title": null,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8"
+      },
+      "canonical": [],
+      "robots": [],
+      "text": "User-agent: *\nDisallow: /wp-content/uploads/wc-logs/\nDisallow: /wp-content/uploads/woocommerce_transient_files/\nDisallow: /wp-content/uploads/woocommerce_uploads/\nDisallow: /*?add-to-cart=\nDisallow: /*?*add-to-cart=\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://roungroun.com/sitemap_index.xml\n"
+    },
+    {
+      "requested": "https://roungroun.com/",
+      "url": "https://roungroun.com/",
+      "status": 200,
+      "title": "Roun Groun | Fitness, Outdoor & Everyday Gear",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+      "url": "https://roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+      "status": 200,
+      "title": "Titanium Safety Whistle for Hiking & Camping | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "product_copy": " Home Camping and outdoor essentials Roun Groun Titanium Safety Whistle with Reflective Lanyard Overview Technical details Contents & care Delivery & returns Reviews A SMALL ADDITION TO YOUR OUTDOOR KIT. Zoom Made for your next move. A closer look? Tap a photo to explore. KEEP YOUR SIGNAL CLOSE Roun Groun Titanium Safety Whistle with Reflective Lanyard Pea-less whistle. Reflective red lanyard. ₹ 679.00 Whistle + reflective lanyard Read or write a product review Check Pincode A compact titanium-alloy safety whistle for hiking, camping and sports. Its pea-less design comes with a reflective red lanyard for accessible carry. See specifications, materials & what’s included Titanium alloy Pea-less design Reflective red lanyard Out of stock Secure checkout through the Roun Groun store Let’s get it to your doorstep. Check delivery availability and timing for your PIN code. Shipping in India Check your PIN code Returns & eligibility Policy applies Real humans Here to help Our commitment to transparency Titanium Safety Whistle with Reflective Lanyard — specifications The details below bring the product’s dimensions, materials and contents together in one visible place. Check them before choosing your gear. Roun Groun — complete product information Specification Product information Brand Roun Groun Material Titanium alloy Design Pea-less, uni-tone Listed sound level 100 dB; measurement conditions not supplied Carry accessory Reflective red lanyard Package contents 1 whistle with lanyard The existing catalogue lists 100 dB. Test distance and measurement conditions are not supplied; actual audibility depends on the surroundings. ",
+      "schema": [
+        {
+          "@type": "Product",
+          "brand": {
+            "@type": "Brand",
+            "name": "Roun Groun"
+          },
+          "name": "Titanium Safety Whistle for Hiking &amp; Camping | Roun Groun",
+          "description": "A compact titanium-alloy safety whistle for hiking, camping and sports, with a pea-less design and reflective red lanyard for easy carry.",
+          "sku": "RG-SWT-141",
+          "category": "Camping and outdoor essentials",
+          "mainEntityOfPage": {
+            "@id": "https://roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/#webpage"
+          },
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.1"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "2"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "10"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "679.00",
+            "priceCurrency": "INR",
+            "priceValidUntil": "2027-12-31",
+            "availability": "https://schema.org/OutOfStock",
+            "itemCondition": "NewCondition",
+            "url": "https://roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+            "seller": {
+              "@type": "Organization",
+              "@id": "https://roungroun.com/",
+              "name": "ROUN GROUN",
+              "url": "https://roungroun.com",
+              "logo": "https://roungroun.com/wp-content/uploads/2026/11/cropped-Multicolour-Gradient-RG-Logo.webp"
+            }
+          },
+          "@id": "https://roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/#richSnippet"
+        }
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/product-category/uncategorized/",
+      "url": "https://roungroun.com/product-category/uncategorized/",
+      "status": 200,
+      "title": "Uncategorized » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [],
+      "robots": [
+        "follow, noindex"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/my-account/",
+      "url": "https://roungroun.com/my-account/",
+      "status": 200,
+      "title": "My account » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+      },
+      "canonical": [],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/my-account/edit-address/",
+      "url": "https://roungroun.com/my-account/edit-address/",
+      "status": 200,
+      "title": "My account » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+        "x-robots-tag": "noindex"
+      },
+      "canonical": [],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/contact/",
+      "url": "https://roungroun.com/contact/",
+      "status": 200,
+      "title": "Contact Roun Groun | Product Help & Order Support",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/contact/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/my-account/edit-account/",
+      "url": "https://roungroun.com/my-account/edit-account/",
+      "status": 200,
+      "title": "My account » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+        "x-robots-tag": "noindex"
+      },
+      "canonical": [],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/shop/?product_cat=gym-tools-equipments&min_price=400&max_price=1000",
+      "url": "https://roungroun.com/shop/?product_cat=gym-tools-equipments&min_price=400&max_price=1000",
+      "status": 200,
+      "title": "Shop Fitness, Outdoor & Everyday Gear | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/shop/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/refund-returns/",
+      "url": "https://roungroun.com/refund-returns/",
+      "status": 200,
+      "title": "Returns & Refund Policy | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/refund-returns/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/about-roun-groun/",
+      "url": "https://roungroun.com/about-roun-groun/",
+      "status": 200,
+      "title": "About Roun Groun | Fitness, Outdoors & Everyday Life",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/about-roun-groun/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/privacy-policy/",
+      "url": "https://roungroun.com/privacy-policy/",
+      "status": 200,
+      "title": "Privacy Policy | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/privacy-policy/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/about/",
+      "url": "https://roungroun.com/about-roun-groun/",
+      "status": 200,
+      "title": "About Roun Groun | Fitness, Outdoors & Everyday Life",
+      "headers": {
+        "cache-control": "max-age=3600",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/about-roun-groun/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://testarea.roungroun.com/robots.txt",
+      "url": "https://testarea.roungroun.com/robots.txt",
+      "status": 200,
+      "title": null,
+      "headers": {
+        "content-type": "text/plain",
+        "last-modified": "Thu, 26 Nov 2026 19:02:58 GMT"
+      },
+      "canonical": [],
+      "robots": [],
+      "text": "User-agent: *\nDisallow: /"
+    },
+    {
+      "requested": "https://roungroun.com/shop/?orderby=price",
+      "url": "https://roungroun.com/shop/?orderby=price",
+      "status": 200,
+      "title": "Shop Fitness, Outdoor & Everyday Gear | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/shop/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/refund_returns/",
+      "url": "https://roungroun.com/refund-returns/",
+      "status": 200,
+      "title": "Returns & Refund Policy | Roun Groun",
+      "headers": {
+        "cache-control": "max-age=3600",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/refund-returns/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+      "url": "https://roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+      "status": 200,
+      "title": "Gym Drop-Set Pin for Weight-Stack Machines | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/product/roun-groun-drop-set-pin-steel-construction/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "product_copy": " Home Gym Tools & Equipments Roun Groun Drop-Set Pin for Weight-Stack Machines Overview Technical details Contents & care Delivery & returns Reviews KEEP YOUR NEXT SET IN SIGHT. Zoom Made for your next move. A closer look? Tap a photo to explore. A LITTLE MORE FLOW FOR YOUR SESSION Roun Groun Drop-Set Pin for Weight-Stack Machines Choose your fit. Keep your setup clear. ₹ 1,099.00 1 pin · Choose diameter and colour Read or write a product review Check Pincode A steel-core drop-set pin for compatible open weight-stack machines. Choose the listed pin diameter and colour to suit your equipment before adding it to your workout kit. See specifications, materials & what’s included Steel-core pin Two diameter options Four colour choices SIZE Choose an option 7.8mm Diameter 9.5mm Diameter COLOUR Choose an option RED GREEN BLACK WHITE Clear Zoom Roun Groun Drop-Set Pin for Weight-Stack Machines quantity Add to bag Ready? Buy now Secure checkout through the Roun Groun store Let’s get it to your doorstep. Check delivery availability and timing for your PIN code. Shipping in India Check your PIN code Returns & eligibility Policy applies Real humans Here to help Our commitment to transparency Drop-Set Pin for Weight-Stack Machines — specifications The details below bring the product’s dimensions, materials and contents together in one visible place. Check them before choosing your gear. Roun Groun — complete product information Specification Product information Item Length 15.5 cm Item width 5 cm Casing size 22 mm Diameter Item Weight 70 grams Case material ABS plastic casing Pin material Steel Core pin Spring material Steel spring. Net quantity 1 count Maximum Pin Length 8.5 cm Assembly Required NO Age Range 18+ Brand ROUN GROUN Manufacturer ROUN GROUN IND Country of origin INDIA Available pin diameters 7.8 mm / 9.5 mm — select a compatible size The selectable sizes are 7.8 mm and 9.5 mm. One gallery filename refers to 9.8 mm; confirm the supplied variant and machine fit before use. A maximum load rating is not supplied in the current catalogue. ",
+      "schema": [
+        {
+          "@type": "Product",
+          "brand": {
+            "@type": "Brand",
+            "name": "Roun Groun"
+          },
+          "name": "Gym Drop-Set Pin for Weight-Stack Machines | Roun Groun",
+          "description": "A steel-core drop-set pin for compatible open weight-stack machines. Choose your pin diameter and colour, and check your machine's fit before ordering.",
+          "category": "Gym Tools &amp; Equipments",
+          "mainEntityOfPage": {
+            "@id": "https://roungroun.com/product/roun-groun-drop-set-pin-steel-construction/#webpage"
+          },
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.45"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "20"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "1099.00",
+            "priceValidUntil": "2027-12-31",
+            "priceCurrency": "INR",
+            "availability": "http://schema.org/InStock",
+            "seller": {
+              "@type": "Organization",
+              "@id": "https://roungroun.com/",
+              "name": "ROUN GROUN",
+              "url": "https://roungroun.com",
+              "logo": "https://roungroun.com/wp-content/uploads/2026/11/cropped-Multicolour-Gradient-RG-Logo.webp"
+            },
+            "url": "https://roungroun.com/product/roun-groun-drop-set-pin-steel-construction/"
+          },
+          "@id": "https://roungroun.com/product/roun-groun-drop-set-pin-steel-construction/#richSnippet"
+        }
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/shop/",
+      "url": "https://roungroun.com/shop/",
+      "status": 200,
+      "title": "Shop Fitness, Outdoor & Everyday Gear | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/shop/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/rg84-missing-page/",
+      "url": "https://roungroun.com/rg84-missing-page/",
+      "status": 404,
+      "title": "Page Not Found » ROUN GROUN",
+      "headers": {
+        "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [],
+      "robots": [
+        "follow, noindex"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/my-account/orders/",
+      "url": "https://roungroun.com/my-account/orders/",
+      "status": 200,
+      "title": "My account » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+        "x-robots-tag": "noindex"
+      },
+      "canonical": [],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/checkout/",
+      "url": "https://roungroun.com/checkout/",
+      "status": 200,
+      "title": "Checkout » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cache-control": "no-cache, must-revalidate, max-age=0, private"
+      },
+      "canonical": [],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+      "url": "https://roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+      "status": 200,
+      "title": "White PVC Beach & Shopping Tote Bag | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "product_copy": " Home Camping and outdoor essentials Roun Groun Semi-Transparent PVC Tote Bag, White Overview Technical details Contents & care Delivery & returns Reviews PACK A LITTLE MORE INTO YOUR DAY. Zoom Made for your next move. A closer look? Tap a photo to explore. BEACH DAYS. EVERYDAY PLANS. Roun Groun Semi-Transparent PVC Tote Bag, White Your semi-transparent carry-all for days out. ₹ 899.00 Original price was: ₹899.00. ₹ 549.00 Current price is: ₹549.00. White · 1 tote bag Read or write a product review Check Pincode A reusable semi-transparent PVC tote for beach days, shopping and everyday carry. The white Roun Groun tote has a button closure and easy-to-clean body. See specifications, materials & what’s included Reusable PVC body Button closure 20 cm handles In stock Roun Groun Semi-Transparent PVC Tote Bag, White quantity Add to bag Ready? Buy now Secure checkout through the Roun Groun store Let’s get it to your doorstep. Check delivery availability and timing for your PIN code. Shipping in India Check your PIN code Returns & eligibility Policy applies Real humans Here to help Our commitment to transparency Semi-Transparent PVC Tote Bag, White — specifications The details below bring the product’s dimensions, materials and contents together in one visible place. Check them before choosing your gear. Roun Groun — complete product information Specification Product information Bag Length 30 cm Bag Width 7 cm Bag Height 23.5 cm + Handle 20cm Bag Weight 500 grams Handle Length 20 cm Material PVC Plastic Transparency 20% Net quantity 1 count Assembly Required NO Age Range 10+ Brand ROUN GROUN Manufacturer ROUN GROUN IND Country of origin INDIA Specifications are taken from the current product catalogue. Check the supplied product label and instructions for complete use and care information. ",
+      "schema": [
+        {
+          "@type": "Product",
+          "brand": {
+            "@type": "Brand",
+            "name": "Roun Groun"
+          },
+          "name": "White PVC Beach &amp; Shopping Tote Bag | Roun Groun",
+          "description": "A white semi-transparent PVC tote for beach days, shopping and everyday carry. Reusable, easy to clean and finished with a button closure.",
+          "sku": "RG-Tote-122",
+          "category": "Camping and outdoor essentials",
+          "mainEntityOfPage": {
+            "@id": "https://roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/#webpage"
+          },
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.5"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "23.5"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "30"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "549.00",
+            "priceCurrency": "INR",
+            "priceValidUntil": "2027-12-31",
+            "availability": "https://schema.org/InStock",
+            "itemCondition": "NewCondition",
+            "url": "https://roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+            "seller": {
+              "@type": "Organization",
+              "@id": "https://roungroun.com/",
+              "name": "ROUN GROUN",
+              "url": "https://roungroun.com",
+              "logo": "https://roungroun.com/wp-content/uploads/2026/11/cropped-Multicolour-Gradient-RG-Logo.webp"
+            }
+          },
+          "additionalProperty": [
+            {
+              "@type": "PropertyValue",
+              "name": "colour",
+              "value": "White"
+            }
+          ],
+          "@id": "https://roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/#richSnippet"
+        }
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/page-sitemap.xml",
+      "url": "https://roungroun.com/page-sitemap.xml",
+      "status": 200,
+      "title": null,
+      "headers": {
+        "x-robots-tag": "noindex",
+        "content-type": "text/xml; charset=UTF-8",
+        "cache-control": "no-cache, no-store, must-revalidate, max-age=0"
+      },
+      "canonical": [],
+      "robots": []
+    },
+    {
+      "requested": "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+      "url": "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+      "status": 200,
+      "title": "Camping & Outdoor Essentials | Roun Groun",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [
+        "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/wishlist/",
+      "url": "https://roungroun.com/wishlist/",
+      "status": 200,
+      "title": "Wishlist » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+      },
+      "canonical": [],
+      "robots": [
+        "follow, noindex"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/cart/",
+      "url": "https://roungroun.com/cart/",
+      "status": 200,
+      "title": "Cart » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+      },
+      "canonical": [],
+      "robots": [
+        "noindex, follow"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/?s=bands&post_type=product",
+      "url": "https://roungroun.com/?s=bands&post_type=product",
+      "status": 200,
+      "title": "bands » ROUN GROUN",
+      "headers": {
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "canonical": [],
+      "robots": [
+        "follow, noindex"
+      ]
+    },
+    {
+      "requested": "https://roungroun.com/return-request/",
+      "url": "https://roungroun.com/return-request/",
+      "status": 200,
+      "title": "Return request » ROUN GROUN",
+      "guest_copy": " All orders YOUR ROUN GROUN · RETURNS Let’s make it right. Choose your products and quantities. We’ll check each product’s return eligibility before you confirm. 01 Choose items 02 Review & confirm 03 Request received A secure space for your order. Sign in to see your orders and start a verified request. Sign in to your account Need assistance? Past the return window, unsure about eligibility, or something else on your mind? Talk to customer care "
+    },
+    {
+      "requested": "https://roungroun.com/cancellation-request/",
+      "url": "https://roungroun.com/cancellation-request/",
+      "status": 200,
+      "title": "Cancellation request » ROUN GROUN",
+      "guest_copy": " All orders YOUR ROUN GROUN · CANCELLATIONS A change of plans. Choose the products you want to cancel. We’ll check dispatch before you confirm. 01 Choose items 02 Review & confirm 03 Request received A secure space for your order. Sign in to see your orders and start a verified request. Sign in to your account Need assistance? Past the return window, unsure about eligibility, or something else on your mind? Talk to customer care "
+    }
+  ],
+  "products": [
+    {
+      "id": 1197,
+      "name": "Roun Groun Portable Butane Camping Stove",
+      "permalink": "https://roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+      "prices": {
+        "price": "289900",
+        "regular_price": "329900",
+        "sale_price": "289900",
+        "price_range": null,
+        "currency_code": "INR",
+        "currency_symbol": "₹",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ".",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "₹",
+        "currency_suffix": ""
+      },
+      "is_in_stock": true,
+      "categories": [
+        {
+          "id": 20,
+          "name": "Camping and outdoor essentials",
+          "slug": "camping-outdoor-equipments-essentials",
+          "link": "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Colours",
+          "taxonomy": null,
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 0,
+              "name": "KHAKI",
+              "slug": "KHAKI"
+            },
+            {
+              "id": 0,
+              "name": "ARMY GREEN",
+              "slug": "ARMY GREEN"
+            },
+            {
+              "id": 0,
+              "name": "MATTE WHITE",
+              "slug": "MATTE WHITE"
+            }
+          ]
+        }
+      ],
+      "old_description_evidence": [
+        "<p>[ux_html]</p>\n<div style=\"background: #EFE9E1;border: 3px solid #D9CCC4;border-left: 4px solid #72383D;border-radius: 8px;padding: 20px;margin: 15px 0;max-width: 750px\">\n<div style=\"font-size: 19px;font-weight: bold;color: #72383d;line-height: 1.4;margin: 0 0 10px 0\">Buying in Bulk?</div>\n<div style=\"font-size: 14px;color: #4a404",
+        "</p>\n<p>[/col]</p>\n<p>[/row]</p>\n<h1 data-start=\"207\" data-end=\"254\"><strong data-start=\"209\" data-end=\"252\">Roun Groun Military-Grade Camping Stove</strong></h1>\n<p data-start=\"256\" data-end=\"589\">The <strong data-start=\"260\" data-end=\"288\">Roun Groun Camping Stove</strong> is a rugged, heavy-duty outdoor cooking solution designed with <strong data-start=\"352\" data-end=\"383\">military-grade construction</strong> for unmatched durability. Whether "
+      ]
+    },
+    {
+      "id": 1099,
+      "name": "Roun Groun Natural Latex Resistance Bands, Set of 5",
+      "permalink": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+      "prices": {
+        "price": "69900",
+        "regular_price": "69900",
+        "sale_price": "69900",
+        "price_range": null,
+        "currency_code": "INR",
+        "currency_symbol": "₹",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ".",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "₹",
+        "currency_suffix": ""
+      },
+      "is_in_stock": true,
+      "categories": [
+        {
+          "id": 43,
+          "name": "Home Gym Essentials",
+          "slug": "home-gym-essentials",
+          "link": "https://roungroun.com/product-category/home-gym-essentials/"
+        },
+        {
+          "id": 18,
+          "name": "Gym Tools &amp; Equipments",
+          "slug": "gym-tools-equipments",
+          "link": "https://roungroun.com/product-category/gym-tools-equipments/"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Colour",
+          "taxonomy": null,
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 0,
+              "name": "Pink/Red",
+              "slug": "Pink/Red"
+            },
+            {
+              "id": 0,
+              "name": "Beige/Black",
+              "slug": "Beige/Black"
+            }
+          ]
+        }
+      ],
+      "old_description_evidence": [
+        "<p>[ux_html]</p>\n<div style=\"background:#EFE9E1;border:3px solid #D9CCC4;border-left:4px solid #72383D;border-radius:8px;padding:20px;margin:15px 0;max-width:750px\">\n<div style=\"font-size:19px;font-weight:700;color:#72383D;line-height:1.4;margin:0 0 10px 0\">Buying in Bulk?</div>\n<div style=\"font-size:14px;color:#4A4040;line-height:1",
+        "ong><em>Please use caution while exercising and maintain your bands by applying a light coating of skin-friendly oil or petroleum jelly to keep them supple and safe. </em></strong></h4>\n<article class=\"text-token-text-primary w-full\" dir=\"auto\" data-testid=\"conversation-turn-76\" data-scroll-anchor=\"true\">\n<div class=\"text-base my-auto mx-auto py-5 [--thread-content-margin:--spacing(4)] @[37rem]:[--thread-content-margin:--spacing(6)] @[70rem]:[--t"
+      ]
+    },
+    {
+      "id": 1063,
+      "name": "Roun Groun Semi-Transparent PVC Tote Bag, White",
+      "permalink": "https://roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+      "prices": {
+        "price": "54900",
+        "regular_price": "89900",
+        "sale_price": "54900",
+        "price_range": null,
+        "currency_code": "INR",
+        "currency_symbol": "₹",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ".",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "₹",
+        "currency_suffix": ""
+      },
+      "is_in_stock": true,
+      "categories": [
+        {
+          "id": 20,
+          "name": "Camping and outdoor essentials",
+          "slug": "camping-outdoor-equipments-essentials",
+          "link": "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "Colour",
+          "taxonomy": null,
+          "has_variations": false,
+          "terms": [
+            {
+              "id": 0,
+              "name": "White",
+              "slug": "White"
+            }
+          ]
+        }
+      ],
+      "old_description_evidence": [
+        "&#8221;50&#8243; position_y=&#8221;50&#8243;]</p>\n<p>[/text_box]</p>\n<p>[/ux_banner]</p>\n<p>[/col]</p>\n<p>[/row]<br />\n[ux_html]</p>\n<div style=\"background:#EFE9E1;border:3px solid #D9CCC4;border-left:4px solid #72383D;border-radius:8px;padding:20px;margin:15px 0;max-width:750px\">\n<div style=\"font-size:19px;font-weight:700;color:#72383D;line-height:1.4;margin:0 0 10px 0\">Buying in Bulk?</div>\n<div style=\"font-size:14px;color:#4A4040;line-height:1",
+        " normal\">Durable PVC Clear Carry-All</span></strong> and a <strong><span style=\"font-weight: normal\">Theater &amp; Mall Approved Tote Bag</span></strong>—ideal for malls, shopping malls, theatres, stadiums, and as a <strong><span style=\"font-weight: normal\">Market bag</span></strong>.<br />\n<strong><span style=\"font-weight: normal\"><br />\n<strong>Secure &amp; Convenient:</strong></span></strong><br />\n– Equipped with a reliable <strong><span styl",
+        "e &amp; Convenient:</strong></span></strong><br />\n– Equipped with a reliable <strong><span style=\"font-weight: normal\">Sap button</span></strong> and <strong><span style=\"font-weight: normal\">Button lock</span></strong>, this minimalist, reusable <strong><span style=\"font-weight: normal\">PVC tote bag</span></strong> comes with Strong handle, making it the best choice as a <strong><span style=\"font-weight: normal\">Shopping bag</span></strong>, <s"
+      ]
+    },
+    {
+      "id": 1044,
+      "name": "Roun Groun Titanium Safety Whistle with Reflective Lanyard",
+      "permalink": "https://roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+      "prices": {
+        "price": "67900",
+        "regular_price": "67900",
+        "sale_price": "67900",
+        "price_range": null,
+        "currency_code": "INR",
+        "currency_symbol": "₹",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ".",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "₹",
+        "currency_suffix": ""
+      },
+      "is_in_stock": false,
+      "categories": [
+        {
+          "id": 20,
+          "name": "Camping and outdoor essentials",
+          "slug": "camping-outdoor-equipments-essentials",
+          "link": "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/"
+        }
+      ],
+      "attributes": [],
+      "old_description_evidence": [
+        "<p>[section]</p>\n<p>[ux_html]</p>\n<div style=\"background:#EFE9E1;border:3px solid #D9CCC4;border-left:4px solid #72383D;border-radius:8px;padding:20px;margin:15px 0;max-width:750px\">\n<div style=\"font-size:19px;font-weight:700;color:#72383D;line-height:1.4;margin:0 0 10px 0\">Buying in Bulk?</div>\n<div style=\"font-size:14px;color:#4A4040;line-height:1",
+        "g-term use without wear and tear</strong>.<br />\nIt’s also <strong data-start=\"1346\" data-end=\"1387\">hypoallergenic and safe for all users</strong>.</li>\n</ul>\n<p data-start=\"1392\" data-end=\"1448\"><strong data-start=\"1392\" data-end=\"1446\">4. Will the whistle jam or freeze in cold weather?</strong></p>\n<ul data-start=\"1449\" data-end=\"1594\">\n<li data-start=\"1449\" data-end=\"1594\">No, the <strong data-start=\"1459\" data-end=\"1477\">pea-less design</str"
+      ]
+    },
+    {
+      "id": 938,
+      "name": "Roun Groun Liquid Chalk, 50 ml",
+      "permalink": "https://roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+      "prices": {
+        "price": "48900",
+        "regular_price": "48900",
+        "sale_price": "48900",
+        "price_range": null,
+        "currency_code": "INR",
+        "currency_symbol": "₹",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ".",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "₹",
+        "currency_suffix": ""
+      },
+      "is_in_stock": true,
+      "categories": [
+        {
+          "id": 18,
+          "name": "Gym Tools &amp; Equipments",
+          "slug": "gym-tools-equipments",
+          "link": "https://roungroun.com/product-category/gym-tools-equipments/"
+        }
+      ],
+      "attributes": [],
+      "old_description_evidence": [
+        "<p>[ux_html]</p>\n<div style=\"background:#EFE9E1;border:3px solid #D9CCC4;border-left:4px solid #72383D;border-radius:8px;padding:20px;margin:15px 0;max-width:750px\">\n<div style=\"font-size:19px;font-weight:700;color:#72383D;line-height:1.4;margin:0 0 10px 0\">Buying in Bulk?</div>\n<div style=\"font-size:14px;color:#4A4040;line-height:1",
+        "ropylcellulose</strong> and <strong data-start=\"1685\" data-end=\"1700\">Colophonium</strong>, ensuring gentle application without skin irritation. It’s designed for all skin types, making it a great choice for gymnastics, weightlifting, and all kinds of sports.</p>\n<h3 data-start=\"1873\" data-end=\"1920\">How Does It Compare to Traditional Chalk?</h3>\n<p data-start=\"1921\" data-end=\"2182\">Unlike traditional chalk, <strong data-start=\"1947\" data-end=\"19"
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Roun Groun Drop-Set Pin for Weight-Stack Machines",
+      "permalink": "https://roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+      "prices": {
+        "price": "109900",
+        "regular_price": "109900",
+        "sale_price": "109900",
+        "price_range": null,
+        "currency_code": "INR",
+        "currency_symbol": "₹",
+        "currency_minor_unit": 2,
+        "currency_decimal_separator": ".",
+        "currency_thousand_separator": ",",
+        "currency_prefix": "₹",
+        "currency_suffix": ""
+      },
+      "is_in_stock": true,
+      "categories": [
+        {
+          "id": 18,
+          "name": "Gym Tools &amp; Equipments",
+          "slug": "gym-tools-equipments",
+          "link": "https://roungroun.com/product-category/gym-tools-equipments/"
+        }
+      ],
+      "attributes": [
+        {
+          "id": 0,
+          "name": "SIZE",
+          "taxonomy": null,
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 0,
+              "name": "7.8mm Diameter",
+              "slug": "7.8mm Diameter",
+              "default": true
+            },
+            {
+              "id": 0,
+              "name": "9.5mm Diameter",
+              "slug": "9.5mm Diameter",
+              "default": false
+            }
+          ]
+        },
+        {
+          "id": 0,
+          "name": "COLOUR",
+          "taxonomy": null,
+          "has_variations": true,
+          "terms": [
+            {
+              "id": 0,
+              "name": "RED",
+              "slug": "RED",
+              "default": true
+            },
+            {
+              "id": 0,
+              "name": "GREEN",
+              "slug": "GREEN",
+              "default": false
+            },
+            {
+              "id": 0,
+              "name": "BLACK",
+              "slug": "BLACK",
+              "default": false
+            },
+            {
+              "id": 0,
+              "name": "WHITE",
+              "slug": "WHITE",
+              "default": false
+            }
+          ]
+        }
+      ],
+      "old_description_evidence": [
+        "<p>[ux_html]</p>\n<div style=\"background:#EFE9E1;border:3px solid #D9CCC4;border-left:4px solid #72383D;border-radius:8px;padding:20px;margin:15px 0;max-width:750px\">\n<div style=\"font-size:19px;font-weight:700;color:#72383D;line-height:1.4;margin:0 0 10px 0\">Buying in Bulk?</div>\n<div style=\"font-size:14px;color:#4A4040;line-height:1",
+        "ision and intensity.</p>\n<p><strong>Q: Will this fit my equipment?</strong><br />\nA: Our Drop Set Pin is designed to be universally compatible with machines with open stack weights. 2 Different size options are available (7.8mm Diameter Pin &amp; 9.5mm Diameter pin). We recommend double-checking your equipment’s specifications for compatibility.</p>\n<p><strong>Q: Why should I use a Drop Set Pin instead of adjusting weights manually?</strong><br /"
+      ]
+    }
+  ],
+  "images": [
+    {
+      "pid": 1197,
+      "n": 0,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_Portable-Stove_Khaki_RG-CSB-101_Main-image.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 194168
+    },
+    {
+      "pid": 1197,
+      "n": 1,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_Portable-Stove_Khaki_RG-CSB-101_2.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 177416
+    },
+    {
+      "pid": 1197,
+      "n": 2,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_Portable-Stove_Khaki_RG-CSB-101_3.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 139522
+    },
+    {
+      "pid": 1197,
+      "n": 3,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_Portable-Stove_Khaki_RG-CSB-101_4.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 260518
+    },
+    {
+      "pid": 1197,
+      "n": 4,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_Portable-Stove_Khaki_RG-CSB-101_5.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 161062
+    },
+    {
+      "pid": 1197,
+      "n": 5,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_Portable-Stove_Khaki_RG-CSB-101_6.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 286014
+    },
+    {
+      "pid": 1197,
+      "n": 6,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_Portable-Stove_Khaki_RG-CSB-101_7.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 202024
+    },
+    {
+      "pid": 1099,
+      "n": 0,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Latex-Resistance-Bands_Beige-Black_RG-RES-102_Main-Image.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 81912
+    },
+    {
+      "pid": 1099,
+      "n": 1,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Latex-Resistance-Bands_Pink-Red_RG-RES-101_2.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 98926
+    },
+    {
+      "pid": 1099,
+      "n": 2,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Latex-Resistance-Bands_7.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 154140
+    },
+    {
+      "pid": 1099,
+      "n": 3,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Latex-Resistance-Bands_4.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 136370
+    },
+    {
+      "pid": 1099,
+      "n": 4,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Latex-Resistance-Bands_5.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 122170
+    },
+    {
+      "pid": 1099,
+      "n": 5,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Latex-Resistance-Bands_6.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 192048
+    },
+    {
+      "pid": 1099,
+      "n": 6,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Latex-Resistance-Bands_Beige-Black_RG-RES-102_2.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 114432
+    },
+    {
+      "pid": 1063,
+      "n": 0,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Tote-bag_White_RG-Tote-122_1T.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 34494
+    },
+    {
+      "pid": 1063,
+      "n": 1,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Tote-bag_White_RG-Tote-122_2.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 90524
+    },
+    {
+      "pid": 1063,
+      "n": 2,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Tote-bag_White_RG-Tote-122_4-scaled.webp",
+      "width": 2560,
+      "height": 2560,
+      "bytes": 103706
+    },
+    {
+      "pid": 1063,
+      "n": 3,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Tote-bag_White_RG-Tote-122_3.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 73242
+    },
+    {
+      "pid": 1063,
+      "n": 4,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Tote-bag_White_RG-Tote-122_5.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 91742
+    },
+    {
+      "pid": 1063,
+      "n": 5,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Tote-bag_White_RG-Tote-122_6.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 256104
+    },
+    {
+      "pid": 1063,
+      "n": 6,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Tote-bag_White_RG-Tote-122_7.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 53940
+    },
+    {
+      "pid": 1063,
+      "n": 7,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/RounGroun_Tote-bag_White_RG-Tote-122_8.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 162590
+    },
+    {
+      "pid": 1044,
+      "n": 0,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roun-Groun_Titanium-Whistle_RG-SWT-141_Main.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 66104
+    },
+    {
+      "pid": 1044,
+      "n": 1,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roun-Groun_Titanium-Whistle_RG-SWT-141_2.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 239912
+    },
+    {
+      "pid": 1044,
+      "n": 2,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roun-Groun_Titanium-Whistle_RG-SWT-141_3.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 94736
+    },
+    {
+      "pid": 1044,
+      "n": 3,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roun-Groun_Titanium-Whistle_RG-SWT-141_4.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 64174
+    },
+    {
+      "pid": 1044,
+      "n": 4,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roun-Groun_Titanium-Whistle_RG-SWT-141_6.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 173436
+    },
+    {
+      "pid": 1044,
+      "n": 5,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roun-Groun_Titanium-Whistle_RG-SWT-141_5.webp",
+      "width": 1500,
+      "height": 1500,
+      "bytes": 161362
+    },
+    {
+      "pid": 938,
+      "n": 0,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roun-Groun_Liquid-Chalk_50ml_RG-LQC-801_Main.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 101758
+    },
+    {
+      "pid": 938,
+      "n": 1,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_LiquidChalk_50ml_RG-LQC-801_2.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 111664
+    },
+    {
+      "pid": 938,
+      "n": 2,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_LiquidChalk_50ml_RG-LQC-801_4.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 75102
+    },
+    {
+      "pid": 938,
+      "n": 3,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_LiquidChalk_50ml_RG-LQC-801_3.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 140518
+    },
+    {
+      "pid": 938,
+      "n": 4,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_LiquidChalk_50ml_RG-LQC-801_5.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 165070
+    },
+    {
+      "pid": 938,
+      "n": 5,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_LiquidChalk_50ml_RG-LQC-801_6.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 91618
+    },
+    {
+      "pid": 938,
+      "n": 6,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_LiquidChalk_50ml_RG-LQC-801_7.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 99956
+    },
+    {
+      "pid": 938,
+      "n": 7,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/Roungroun_LiquidChalk_50ml_RG-LQC-801_8.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 384420
+    },
+    {
+      "pid": 77,
+      "n": 0,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/ROUNGROUN_DROP-SET-PIN_RED-COLOUR_TP.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 149328
+    },
+    {
+      "pid": 77,
+      "n": 1,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/ROUNGROUN_DROP-SET-PIN_RED-COLOUR_3.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 162828
+    },
+    {
+      "pid": 77,
+      "n": 2,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/ROUNGROUN_DROP-SET-PIN_RED-COLOUR_9.8.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 172328
+    },
+    {
+      "pid": 77,
+      "n": 3,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/ROUNGROUN_DROP-SET-PIN_RED-COLOUR_4.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 158228
+    },
+    {
+      "pid": 77,
+      "n": 4,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/ROUNGROUN_DROP-SET-PIN_RED-COLOUR_5.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 112010
+    },
+    {
+      "pid": 77,
+      "n": 5,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/ROUNGROUN_DROP-SET-PIN_RED-COLOUR_6.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 149560
+    },
+    {
+      "pid": 77,
+      "n": 6,
+      "url": "https://roungroun.com/wp-content/uploads/2025/09/ROUNGROUN_DROP-SET-PIN_RED-COLOUR_7.webp",
+      "width": 2000,
+      "height": 2000,
+      "bytes": 140854
+    }
+  ],
+  "published_pages": [
+    {
+      "id": 1518,
+      "slug": "return-request",
+      "link": "https://roungroun.com/return-request/",
+      "title": {
+        "rendered": "Return request"
+      }
+    },
+    {
+      "id": 1517,
+      "slug": "cancellation-request",
+      "link": "https://roungroun.com/cancellation-request/",
+      "title": {
+        "rendered": "Cancellation request"
+      }
+    },
+    {
+      "id": 1445,
+      "slug": "about",
+      "link": "https://roungroun.com/about/",
+      "title": {
+        "rendered": "About New"
+      }
+    },
+    {
+      "id": 520,
+      "slug": "shipping-policy",
+      "link": "https://roungroun.com/shipping-policy/",
+      "title": {
+        "rendered": "Shipping policy"
+      }
+    },
+    {
+      "id": 509,
+      "slug": "privacy-policy",
+      "link": "https://roungroun.com/privacy-policy/",
+      "title": {
+        "rendered": "Privacy Policy"
+      }
+    },
+    {
+      "id": 286,
+      "slug": "wishlist",
+      "link": "https://roungroun.com/wishlist/",
+      "title": {
+        "rendered": "Wishlist"
+      }
+    },
+    {
+      "id": 212,
+      "slug": "terms-and-conditions",
+      "link": "https://roungroun.com/terms-and-conditions/",
+      "title": {
+        "rendered": "Terms and Conditions"
+      }
+    },
+    {
+      "id": 10,
+      "slug": "refund-returns",
+      "link": "https://roungroun.com/refund-returns/",
+      "title": {
+        "rendered": "Refund and Returns Policy"
+      }
+    },
+    {
+      "id": 22,
+      "slug": "contact",
+      "link": "https://roungroun.com/contact/",
+      "title": {
+        "rendered": "Contact"
+      }
+    },
+    {
+      "id": 20,
+      "slug": "about-roun-groun",
+      "link": "https://roungroun.com/about-roun-groun/",
+      "title": {
+        "rendered": "About"
+      }
+    },
+    {
+      "id": 17,
+      "slug": "home",
+      "link": "https://roungroun.com/",
+      "title": {
+        "rendered": "Home"
+      }
+    },
+    {
+      "id": 9,
+      "slug": "my-account",
+      "link": "https://roungroun.com/my-account/",
+      "title": {
+        "rendered": "My account"
+      }
+    },
+    {
+      "id": 8,
+      "slug": "checkout",
+      "link": "https://roungroun.com/checkout/",
+      "title": {
+        "rendered": "Checkout"
+      }
+    },
+    {
+      "id": 7,
+      "slug": "cart",
+      "link": "https://roungroun.com/cart/",
+      "title": {
+        "rendered": "Cart"
+      }
+    },
+    {
+      "id": 6,
+      "slug": "shop",
+      "link": "https://roungroun.com/shop/",
+      "title": {
+        "rendered": "Shop"
+      }
+    }
+  ],
+  "browser_checks": {
+    "viewport_method": "native Chromium zoom, restored to 100%; no physical phone emulation",
+    "compact_shop": {
+      "innerWidth": 340,
+      "scrollWidth": 337,
+      "heading_font": "13px",
+      "heading_width": 134.5,
+      "before_after_filter_same_two_columns": true
+    },
+    "category_price_filter": {
+      "category": "gym-tools-equipments",
+      "min_price": 400,
+      "max_price": 1000,
+      "results": [
+        "Liquid Chalk, 50 ml",
+        "Natural Latex Resistance Bands, Set of 5"
+      ]
+    },
+    "price_desc_preserved_filter": true,
+    "mobile_sort_accessible_name": "missing in narrow AX state; present on desktop",
+    "stove_khaki": "Out of stock; Buy now disabled",
+    "stove_matte_white": "In stock; Buy now enabled",
+    "bands_pink_red": "selectable; In stock",
+    "pin_lookup": {
+      "pincode": "560001",
+      "message": "Estimated delivery by Dec 01, 2026 !"
+    },
+    "search_bands": "1 result; quick look opens",
+    "search_no_match": "0 results; No products found; Clear search available",
+    "no_cart_or_checkout_submission": true
+  }
+}
