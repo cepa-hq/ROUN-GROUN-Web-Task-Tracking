@@ -2,7 +2,7 @@
 
 Date: 30 November 2026 (India). Tracking issue: https://github.com/cepa-hq/ROUN-GROUN-Web-Task-Tracking/issues/86
 
-**Checkpoint: 17 of 18 requested corrections implemented on https://testarea.roungroun.com only. Item 17 (Rank Math organization logo) is pending a manual setting save. Production is untouched.** No WordPress plugins were installed or activated. Source edits were made through WordPress's native plugin editor and read back through the connector. Product Studio is now 1.3.5.
+**Complete on staging: all 18 requested corrections are implemented and verified on https://testarea.roungroun.com only. The owner saved the bright Rank Math organization logo, completing item 17. Production is untouched; staging review and later publication remain separate.** No WordPress plugins were installed or activated. Source edits were made through WordPress's native plugin editor and read back through the connector. Product Studio is now 1.3.5.
 
 ## Requested changes and outcome
 
@@ -24,7 +24,7 @@ Date: 30 November 2026 (India). Tracking issue: https://github.com/cepa-hq/ROUN-
 | 14 | Stove removed from Uncategorized, retained in Camping. Future Woo saves and direct product-category assignments remove only redundant Uncategorized when another category exists. A sole Uncategorized assignment is retained. |
 | 15 | Removed duplicate Returns title above the existing main heading. Policy/journey retained. |
 | 16 | Cancellation assistance now concerns cancellation, dispatch and shipped orders. Return-page assistance unchanged. |
-| 17 | **Pending:** WordPress site/browser/Apple icon already uses approved bright attachment 1656. Rank Math organization logo still uses older 1532. Dedicated logo setter returned INVALID_ARGUMENT twice. Automated admin navigation was rejected as an invalid URL; no navigation workaround or bulk SEO-setting replacement was attempted. |
+| 17 | **Verified:** Owner saved approved bright attachment 1656 through staging admin. Rank Math Organization.logo now matches the bright browser/Apple icon family. Public homepage and all six product schemas serve the new PNG. A before/after settings comparison shows only knowledgegraph_logo changed. |
 | 18 | Shop remains once in the product archive sitemap. Only its duplicate page entry is filtered out; other pages/products remain included. Rank Math sitemap cache cleared and public XML verified. |
 
 ## Exact source scope
@@ -43,14 +43,14 @@ Backups of these five files are under `before/plugins/`. Header, checkout, payme
 
 - PHP 8.2.35 parsed all five edited PHP files. WordPress native editor accepted each change; connector readback verified deployed source.
 - 22 isolated regression checks passed: description generation and future edits, idempotence, disabled-product preservation, category guards, unit conversion, package/item distinction, omission of unknown weight when no value is supplied, untouched offers, and sitemap scope. Fixture stubs are not a full WordPress test environment.
-- 49 public HTTP/data checks: **43 passed; six failures all identify the pending old organization logo**. All 21 requested URLs returned HTTP 200. All six Store API descriptions are clean HTML; product measurements match written data; Shop occurs once across page/product XML sitemaps; staging `Disallow: /` remains in force.
+- 49 public HTTP/data checks: **49 passed; no failures**. All 21 requested URLs returned HTTP 200. All six Store API descriptions are clean HTML; product measurements match written data; Shop occurs once across page/product XML sitemaps; staging `Disallow: /` remains in force.
 - Real browser: filtered Shop initially showed two products; Explore all products restored all six. Read back band specification/contents, cancellation assistance, single Returns title and correct support email.
 - Fresh native product reads confirm name, slug, publication status, price, regular/sale price, stock quantity/status, attributes, variation IDs and short description unchanged for all six products. All three page-content writes match intended replacements exactly.
 - No checkout, payment, order, refund or survey was submitted. No new end-to-end purchase test or three-device layout certification is claimed; no layout code changed.
 
-## Remaining step
+## Completed logo verification
 
-On staging, set Rank Math → Titles & Meta → Local SEO → Logo to the existing bright 512 px PNG attachment **1656** (the approved 115% bright master crop), save, and verify that Organization.logo in public JSON-LD matches the browser/Apple bright family. Do not enable Local SEO merely to change identity/logo. Do not replace all Rank Math options with a partial object: the native REST updateSettings handler replaces an entire settings group. The dedicated PATCH-style connector is preferred if its error is resolved.
+The owner selected existing bright 512 px PNG attachment **1656** and saved through the native staging admin. Readback confirmed the saved attachment/URL, public Organization.logo uses it on the homepage and all six product pages, and browser/Apple icons use the same bright master family. The settings comparison shows no unrelated SEO settings changed. See `logo-setting-verification.json` for the exact before/after setting and public homepage/icon observations. Earlier dedicated connector errors were resolved by the owner's manual save; no browser-policy workaround, wholesale settings replacement or Local SEO module activation was used.
 
 Google's live search display cannot change until the approved correction is published to production and Google recrawls it; no timing/display guarantee is made. Production publication remains a separate user decision after staging review.
 
