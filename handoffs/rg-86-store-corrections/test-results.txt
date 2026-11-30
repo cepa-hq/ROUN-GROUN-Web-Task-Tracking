@@ -1,0 +1,28 @@
+PHP 8.2.35 parsed 5 files
+{
+    "passed": 22,
+    "tests": [
+        "native description removes old builder source",
+        "native description includes written specification",
+        "save removes only redundant Uncategorized",
+        "price and stock untouched",
+        "repeat save is idempotent",
+        "future Studio change reaches public native description",
+        "Studio-disabled native content preserved",
+        "sole Uncategorized retained",
+        "no category assignment invented",
+        "named categories retained",
+        "multiple named categories retained",
+        "direct taxonomy edit removes only redundant category",
+        "other taxonomies untouched",
+        "grams and dimensions normalized",
+        "package weight does not masquerade as item weight",
+        "whistle diameter converted and unknown weight omitted",
+        "owner-confirmed approximate weight normalized",
+        "schema follows written data and omits unknown dimensions",
+        "offers left intact",
+        "duplicate shop page omitted",
+        "shop archive retained",
+        "product sitemap entries retained"
+    ]
+}
