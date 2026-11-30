@@ -1,0 +1,202 @@
+{
+  "results": [
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/shop/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/shop/?product_cat=gym-tools-equipments&min_price=400&max_price=1000",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/terms-and-conditions/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/privacy-policy/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/refund-returns/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/contact/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/cancellation-request/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/return-request/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/product-category/uncategorized/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/page-sitemap.xml",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/product-sitemap.xml",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/sitemap_index.xml",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/robots.txt",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/wp-json/wc/store/v1/products?per_page=100",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+      "pass": true
+    },
+    {
+      "name": "HTTP200 https://testarea.roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+      "pass": true
+    },
+    {
+      "name": "Shop appears once across page/product sitemaps",
+      "pass": true
+    },
+    {
+      "name": "/terms-and-conditions/ correct support email",
+      "pass": true
+    },
+    {
+      "name": "/privacy-policy/ correct support email",
+      "pass": true
+    },
+    {
+      "name": "/refund-returns/ correct support email",
+      "pass": true
+    },
+    {
+      "name": "No unencrypted wording",
+      "pass": true
+    },
+    {
+      "name": "Terms distinguish Razorpay card handling",
+      "pass": true
+    },
+    {
+      "name": "Cancellation help contextual",
+      "pass": true
+    },
+    {
+      "name": "Staging robots protection retained",
+      "pass": true
+    },
+    {
+      "name": "77 structured measurements match written",
+      "pass": true
+    },
+    {
+      "name": "77 bright organization logo",
+      "pass": false
+    },
+    {
+      "name": "938 structured measurements match written",
+      "pass": true
+    },
+    {
+      "name": "938 bright organization logo",
+      "pass": false
+    },
+    {
+      "name": "1044 structured measurements match written",
+      "pass": true
+    },
+    {
+      "name": "1044 bright organization logo",
+      "pass": false
+    },
+    {
+      "name": "Whistle owner-confirmed approximate weight in written data",
+      "pass": true
+    },
+    {
+      "name": "1063 structured measurements match written",
+      "pass": true
+    },
+    {
+      "name": "1063 bright organization logo",
+      "pass": false
+    },
+    {
+      "name": "1099 structured measurements match written",
+      "pass": true
+    },
+    {
+      "name": "1099 bright organization logo",
+      "pass": false
+    },
+    {
+      "name": "1197 structured measurements match written",
+      "pass": true
+    },
+    {
+      "name": "1197 bright organization logo",
+      "pass": false
+    },
+    {
+      "name": "Stove no Uncategorized breadcrumb",
+      "pass": true
+    },
+    {
+      "name": "1197 native public description portable",
+      "pass": true
+    },
+    {
+      "name": "1099 native public description portable",
+      "pass": true
+    },
+    {
+      "name": "1063 native public description portable",
+      "pass": true
+    },
+    {
+      "name": "1044 native public description portable",
+      "pass": true
+    },
+    {
+      "name": "938 native public description portable",
+      "pass": true
+    },
+    {
+      "name": "77 native public description portable",
+      "pass": true
+    }
+  ],
+  "passed": 43,
+  "total": 49
+}
