@@ -1,0 +1,48 @@
+{
+  "settings_changes": {
+    "knowledgegraph_logo": {
+      "before": {
+        "id": 1532,
+        "url": "https://testarea.roungroun.com/wp-content/uploads/2026/11/cropped-Multicolour-Gradient-RG-Logo.webp"
+      },
+      "after": {
+        "id": 1656,
+        "url": "https://testarea.roungroun.com/wp-content/uploads/2026/11/cropped-roun-groun-rg-favicon-115-master.png"
+      }
+    }
+  },
+  "saved_by": "Owner via native staging admin",
+  "verified_on": "2026-11-30",
+  "staging_only": true,
+  "public_homepage": {
+    "url": "https://testarea.roungroun.com/",
+    "http_status": "200",
+    "organization_logo": {
+      "@type": "ImageObject",
+      "@id": "https://testarea.roungroun.com/#logo",
+      "url": "https://testarea.roungroun.com/wp-content/uploads/2026/11/cropped-roun-groun-rg-favicon-115-master.png",
+      "contentUrl": "https://testarea.roungroun.com/wp-content/uploads/2026/11/cropped-roun-groun-rg-favicon-115-master.png",
+      "caption": "ROUN GROUN",
+      "inLanguage": "en-US",
+      "width": "512",
+      "height": "512"
+    },
+    "icons": [
+      {
+        "rel": "icon",
+        "href": "https://testarea.roungroun.com/wp-content/uploads/2026/11/cropped-roun-groun-rg-favicon-115-master-32x32.png",
+        "sizes": "32x32"
+      },
+      {
+        "rel": "icon",
+        "href": "https://testarea.roungroun.com/wp-content/uploads/2026/11/cropped-roun-groun-rg-favicon-115-master-192x192.png",
+        "sizes": "192x192"
+      },
+      {
+        "rel": "apple-touch-icon",
+        "href": "https://testarea.roungroun.com/wp-content/uploads/2026/11/cropped-roun-groun-rg-favicon-115-master-180x180.png"
+      }
+    ]
+  },
+  "homepage_and_icons_match_bright_family": true
+}
