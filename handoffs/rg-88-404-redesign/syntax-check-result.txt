@@ -1,0 +1,4 @@
+PHP8.2.35 token_get_all TOKEN_PARSE passed the planned full source before native editor save.
+Native WordPress editor reported: File edited successfully.
+Post-save connector source equals planned source exactly.
+Non404 PHP branch prefix and suffix remain byte-identical.
