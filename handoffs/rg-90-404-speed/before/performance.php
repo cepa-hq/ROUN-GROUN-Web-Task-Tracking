@@ -1,0 +1,237 @@
+<?php
+/**
+ * Plugin Name: Roun Groun Performance
+ * Description: Reversible font repairs, context-aware asset loading and identical-byte footer asset delivery. RG-19 / RG-41. Lightweight, validated customer journey tracking (RG-45).
+ * Version: 1.2.3
+ * Requires PHP: 7.4
+ * Author: Roun Groun
+ * License: GPL-2.0-or-later
+ */
+defined('ABSPATH') || exit;
+
+final class RG_Performance {
+    const VERSION = '1.2.3';
+    const HERO_ATTACHMENT = 1523;
+
+    public static function boot() {
+        add_filter('option_kirki_downloaded_font_files', array(__CLASS__, 'font_paths'));
+        add_action('wp_enqueue_scripts', array(__CLASS__, 'unused_search'), PHP_INT_MAX);
+        add_action('admin_post_rgperf_checks', array(__CLASS__, 'checks'));
+        add_filter('do_shortcode_tag', array(__CLASS__, 'faststart_hero'), 20, 2);
+        add_action('wp_enqueue_scripts', array(__CLASS__, 'trim_presentations'), 21000);
+        add_action('wp_print_styles', array(__CLASS__, 'trim_presentations'), 2);
+        add_action('wp_print_footer_scripts', array(__CLASS__, 'trim_presentations'), 2);
+        add_filter('render_block_core/html', array(__CLASS__, 'footer_assets'), 50, 2);
+    }
+
+    /**
+     * RG-19: original MP4 moov index was AFTER 9.3 MB mdat. PSI fetched
+     * overlapping ranges (~17.25 MiB combined). ffmpeg -map 0 -c copy
+     * -movflags +faststart moves the index to the start, WITHOUT re-encoding.
+     * Encoded video AND audio stream SHA256 hashes match the original exactly.
+     * Keep autoplay, controls, sound, duration, quality and every animation.
+     * Only replace this exact known source inside the Home Studio shortcode.
+     * Future different media, missing attachment, admin and other pages pass
+     * through. Original attachment/settings are untouched; deactivate to undo.
+     * Attachment ID belongs to staging: validate mapping before any migration.
+     */
+    public static function faststart_hero($html, $tag) {
+        if ($tag !== 'roun_groun_home' || is_admin() || !class_exists('WP_HTML_Tag_Processor')) return $html;
+        $file = get_attached_file(self::HERO_ATTACHMENT);
+        $url = wp_get_attachment_url(self::HERO_ATTACHMENT);
+        if (!$url || !$file || !is_readable($file) || filesize($file) !== 9356360 || basename($file) !== 'roun-groun-hero-faststart.mp4') return $html;
+        $processor = new WP_HTML_Tag_Processor($html);
+        while ($processor->next_tag('SOURCE')) {
+            $src = $processor->get_attribute('src');
+            if (!is_string($src)) continue;
+            $host = wp_parse_url($src, PHP_URL_HOST);
+            if ($host && $host !== wp_parse_url(home_url('/'), PHP_URL_HOST)) continue;
+            if (wp_parse_url($src, PHP_URL_PATH) !== '/wp-content/uploads/2025/09/RounGroun_Landing-page_Hero-Banner-video_1-1.mp4') continue;
+            $processor->set_attribute('src', $url);
+        }
+        return $processor->get_updated_html();
+    }
+
+    /**
+     * RG-19 incident: a staging migration left old absolute filesystem paths in
+     * Kirki's font map. Its downloader replaces CURRENT WP_CONTENT_DIR with a
+     * public URL, so an OLD root survives and becomes a browser URL. Google PSI
+     * downloaded ~176.5 KiB of HTML for the Latin font, not a valid WOFF2.
+     * Repair only readable, existing local font files, in memory. Never change
+     * stored options, font family/weight, remote origins or vendor source.
+     * Deactivating this plugin immediately restores the unfiltered option.
+     */
+    public static function font_paths($files) {
+        if (!is_array($files)) return $files;
+        foreach ($files as $remote => $old) {
+            if (!is_string($old) || !preg_match('~/wp-content/fonts/([a-zA-Z0-9_-]+/[a-zA-Z0-9_.-]+\.(?:woff2?|ttf|otf))$~', str_replace('\\', '/', $old), $m)) continue;
+            $candidate = wp_normalize_path(WP_CONTENT_DIR . '/fonts/' . $m[1]);
+            if (is_file($candidate) && is_readable($candidate)) $files[$remote] = $candidate;
+        }
+        return $files;
+    }
+
+    public static function owned_route() {
+        if (is_admin() || is_feed() || is_embed() || wp_doing_ajax() || (defined('REST_REQUEST') && REST_REQUEST)) return false;
+        if (!class_exists('RGHC_Header') || !RGHC_Header::active() || empty(RGHC_Header::config()['search'])) return false;
+        if (function_exists('is_checkout') && is_checkout()) return false;
+        return is_front_page() || (function_exists('is_shop') && is_shop()) || (function_exists('is_product') && is_product()) || (class_exists('RGHC_Search') && RGHC_Search::results_request());
+    }
+
+    /** Leave an asset alone whenever an enqueued dependency chain requires it. */
+    private static function depends_on($scripts, $handle, $target, $visited = array()) {
+        if ($handle === $target) return true;
+        if (isset($visited[$handle]) || empty($scripts->registered[$handle])) return false;
+        $visited[$handle] = true;
+        foreach ($scripts->registered[$handle]->deps as $dep) {
+            if (self::depends_on($scripts, $dep, $target, $visited)) return true;
+        }
+        return false;
+    }
+
+    public static function unused_search() {
+        if (!self::owned_route() || !wp_script_is('rghc-header', 'enqueued')) return;
+        $scripts = wp_scripts();
+        foreach ($scripts->queue as $handle) {
+            if ($handle !== 'flatsome-live-search' && self::depends_on($scripts, $handle, 'flatsome-live-search')) return;
+        }
+        // RG-19: Luminous uses its own vanilla UI/index and does not call this
+        // jQuery autocomplete. No WooCommerce, gallery, cart or payment assets
+        // are unloaded. Non-owned routes and header-disabled fallback retain it.
+        wp_dequeue_script('flatsome-live-search');
+    }
+
+
+    /**
+     * RG-41 guardrails: presentation roots ONLY. Never deregister dependencies,
+     * trim jQuery, gateways, cart fragments, attribution, analytics or the
+     * shared RGH_Store_UI service. Another enqueued root may still need a
+     * dependency; the normal resolver must remain able to include it.
+     * Keep native wishlist screens/explicit embeds and unknown builder pages.
+     * All toggles are filters for rapid rollback, with no new public endpoint.
+     */
+    public static function frontend_safe() {
+        if (is_admin() || is_feed() || is_embed() || wp_doing_ajax() ||
+            (defined('REST_REQUEST') && REST_REQUEST) || !apply_filters('rgperf_frontend_enabled', true)) return false;
+        if (!class_exists('RGHC_Header') || !RGHC_Header::active()) return false;
+        $id = get_queried_object_id();
+        if ($id && get_post_meta($id, '_elementor_edit_mode', true) === 'builder') return false;
+        return is_page() || is_front_page() || is_search() || is_404() ||
+            (function_exists('is_shop') && is_shop()) ||
+            (function_exists('is_product_taxonomy') && is_product_taxonomy()) ||
+            (function_exists('is_product') && is_product() && function_exists('rgps_active') && rgps_active());
+    }
+    private static function context_content() {
+        static $text = null;
+        if ($text !== null) return $text;
+        global $post;
+        $text = $post && isset($post->post_content) ? (string)$post->post_content : '';
+        // Reusable blocks and widget HTML can contain an explicit native form.
+        $seen = array(); $pending = array($text);
+        if (class_exists('RGHC_Footer')) {
+            $c = RGHC_Footer::config(); $id = absint($c['pattern_id'] ?? 0);
+            if ($id) { $block = get_post($id); if ($block) $pending[] = $block->post_content; }
+        }
+        foreach (array('widget_text', 'widget_custom_html', 'widget_block') as $key) {
+            $pending[] = wp_json_encode(get_option($key, array()));
+        }
+        if ($post && isset($post->ID)) {
+            // Product Studio rich-content fields are meta; inspect locally only.
+            $pending[] = wp_json_encode(get_post_meta($post->ID));
+        }
+        for ($i=0; $i<count($pending) && $i<24; $i++) {
+            $part=(string)$pending[$i]; $text .= "\n".$part;
+            if (preg_match_all('/<!--\s*wp:block\s+\{[^>]*"ref"\s*:\s*(\d+)/', $part, $m)) {
+                foreach ($m[1] as $id) {
+                    $id=absint($id); if (isset($seen[$id])) continue; $seen[$id]=true;
+                    $block=get_post($id); if ($block) $pending[]=$block->post_content;
+                }
+            }
+        }
+        return $text;
+    }
+    public static function trim_presentations() {
+        if (!self::frontend_safe()) return;
+        $text=self::context_content();
+        $native_wishlist=(function_exists('is_account_page') && is_account_page() && function_exists('is_wc_endpoint_url') && is_wc_endpoint_url('wishlist')) ||
+            is_page((int)get_option('yith_wcwl_wishlist_page_id')) ||
+            has_shortcode($text, 'yith_wcwl_wishlist') || has_shortcode($text, 'yith_wcwl_add_to_wishlist') ||
+            stripos($text, 'wp:yith') !== false;
+        if (!$native_wishlist && class_exists('RGH_Store_UI') && class_exists('RGCS_Studio_View') &&
+            wp_script_is('rgh-store-ui', 'enqueued') && apply_filters('rgperf_trim_native_wishlist', true)) {
+            wp_dequeue_script('yith-wcwl-add-to-wishlist');
+            wp_dequeue_style('yith-wcwl-add-to-wishlist');
+            wp_dequeue_style('yith-wcwl-main');
+        }
+        // Contact retains its existing integration even if its editable HTML
+        // currently uses Callback Companion rather than a CF7 shortcode.
+        $form=has_shortcode($text, 'contact-form-7') || stripos($text, 'wp:contact-form-7/') !== false ||
+            stripos($text, 'wpcf7') !== false || is_page('contact');
+        if (!$form && apply_filters('rgperf_trim_unused_forms', true)) {
+            wp_dequeue_script('contact-form-7'); wp_dequeue_script('swv'); wp_dequeue_style('contact-form-7');
+        }
+        // This only removes the monolithic legacy block bundle. Keep native
+        // core styles and every Woo block's own required assets/registration.
+        if (stripos($text, 'wp:woocommerce/') === false && apply_filters('rgperf_trim_block_bundle', true)) {
+            wp_dequeue_style('wc-blocks-style');
+        }
+    }
+    /**
+     * Same bytes, same typefaces/logo, no new layout or motion. The original
+     * editable pattern is NEVER rewritten. Unknown future payloads pass through.
+     * File names are content-addressed, so replacing an asset cannot reuse a
+     * stale URL. Deactivate or filter rgperf_footer_assets_enabled false to undo.
+     */
+    public static function footer_assets($html, $block = array()) {
+        if (is_admin() || (defined('REST_REQUEST') && REST_REQUEST) ||
+            strpos($html, 'rgf-frame') === false || strpos($html, 'data-rgf') === false ||
+            !apply_filters('rgperf_footer_assets_enabled', true)) return $html;
+        static $manifest = null;
+        if ($manifest === null) {
+            $file=__DIR__.'/footer-assets.json';
+            $manifest=is_readable($file) ? json_decode(file_get_contents($file), true) : array();
+            if (!is_array($manifest)) $manifest=array();
+        }
+        return preg_replace_callback('~data:(font/woff|image/png);base64,([A-Za-z0-9+/=]+)~', function($m) use ($manifest) {
+            $bytes=base64_decode($m[2], true); if ($bytes === false) return $m[0];
+            $hash=hash('sha256', $bytes); $a=$manifest[$hash] ?? null;
+            if (!$a || ($a['mime'] ?? '') !== $m[1] || strlen($bytes) !== ($a['bytes'] ?? -1) ||
+                !preg_match('~^assets/footer/[a-f0-9]{20}\.(?:woff|png)$~', (string)($a['file'] ?? ''))) return $m[0];
+            $path=__DIR__.'/'.$a['file'];
+            if (!is_readable($path) || filesize($path) !== $a['bytes'] || hash_file('sha256', $path) !== $hash) return $m[0];
+            return esc_url(plugins_url($a['file'], __FILE__));
+        }, $html);
+    }
+
+    /** Read-only admin diagnostics, deliberately no public debug endpoint. */
+    public static function checks() {
+        if (!current_user_can('manage_options')) wp_die('Administrator access required.', '', array('response' => 403));
+        nocache_headers();
+        $fonts = get_option('kirki_downloaded_font_files', array());
+        $font_count = 0;
+        foreach ((array)$fonts as $path) {
+            if (is_string($path) && strpos(wp_normalize_path($path), wp_normalize_path(WP_CONTENT_DIR . '/fonts/')) === 0 && is_readable($path)) $font_count++;
+        }
+        $routes = array('Home' => home_url('/'), 'Shop' => function_exists('wc_get_page_permalink') ? wc_get_page_permalink('shop') : home_url('/shop/'), 'Search' => add_query_arg(array('s'=>'bands', 'post_type'=>'product', 'rghc_results'=>1), home_url('/')));
+        if (function_exists('wc_get_product')) { $product = wc_get_product(1099); if ($product) $routes['Product'] = $product->get_permalink(); }
+        foreach (get_posts(array('post_type'=>array('page','product'),'post_status'=>'publish','numberposts'=>-1,'orderby'=>'title','order'=>'ASC')) as $entry) { $routes[$entry->post_title.' #'.$entry->ID]=get_permalink($entry); }
+        foreach (get_terms(array('taxonomy'=>'product_cat','hide_empty'=>false)) as $term) { $link=get_term_link($term); if (!is_wp_error($link)) $routes['Category: '.$term->name]=$link; }
+        header('Content-Type: text/html; charset=' . get_bloginfo('charset'));
+        ?><!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Roun Groun · Performance checks</title>
+        <style>body{margin:0;padding:20px;background:#efe9e1;color:#322d29;font:16px/1.5 system-ui}h1{font-size:24px}button,a{font:inherit}button{padding:8px 14px;margin:4px;border:1px solid #d1c7bd;border-radius:8px;background:white;color:#72383d;cursor:pointer}iframe{display:block;background:white;border:1px solid #d1c7bd;height:820px;max-width:none}label{margin-right:8px}.viewport{overflow:auto;max-width:100%;padding:8px 0}select{font:inherit;padding:8px}small{display:block}</style>
+        <h1>Performance checks · <?php echo esc_html(self::VERSION); ?></h1>
+        <p id="font-result"><?php echo (int)$font_count; ?> existing local font mappings available. No options or business records changed.</p>
+        <p>Rollback: deactivate Roun Groun Performance. No presentation stylesheet is added. Journey tracking can be disabled separately in Tools.</p>
+        <label for="route">Page</label><select id="route"><?php foreach ($routes as $name=>$url) echo '<option value="'.esc_url($url).'">'.esc_html($name).'</option>'; ?></select>
+        <div id="widths"><?php foreach (array(320,390,768,1280) as $width) echo '<button type="button" data-width="'.(int)$width.'">'.(int)$width.'px</button>'; ?></div>
+        <small id="size">390px viewport</small><div class="viewport"><iframe id="preview" title="Live staging page" width="390" src="<?php echo esc_url($routes['Home']); ?>"></iframe></div>
+        <script>document.querySelector('#widths').addEventListener('click',function(e){var w=e.target.dataset.width;if(!w)return;document.querySelector('#preview').width=w;document.querySelector('#size').textContent=w+'px viewport';});document.querySelector('#route').addEventListener('change',function(e){document.querySelector('#preview').src=e.target.value;});</script>
+        <script src="<?php echo esc_url(plugins_url('admin-audit.js', __FILE__)); ?>?ver=<?php echo esc_attr(self::VERSION); ?>"></script>
+        </html><?php
+        exit;
+    }
+}
+RG_Performance::boot();
+
+// RG45: optional isolated analytics module; never remove existing payment integration hooks.
+if (is_readable(__DIR__.'/includes/behaviour.php')) require_once __DIR__.'/includes/behaviour.php';

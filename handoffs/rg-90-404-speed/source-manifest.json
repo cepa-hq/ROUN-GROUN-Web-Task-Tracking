@@ -1,0 +1,14 @@
+[
+  {
+    "file": "site-shell.php",
+    "sha256": "1dcdc445986a9153321371730d3d6217609a1c45e9c57313375fe515d72eb483"
+  },
+  {
+    "file": "performance.php",
+    "sha256": "86b5c7cd356b84397dee4362933f3d7a6c835123d92b372bf774fe25ffb0ac79"
+  },
+  {
+    "file": "cart.js",
+    "sha256": "fc01443bdef5cd095b8ad14d88e5999077ee8e96c55093a845ff6b3dc50c536c"
+  }
+]

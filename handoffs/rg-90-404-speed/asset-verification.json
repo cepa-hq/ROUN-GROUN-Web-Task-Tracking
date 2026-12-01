@@ -1,0 +1,33 @@
+{
+  "checks": {
+    "exactly_seven_unused_assets_removed": true,
+    "required_header_cart_search_auth_assets_retained": true,
+    "normal_shop_still_has_woo_styles": true,
+    "cart_cachekey_only404": true,
+    "body_design_and_search_retained": true
+  },
+  "removed": [
+    "hurryt-cookie-js",
+    "hurryt-countdown-js",
+    "hurrytimer-css",
+    "hurrytimer-js",
+    "woocommerce-general-css",
+    "woocommerce-layout-css",
+    "woocommerce-smallscreen-css"
+  ],
+  "before_assets": 39,
+  "after_assets": 32,
+  "removed_decoded_bytes": 162775,
+  "removed_transfer_bytes": 26213,
+  "asset_downloads_all200": true,
+  "http_after": [
+    {
+      "path": "/404/",
+      "metrics": "404 5.755953 5.801359 44424"
+    },
+    {
+      "path": "/shop/",
+      "metrics": "200 5.778271 5.827175 53955"
+    }
+  ]
+}
