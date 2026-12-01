@@ -1,0 +1,11 @@
+PASS cart handlers and security paths byte-preserved
+PASS normal eager startup byte-preserved
+PASS 404 does not request cart at boot
+PASS concurrent first cart use shares one read
+PASS completed cart read reused
+PASS failed first cart read retries
+PASS already hydrated cart avoids duplicate read
+PASS lazy path restricted to404
+PASS PHP 8.2.35 syntax passed
+PASS PHP404 guard / optout / cache scope passed
+TOTAL 10 checks passed

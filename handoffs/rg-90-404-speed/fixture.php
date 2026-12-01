@@ -1,0 +1,10 @@
+<?php
+const ABSPATH='/';$GLOBALS['missing']=true;$GLOBALS['trim']=true;$GLOBALS['dequeued']=[];$GLOBALS['filters']=[];
+function add_action(...$a){} function add_filter($n,$f,...$a){$GLOBALS['filters'][$n]=$f;}
+function is_admin(){return false;}function is_feed(){return false;}function is_embed(){return false;}function wp_doing_ajax(){return false;}function is_404(){return $GLOBALS['missing'];}function is_page($arg=null){return $arg===null?!is_404():false;}function is_front_page(){return false;}function is_search(){return false;}function get_queried_object_id(){return 0;}function get_option($a,$b=[]){return $b;}function has_shortcode($s,$n){return false;}function wp_json_encode($a){return json_encode($a);}function apply_filters($n,$v){return $n==='rgperf_trim_404_presentations'?$GLOBALS['trim']:$v;}function wp_dequeue_style($h){$GLOBALS['dequeued'][]=$h;}function wp_dequeue_script($h){$GLOBALS['dequeued'][]=$h;}function add_query_arg($k,$v,$s){return $s.'&'.$k.'='.$v;}class RGHC_Header{static function active(){return true;}}
+require '/performance.php';
+function ck($v,$m){if(!$v)throw new Exception($m);}
+RG_Performance::trim_presentations();ck(count(array_intersect(['woocommerce-layout','woocommerce-smallscreen','woocommerce-general','hurrytimer','hurryt-cookie','hurryt-countdown'],$GLOBALS['dequeued']))===6,'404 presentation trims missing');
+$GLOBALS['dequeued']=[];$GLOBALS['missing']=false;RG_Performance::trim_presentations();ck(!array_intersect(['woocommerce-layout','hurrytimer','hurryt-countdown'],$GLOBALS['dequeued']),'normal page altered');
+$GLOBALS['missing']=true;$GLOBALS['trim']=false;$GLOBALS['dequeued']=[];RG_Performance::trim_presentations();ck(!in_array('woocommerce-layout',$GLOBALS['dequeued']),'optout ignored');
+$f=$GLOBALS['filters']['script_loader_src'];ck($f('cart.js?ver=1','rgcs-cart')==='cart.js?ver=1&rg90=1','404 cache key missing');ck($f('header.js?ver=1','rghc-header')==='header.js?ver=1','unrelated script changed');$GLOBALS['missing']=false;ck($f('cart.js?ver=1','rgcs-cart')==='cart.js?ver=1','normal cache key changed');echo 'PHP404 guard / optout / cache scope passed';

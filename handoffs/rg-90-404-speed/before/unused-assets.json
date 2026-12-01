@@ -1,0 +1,44 @@
+[
+  {
+    "id": "woocommerce-layout-css",
+    "url": "https://testarea.roungroun.com/wp-content/plugins/woocommerce/assets/css/woocommerce-layout.css?ver=11.3.1",
+    "decoded_bytes": 20154,
+    "http_and_transfer_bytes": "200 3218"
+  },
+  {
+    "id": "woocommerce-smallscreen-css",
+    "url": "https://testarea.roungroun.com/wp-content/plugins/woocommerce/assets/css/woocommerce-smallscreen.css?ver=11.3.1",
+    "decoded_bytes": 8655,
+    "http_and_transfer_bytes": "200 1299"
+  },
+  {
+    "id": "woocommerce-general-css",
+    "url": "https://testarea.roungroun.com/wp-content/plugins/woocommerce/assets/css/woocommerce.css?ver=11.3.1",
+    "decoded_bytes": 92973,
+    "http_and_transfer_bytes": "200 11044"
+  },
+  {
+    "id": "hurrytimer-css",
+    "url": "https://testarea.roungroun.com/wp-content/uploads/hurrytimer/css/05d6225c5be53b43.css?ver=7.1.5",
+    "decoded_bytes": 2780,
+    "http_and_transfer_bytes": "200 768"
+  },
+  {
+    "id": "hurryt-cookie-js",
+    "url": "https://testarea.roungroun.com/wp-content/plugins/hurrytimer/assets/js/cookie.min.js?ver=3.14.1",
+    "decoded_bytes": 1834,
+    "http_and_transfer_bytes": "200 899"
+  },
+  {
+    "id": "hurryt-countdown-js",
+    "url": "https://testarea.roungroun.com/wp-content/plugins/hurrytimer/assets/js/jquery.countdown.min.js?ver=2.2.0",
+    "decoded_bytes": 5339,
+    "http_and_transfer_bytes": "200 2231"
+  },
+  {
+    "id": "hurrytimer-js",
+    "url": "https://testarea.roungroun.com/wp-content/plugins/hurrytimer/assets/js/hurrytimer.js?ver=2.14.0",
+    "decoded_bytes": 31040,
+    "http_and_transfer_bytes": "200 6754"
+  }
+]
