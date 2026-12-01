@@ -1,0 +1,217 @@
+{
+  "results": [
+    {
+      "name": "/404/ HTTP status",
+      "pass": true
+    },
+    {
+      "name": "/404/ recovery CSS scoped",
+      "pass": true
+    },
+    {
+      "name": "/404/ noindex retained",
+      "pass": true
+    },
+    {
+      "name": "/404/ native GET search",
+      "pass": true
+    },
+    {
+      "name": "/404/ route parameters",
+      "pass": true
+    },
+    {
+      "name": "/404/ empty search validation",
+      "pass": true
+    },
+    {
+      "name": "/404/ one header footer",
+      "pass": true
+    },
+    {
+      "name": "/rg88-missing-page-check-8391/ HTTP status",
+      "pass": true
+    },
+    {
+      "name": "/rg88-missing-page-check-8391/ recovery CSS scoped",
+      "pass": true
+    },
+    {
+      "name": "/rg88-missing-page-check-8391/ noindex retained",
+      "pass": true
+    },
+    {
+      "name": "/rg88-missing-page-check-8391/ native GET search",
+      "pass": true
+    },
+    {
+      "name": "/rg88-missing-page-check-8391/ route parameters",
+      "pass": true
+    },
+    {
+      "name": "/rg88-missing-page-check-8391/ empty search validation",
+      "pass": true
+    },
+    {
+      "name": "/rg88-missing-page-check-8391/ one header footer",
+      "pass": true
+    },
+    {
+      "name": "/shop/ HTTP status",
+      "pass": true
+    },
+    {
+      "name": "/shop/ recovery CSS scoped",
+      "pass": true
+    },
+    {
+      "name": "/contact/ HTTP status",
+      "pass": true
+    },
+    {
+      "name": "/contact/ recovery CSS scoped",
+      "pass": true
+    },
+    {
+      "name": "/ HTTP status",
+      "pass": true
+    },
+    {
+      "name": "/ recovery CSS scoped",
+      "pass": true
+    },
+    {
+      "name": "/?s=liquid+chalk&post_type=product&rghc_results=1 HTTP status",
+      "pass": true
+    },
+    {
+      "name": "/?s=liquid+chalk&post_type=product&rghc_results=1 recovery CSS scoped",
+      "pass": true
+    },
+    {
+      "name": "/?s=liquid+chalk&post_type=product&rghc_results=1 results renderer",
+      "pass": true
+    },
+    {
+      "name": "/?s=liquid+chalk&post_type=product&rghc_results=1 matched product",
+      "pass": true
+    },
+    {
+      "name": "/?s=camping+stove&post_type=product&rghc_results=1 HTTP status",
+      "pass": true
+    },
+    {
+      "name": "/?s=camping+stove&post_type=product&rghc_results=1 recovery CSS scoped",
+      "pass": true
+    },
+    {
+      "name": "/?s=camping+stove&post_type=product&rghc_results=1 results renderer",
+      "pass": true
+    },
+    {
+      "name": "/?s=camping+stove&post_type=product&rghc_results=1 matched product",
+      "pass": true
+    },
+    {
+      "name": "/?s=Resistance+bands&post_type=product&rghc_results=1 HTTP status",
+      "pass": true
+    },
+    {
+      "name": "/?s=Resistance+bands&post_type=product&rghc_results=1 recovery CSS scoped",
+      "pass": true
+    },
+    {
+      "name": "/?s=Resistance+bands&post_type=product&rghc_results=1 results renderer",
+      "pass": true
+    },
+    {
+      "name": "/?s=Resistance+bands&post_type=product&rghc_results=1 matched product",
+      "pass": true
+    },
+    {
+      "name": "/?s=rg88-no-match-8391&post_type=product&rghc_results=1 HTTP status",
+      "pass": true
+    },
+    {
+      "name": "/?s=rg88-no-match-8391&post_type=product&rghc_results=1 recovery CSS scoped",
+      "pass": true
+    },
+    {
+      "name": "/?s=rg88-no-match-8391&post_type=product&rghc_results=1 results renderer",
+      "pass": true
+    },
+    {
+      "name": "/?s=chalk+%26+%22%3Ctest%3E%22&post_type=product&rghc_results=1 HTTP status",
+      "pass": true
+    },
+    {
+      "name": "/?s=chalk+%26+%22%3Ctest%3E%22&post_type=product&rghc_results=1 recovery CSS scoped",
+      "pass": true
+    },
+    {
+      "name": "/?s=chalk+%26+%22%3Ctest%3E%22&post_type=product&rghc_results=1 results renderer",
+      "pass": true
+    },
+    {
+      "name": "query HTML escaped",
+      "pass": true
+    },
+    {
+      "name": "non404 branches byte-preserved",
+      "pass": true
+    },
+    {
+      "name": "reduced motion CSS included",
+      "pass": true
+    },
+    {
+      "name": "no new JS or external fonts",
+      "pass": true
+    }
+  ],
+  "passed": 42,
+  "total": 42,
+  "source_sha256": "dcd2cf07d7a14cd573c13823e580d8bf1013cc58e45560818f7ec9190f61fa3b",
+  "http": [
+    {
+      "path": "/404/",
+      "status": "404"
+    },
+    {
+      "path": "/rg88-missing-page-check-8391/",
+      "status": "404"
+    },
+    {
+      "path": "/shop/",
+      "status": "200"
+    },
+    {
+      "path": "/contact/",
+      "status": "200"
+    },
+    {
+      "path": "/",
+      "status": "200"
+    },
+    {
+      "path": "/?s=liquid+chalk&post_type=product&rghc_results=1",
+      "status": "200"
+    },
+    {
+      "path": "/?s=camping+stove&post_type=product&rghc_results=1",
+      "status": "200"
+    },
+    {
+      "path": "/?s=Resistance+bands&post_type=product&rghc_results=1",
+      "status": "200"
+    },
+    {
+      "path": "/?s=rg88-no-match-8391&post_type=product&rghc_results=1",
+      "status": "200"
+    },
+    {
+      "path": "/?s=chalk+%26+%22%3Ctest%3E%22&post_type=product&rghc_results=1",
+      "status": "200"
+    }
+  ]
+}
