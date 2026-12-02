@@ -1,0 +1,17 @@
+[
+  {
+    "path": "/shop/",
+    "status": 200,
+    "critical_error": false
+  },
+  {
+    "path": "/checkout/",
+    "status": 200,
+    "critical_error": false
+  },
+  {
+    "path": "/404/",
+    "status": 404,
+    "critical_error": false
+  }
+]
