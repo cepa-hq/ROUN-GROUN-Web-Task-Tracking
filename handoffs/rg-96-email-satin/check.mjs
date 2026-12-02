@@ -1,0 +1,18 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';
+import path from 'node:path';import {fileURLToPath,pathToFileURL} from 'node:url';
+const here=path.dirname(fileURLToPath(import.meta.url));
+const runtime=process.env.RG_PHP_RUNTIME_ROOT||path.resolve(here,'../store-corrections/runtime/node_modules');
+const {PHP,loadPHPRuntime}=await import(pathToFileURL(path.join(runtime,'@php-wasm/universal/index.js')));
+const {getPHPLoaderModule}=await import(pathToFileURL(path.join(runtime,'@php-wasm/node-8-2/index.js')));
+const source=fs.readFileSync(path.join(here,'after/roun-groun-checkout-studio.php'),'utf8');
+const base=fs.readFileSync(path.join(here,'before/roun-groun-checkout-studio.php'),'utf8');
+assert.equal(source.slice(0,source.indexOf('/**\n * RG-92')).replaceAll('1.3.8','1.3.7').trimEnd(),base.slice(0,base.indexOf('/**\n * RG-92')).trimEnd());
+console.log('PASS existing checkout bootstrap preserved apart from version');
+assert(source.indexOf('$mailer = WC()->mailer();') < source.indexOf('$email = new WC_Email();'));
+console.log('PASS lazy Woo email classes loaded before preview object');
+const cls=source.slice(source.indexOf('final class RGCK_Email_Design'));
+assert(!/\b(?:wp_mail|update_option|update_post_meta|wp_insert_post|wc_create_order)\s*\(|->(?:send|trigger|save|update_status)\s*\(/.test(cls));
+console.log('PASS no sends, orders or settings writes');
+const php=new PHP(await loadPHPRuntime(await getPHPLoaderModule()));
+php.writeFile('/source.php',source);let r=await php.run({code:"<?php token_get_all(file_get_contents('/source.php'),TOKEN_PARSE);echo PHP_VERSION;"});assert(!r.errors&&r.exitCode===0,r.errors);console.log('PASS PHP syntax '+r.text);
+php.writeFile('/email-class.php','<?php\n'+cls);php.writeFile('/fixture.php',fs.readFileSync(path.join(here,'fixture.php'),'utf8'));r=await php.run({scriptPath:'/fixture.php'});assert(!r.errors&&r.exitCode===0,r.errors||r.text);console.log(r.text);php.exit();
