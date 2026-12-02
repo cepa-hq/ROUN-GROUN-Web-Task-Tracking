@@ -1,0 +1,47 @@
+[
+  {
+    "sample": "Order placed",
+    "headings": 1,
+    "logo": 1
+  },
+  {
+    "sample": "Cancelled",
+    "headings": 1,
+    "logo": 1
+  },
+  {
+    "sample": "Completed",
+    "headings": 1,
+    "logo": 1
+  },
+  {
+    "sample": "Refunded",
+    "headings": 1,
+    "logo": 1
+  },
+  {
+    "sample": "Payment failed",
+    "headings": 1,
+    "logo": 1
+  },
+  {
+    "sample": "Manager · new order",
+    "headings": 1,
+    "logo": 1
+  },
+  {
+    "sample": "New account",
+    "headings": 1,
+    "logo": 1
+  },
+  {
+    "sample": "Password reset",
+    "headings": 1,
+    "logo": 1
+  },
+  {
+    "sample": "On hold",
+    "headings": 1,
+    "logo": 1
+  }
+]
