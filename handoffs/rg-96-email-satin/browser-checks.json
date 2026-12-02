@@ -1,0 +1,22 @@
+[
+  {
+    "sample": "Order placed",
+    "logos": 2,
+    "heading": 1
+  },
+  {
+    "sample": "Cancelled",
+    "logos": 2,
+    "heading": 1
+  },
+  {
+    "sample": "Completed",
+    "logos": 2,
+    "heading": 1
+  },
+  {
+    "sample": "Refunded",
+    "logos": 2,
+    "heading": 1
+  }
+]

@@ -1,0 +1,31 @@
+PASS existing checkout bootstrap preserved apart from version
+PASS lazy Woo email classes loaded before preview object
+PASS no sends, orders or settings writes
+PASS PHP syntax 8.2.35
+PASS presentation hooks only
+PASS plain item args unchanged
+PASS HTML thumbnail size72
+PASS only exact native HTML wrapper callbacks removed
+PASS plain footer text filters not changed
+PASS plain CTA emits no markup
+PASS registered CTA uses native account URL
+PASS guest CTA uses native verified order URL
+PASS manager CTA uses native edit URL
+PASS heading escaped
+PASS original website logos used
+PASS no favicon or retyped substitute
+PASS no cartoon motif or SVG illustration
+PASS nonbrand colours removed
+PASS one matched HTML wrapper
+PASS placed branded sample renders
+PASS hold branded sample renders
+PASS cancelled branded sample renders
+PASS shipped branded sample renders
+PASS completed branded sample renders
+PASS completed not relabelled shipped
+PASS refunded branded sample renders
+PASS failed branded sample renders
+PASS manager branded sample renders
+PASS account branded sample renders
+PASS reset branded sample renders
+
