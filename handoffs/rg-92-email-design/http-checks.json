@@ -1,0 +1,32 @@
+[
+  {
+    "path": "/shop/",
+    "status": 200,
+    "critical_error": false,
+    "sample_public": false
+  },
+  {
+    "path": "/checkout/",
+    "status": 200,
+    "critical_error": false,
+    "sample_public": false
+  },
+  {
+    "path": "/my-account/",
+    "status": 200,
+    "critical_error": false,
+    "sample_public": false
+  },
+  {
+    "path": "/404/",
+    "status": 404,
+    "critical_error": false,
+    "sample_public": false
+  },
+  {
+    "path": "/wp-admin/admin.php?page=rgck-email-samples&sample=placed&rgck_email_frame=1",
+    "status": 404,
+    "critical_error": false,
+    "sample_public": false
+  }
+]

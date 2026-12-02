@@ -1,0 +1,25 @@
+PASS existing checkout bootstrap byte-preserved apart from version and new boot call
+PASS lazy Woo email classes loaded before preview object
+PASS no sends, orders or settings writes
+PASS PHP syntax 8.2.35
+PASS no transport, trigger, enabled or recipient hooks
+PASS plain item arguments unchanged
+PASS HTML product images enabled
+PASS plain footer without email object unchanged
+PASS HTML native vendor footer replaced
+PASS custom footer retained
+PASS footer context restored
+PASS unknown email does not get invented status
+PASS completed not relabelled shipped
+PASS CSS starts on real newline
+PASS placed sample renders without sending
+PASS hold sample renders without sending
+PASS cancelled sample renders without sending
+PASS shipped sample renders without sending
+PASS completed sample renders without sending
+PASS refunded sample renders without sending
+PASS failed sample renders without sending
+PASS manager sample renders without sending
+PASS account sample renders without sending
+PASS reset sample renders without sending
+
