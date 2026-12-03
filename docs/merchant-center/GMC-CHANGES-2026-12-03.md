@@ -46,3 +46,15 @@ BEFORE: verified policy points to /refund_returns/, redirecting to /refund-retur
 - Checkout account UI still says opted out despite feed-level exact-variant links; preserve bridge, investigate native supported setting.
 - Brand management is not exposed in Marketing navigation in this account; cannot claim logo changed.
 - Return-label delivery method and business address precision cannot be independently confirmed; do not invent warehouse facts.
+
+## Checkpoint 3 — submitted updates and verified intermediate results
+
+Change01: existing supplemental file uploaded successfully through its existing native Update action. Pink/Red processed description already shows all five resistance ranges and package250g / net108g. Still recheck final 16/16 upload timestamp, all family readbacks and approval after processing. No new primary/source IDs.
+
+Change02: native Undo dialog does not expose multipack. On Pink/Red, clearing Multipack textbox and unchecking Is bundle then Save produced a Product updated confirmation; processed is_bundleFalse verified, but multipack5 remains. Therefore blank editor value is not an effective removal; do not report multipack fixed. No wholesale Undo used; original image edits preserved. Corrected description survived save and is still source-driven.
+
+Change03: existing return-policy URL saved as https://roungroun.com/refund-returns/ after live-browser verification of current public policy. Retained7days/India/free/new-only/method/exchange terms. UI field says only Days for refunds, no business/calendar selector; left blank pending owner's actual calendar-day commitment rather than inventing faster refund timing. Final persisted readback/review status pending.
+
+## Planned change04 — narrow processed multipack rule for band family
+
+Evidence: both offers are a packaged set of five DIFFERENT resistance levels, not five identical packs. Existing text-box clearing failed to remove upstream multipack5. ACTION: add primary Attribute rule for multipack, default-source behavior retained, modification Clear ONLY IF item_group_id equals1099. This scopes to the existing band family and does not affect unrelated/future product groups. Test preview and Google rule test before Apply; require unchanged approvals/no new issues. Do not modify existing title/description/default rules. RESULT: not applied yet.
