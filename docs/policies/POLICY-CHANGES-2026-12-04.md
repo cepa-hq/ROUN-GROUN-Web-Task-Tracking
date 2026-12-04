@@ -77,3 +77,11 @@ Owner approved the direct Analytics→Google Ads reporting link. Re-read all fou
 | Browser and cookie identifiers may also be used for measurement. | Browser, cookie and ad click identifiers may also be used for measurement. |
 
 Reason: name the newly authorized reporting destination and ad-click measurement IDs; not a new remarketing/personalization promise. Prior native revision1691. Save verification pending; other pages/layout/conditions unchanged.
+
+## Additional Ads disclosure — save verified and link completed
+
+- Native Privacy Save returned Page updated. Fresh source reload exactly matches34956characters; new revision1693 (prior1691). All HTML tags/styles/scripts/anchors unchanged.
+- Live text names Google Ads alongside Analytics/Merchant Center and adds ad click identifiers. No other policy clauses changed.
+- After this amendment, Returns, Shipping and Terms visible main text exactly matches the pre-amendment capture. All four checked pages fit the1363px viewport (document width1348px) without horizontal overflow.
+- The owner-approved direct Analytics→Google Ads link was created successfully. Completed(1), no pending approval; personalizationDisabled after reload; all linked Ads role groupsViewer. Recommended auto-tagging was submitted ON. No new conversions, remarketing audiences, campaigns or spend configured.
+- Roll back only these two exact Privacy phrases if required; native prior revision1691 also exists. Unlinking would use the native Google Ads-link controls only if the owner requests it. No rollback performed.
