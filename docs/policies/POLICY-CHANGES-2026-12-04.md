@@ -56,3 +56,11 @@ Google's optional refund-receipt Days field remains blank because there is no fi
 ## Rollback
 
 Use native revisions: Returns prior revision 1690; Privacy prior revision 1686. Prefer reversing only the exact replacements above so later unrelated work is not overwritten. Fresh saved-source equality, rendered wording, overflow/section checks and source parity for unchanged policies remain to be verified after Save.
+
+## Saved-source and live verification — completed
+
+- Privacy native Save: Page updated; fresh reload exact34934-character match; new revision1691.
+- Returns native Save: Page updated; fresh reload exact35313-character match; new revision1692.
+- Live Privacy sections01/02/06 and Returns FAQ04/05 show intended wording; old fixed refund-credit promises absent from Returns.
+- Existing components visually inspected on desktop: contained text, preserved spacing/fonts/sections and link styling. No newly tested mobile viewport claimed; styles/responsive rules unchanged by exact source comparison.
+- Existing Analytics property linked after the disclosure save, with owner approval. Merchant Center reports Active purchase source; existing Ads/Woo links preserved. This proves connection status, not a newly tested real purchase.
