@@ -2,6 +2,45 @@
 
 Task: RG-98. Agent: codex-gmc-health. Scope: production Merchant Center audit and verified factual corrections. No paid campaign activation, spending, security/access changes or unsupported claims authorized.
 
+## Current status — verified 4 December 2026 (India)
+
+Audit and authorized factual fixes are implemented. Owner decisions and Google interface limitations remain open; this is not an all-issues-resolved claim. The checkpoint history below records plans before changes and subsequent results.
+
+| Area | Actual change and reason | Verified result |
+|---|---|---|
+| Stale primary product feed | Used the existing WooCommerce Sync-and-show action for all six families; preserved the already-correct Woo shipping values and stable offer IDs | All 16 API offers received successfully with zero API failures; Google processed the corrected measurements |
+| Band classification | Both variation IDs 1100/1101: Google multipack 5 → blank; isBundle yes → no, using the native variation form | Exactly four source metadata changes; both Google offers now omit multipack and show is_bundle False |
+| Supplemental product descriptions | Updated the existing 16-row XML with exact resistance ranges, 250 g package versus 108 g net bands, whistle dimensions/approx. 20 g, stove fuel wording and chalk drying wording | 16 matched, all attributes recognized, no source issues; structured AI disclosure retained |
+| Returns policy link | Replaced the redirected underscore URL with https://roungroun.com/refund-returns/ | Existing Google policy remains Verified, 7 days, free returns for India |
+| Courier pickup wording | Added exactly two sentences to production WP page 10, FAQ 06: courier pickup is arranged and no printed label is needed | Page updated; fresh editor source matches expected 100-character insertion; live paragraph verified |
+| Stove category override | Removed only the obsolete manual Product type override on Matte White gla_1201 | All three stove variants use the maintained Camping Stoves taxonomy |
+| Tote handling override | Removed only the manual maximum-handling-time=1 override on gla_1063 | Google inherits the existing shipping/source configuration; obsolete override absent |
+| Whistle connector validation | Re-saved the existing, nonempty product description unchanged and refreshed through the existing connector | Old blank-description error cleared; Approved, no connector issues |
+
+### Final health and durability checks
+
+- 4 December: Merchant Center overview shows 17 Approved, 0 Limited, 0 Not approved and 0 Under review. Inventory is 16 submitted API offers plus one Google-discovered parent pin listing; the parent listing is also Approved with Needs attention (0).
+- Production Google for WooCommerce reports six Active families, zero Expiring/Pending/Disapproved/Not Synced, and "No issues to resolve". An overnight automatic synchronization is visible, so this is not only a manual refresh result.
+- After that automatic synchronization, targeted fresh Google readbacks confirm both band fixes, pin shipping weight 70 g, whistle 20 g / 5.5 × 0.7 × 0.7 cm, tote 500 g / 30 × 7 × 23.5 cm with no one-day override, and the corrected stove category / 1,400 g / 25 × 8.3 × 11 cm.
+- Earlier full processed readback covered all 16 API offers, including all eight 70 g pins, all three stoves, both bands, chalk 80 g / 11.5 × 5 × 3.5 cm, tote and whistle. Missing full three-dimensional packaging measurements for pins/bands were not invented.
+- Primary raw pin description now contains clean specifications, not Flatsome shortcodes. Woo product prices, stock, SKUs, content, IDs, existing image and identifier overrides, and the checkout bridge were preserved.
+- Public Contact page phone/email and displayed locality agree with Google business details. Website remains verified/claimed, free listings enabled, automatic price/availability updates enabled, existing structured-text rules retained. Store quality remains Good.
+
+### Open items — do not mark these fixed
+
+1. **Checkout opt-in interface:** selected Include URL, left the account URL blank as Google's product-level instructions require, retained Show in ads, and saved. After reloading and reopening, the interface again selected Don't include URL. Therefore persistence was NOT verified and opt-in is NOT reported as fixed. Native per-product checkout_link_template is present. A live test reached the clean /checkout/ URL with exactly one red 7.8 mm pin at the correct price; only the added test item was then removed and the cart was confirmed empty. No order/payment was submitted. Do not add a competing account-wide template: Google's instructions say not to use account and product-level URL methods together. Repeated blind save attempts are not warranted; this needs a supported Google resolution.
+2. **Courier pickup label representation:** current native Google policy still says Download and print, Free. The editor offers only Download/print, Included in package, or Customer responsibility. None truthfully describes merchant-arranged pickup with no customer-printed label. No false replacement was selected. Website wording is corrected; Google label wording remains an explicit limitation requiring a supported option or Google support. No support message was sent.
+3. **Refund receipt timing:** owner said returns are processed in one day. Asked whether this means approval/processing or money reaching bank/UPI; no precise answer yet. Google asks for time until the customer receives the refund. Existing website receipt promises (2–3 business days prepaid; 2 business days COD after verification) and Google's blank processing-time field were not replaced with an unconfirmed one-day receipt guarantee.
+4. **Purchase measurement:** no Merchant Center key-event source. Existing Analytics property for roungroun.com was found, but not linked. At-action permission was requested because linking shares Analytics purchase/conversion data with Merchant Center. Await explicit answer; a general continue instruction is not treated as the data-sharing choice. No new tag, property or consent configuration was installed.
+5. **Ads:** campaigns/ad groups remain paused or removed. This explains the no-ads-running banner. No campaign was activated and no spending/budget/billing change was made.
+6. **Branding:** Marketing does not expose the Brand management surface in this account. No Merchant Center logo change or Google display guarantee is claimed. No ownership/access changes were attempted to unlock it.
+
+### Scope and handoff
+
+No website PHP, JavaScript, CSS, theme or plugin package source was edited; no new plugin was installed. Production changes were native Google/Woo metadata/settings and the narrowly scoped policy paragraph authorized by the owner's GMC correction request and explicit pickup statement. Staging connector reads were diagnostic only; they were not used to write production. The Git repository is the coordination hub; its only changed files are this log and the before/after enrichment XML files under docs/merchant-center/rg-98/.
+
+PR 99 remains open for review, with issue 98 open for the decisions/limitations above. No merge. Rollback details and exact before-values remain in the checkpoint history. No private logs, customer data, account identifiers, credentials or financial exports are included.
+
 ## Checkpoint 1 — audit opened, no account changes yet
 
 Read coordination instructions and RG-57/RG-59 handoffs. Existing Merchant API integration, 16-offer supplemental enrichment and exact-variant checkout bridge must be preserved. Current overview: all 17 products approved; no limited, disapproved or under-review products. This is an approval snapshot, not proof that all fields are accurate. Ads are paused; this is not corrected without budget authorization. Initial recommendations include optional shipping, customer reviews and PayPal enrollment; recommendations are not automatically defects.
@@ -12,14 +51,14 @@ Each numbered change records BEFORE state, evidence/reason, exact surface and pl
 
 ## Inspection checklist
 
-- [ ] Product inventory, diagnostics and factual attributes
-- [ ] Notifications and account-policy issues
-- [ ] Primary/supplemental source health, rules and refresh
-- [ ] Shipping and returns versus published terms
-- [ ] Business identity, website claim, branding and checkout
-- [ ] Free-listing eligibility and store quality
-- [ ] Other settings, links and optional recommendations
-- [ ] Final verification and owner handoff
+- [x] Product inventory, diagnostics and factual attributes
+- [x] Notifications and account-policy issues
+- [x] Primary/supplemental source health, rules and refresh
+- [x] Shipping and returns versus published terms
+- [x] Business identity, website claim, branding and checkout
+- [x] Free-listing eligibility and store quality
+- [x] Other settings, links and optional recommendations
+- [x] Final verification and owner handoff
 
 ## Checkpoint 2 — detailed read-only findings
 
@@ -65,7 +104,7 @@ Enrichment update confirmed 3Dec2026 21:19IST: 16 updated /16 matched, all attri
 
 Change04 NOT applied: native multipack rule editor disables operators and says only Google Support can configure this attribute. Cancelled/discarded the attempted rule; no draft saved and existing3rules preserved. Underlying Woo multipack5 must be removed at the owning source. Native blank textbox did not remove it; do not retry without a supported route.
 
-Owner reply: processing takes1day; Roun Groun arranges courier pickup and customer does not print a return label. This contradicts existing download/print label setting and older website2–3business-day wording. Need synchronize actual policy wording and supported GMC representation; do not call label corrected yet. Investigate native available label options before changing it to an inaccurate customer-responsibility setting.
+Owner reply: processing takes1day; Roun Groun arranges courier pickup and customer does not print a return label. Courier pickup conflicts with the existing download/print label setting. One-day processing may refer to approval rather than refund receipt; timing needs clarification. Need synchronize actual policy wording and supported GMC representation; do not call label corrected yet. Investigate native available label options before changing it to an inaccurate customer-responsibility setting.
 
 ## Planned change05 — production source metadata and resynchronization
 
@@ -114,3 +153,7 @@ Planned change08 BEFORE confirm: gla_1063 tote native Undo edits dialog lists Id
 Changes07/08 completed using native Undo edits with explicit single-attribute checkbox selection. Fresh stove processedtype nowmatches otherstoves: Sporting Goods > Outdoor Recreation > Camping & Hiking > Camping Stoves;1400g/25×8.3×11cm retained. Toteprocessed max_handling_time no longer present,500g/30×7×23.5cm retained. Other identifier/image edits preserved; no wholesale undo.
 
 Planned change09 BEFORE save: Business info > Checkout currently selects "Don't include a URL". Fresh primary rawgla_78 contains exact-variant checkout_link_template https://roungroun.com/?rg_checkout_offer=gla_78&quantity=1. ExistingRG59 bridge links must stay product-specific; no account URLtemplate should override them. OfficialGoogle checkout_link_template documentation https://support.google.com/merchants/answer/13580733 explicitly requires select IncludeURL but leave textbox blank when URLs provided throughproductfeed, thenenable destination(s). ACTION: inspect expandednativeIncludeoption, preserveblankaccountURL and enableavailable existing Shopping destinationswithoutAdscampaignactivation; Save onlysupportedfeatureopt-in, notbilling/access/terms. Thenreadbackandverify existing in-stock linkreachescheckoutwithonecorrectselectedvariant. Inspectcartbeforetest andremoveonlytestadditionafter; nopurchase/contactdetails/payment. Rollback: restoreDon'tincludeURL; do notremoveproductfeedlinks. This addresses account-levelcheckoutoptout, not Ads budget or purchase tracking.
+
+## Checkpoint 10 — resumed 4 December / final handoff
+
+Restored the task from Git after the session pause, re-read coordination instructions, checked open issues through99 and confirmed main stillff256000f810d06e2db68bfae0105044153c7606. No new declared GMC overlap observed; no claim about unpushed work. Browser sessions preserved production and Merchant Center access. Fresh account status, overnight native connector synchronization and targeted processed readbacks confirm the fixes persisted. Google-discovered parent pin remains Approved with clean current description. Return policy current URL and unresolved download/print field read back without changes. No additional account mutation was needed in this resumed pass. The current-status section above is the authoritative outcome; earlier not-applied/pending entries describe historical checkpoints, not unresolved band/measurement fixes.
