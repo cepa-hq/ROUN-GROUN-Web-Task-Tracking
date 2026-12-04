@@ -1,6 +1,6 @@
 # GMC changes and reasons — 3 December 2026
 
-Task: RG-98. Agent: codex-gmc-health. Scope: production Merchant Center audit and verified factual corrections. No paid campaign activation, spending, security/access changes or unsupported claims authorized.
+Task: RG-98. Agent: codex-gmc-health. Scope: production Merchant Center audit and verified factual corrections. No paid campaign activation, spending, unrelated security/access changes or unsupported claims authorized. The owner explicitly approved the existing Analytics-to-Merchant data-sharing link on 4 December; its scope and verification are recorded below.
 
 ## Current status — verified 4 December 2026 (India)
 
@@ -12,7 +12,9 @@ Audit and authorized factual fixes are implemented. The owner clarified one-day 
 | Band classification | Both variation IDs 1100/1101: Google multipack 5 → blank; isBundle yes → no, using the native variation form | Exactly four source metadata changes; both Google offers now omit multipack and show is_bundle False |
 | Supplemental product descriptions | Updated the existing 16-row XML with exact resistance ranges, 250 g package versus 108 g net bands, whistle dimensions/approx. 20 g, stove fuel wording and chalk drying wording | 16 matched, all attributes recognized, no source issues; structured AI disclosure retained |
 | Returns policy link | Replaced the redirected underscore URL with https://roungroun.com/refund-returns/ | Existing Google policy remains Verified, 7 days, free returns for India |
-| Courier pickup wording | Added exactly two sentences to production WP page 10, FAQ 06: courier pickup is arranged and no printed label is needed | Page updated; fresh editor source matches expected 100-character insertion; live paragraph verified |
+| Courier pickup wording | Added exactly two sentences to production WP page 10, FAQ 06: courier pickup is arranged and no printed label is needed | Page updated; fresh editor source matched expected insertion; live paragraph verified |
+| Return processing versus bank credit | Updated Returns summary and FAQ 04/05 after the owner's clarification | One-day processing after receipt remains subject to eligibility; bank/provider-dependent receipt replaces fixed credit promises |
+| Privacy and Google reporting | Updated existing collection/use/cookie copy to explain Razorpay card handling and Analytics/Merchant measurement | Exact prepared source saved; public wording and desktop layout verified |
 | Stove category override | Removed only the obsolete manual Product type override on Matte White gla_1201 | All three stove variants use the maintained Camping Stoves taxonomy |
 | Tote handling override | Removed only the manual maximum-handling-time=1 override on gla_1063 | Google inherits the existing shipping/source configuration; obsolete override absent |
 | Whistle connector validation | Re-saved the existing, nonempty product description unchanged and refreshed through the existing connector | Old blank-description error cleared; Approved, no connector issues |
@@ -37,7 +39,7 @@ Audit and authorized factual fixes are implemented. The owner clarified one-day 
 
 ### Scope and handoff
 
-No website PHP, JavaScript, CSS, theme or plugin package source was edited; no new plugin was installed. Production changes were native Google/Woo metadata/settings and the narrowly scoped policy paragraph authorized by the owner's GMC correction request and explicit pickup statement. Staging connector reads were diagnostic only; they were not used to write production. The Git repository is the coordination hub; its only changed files are this log and the before/after enrichment XML files under docs/merchant-center/rg-98/.
+No website PHP, JavaScript, CSS, theme or plugin package source was edited; no new plugin was installed. Production changes were native Google/Woo metadata/settings and the narrowly scoped policy paragraph authorized by the owner's GMC correction request and explicit pickup statement. Staging connector reads were diagnostic only; they were not used to write production. The Git repository is the coordination hub. Changed files are this log, the before/after enrichment XML files under docs/merchant-center/rg-98/, AGENTS.md, docs/policies/STANDING-INSTRUCTIONS.md and docs/policies/POLICY-CHANGES-2026-12-04.md. The additional owner-directed instruction/policy scope was declared before edits.
 
 PR 99 remains open for review, with issue 98 open for the decisions/limitations above. No merge. Rollback details and exact before-values remain in the checkpoint history. No private logs, customer data, account identifiers, credentials or financial exports are included.
 
