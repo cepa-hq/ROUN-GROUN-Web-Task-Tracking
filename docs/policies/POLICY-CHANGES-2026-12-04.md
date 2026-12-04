@@ -64,3 +64,5 @@ Use native revisions: Returns prior revision 1690; Privacy prior revision 1686. 
 - Live Privacy sections01/02/06 and Returns FAQ04/05 show intended wording; old fixed refund-credit promises absent from Returns.
 - Existing components visually inspected on desktop: contained text, preserved spacing/fonts/sections and link styling. No newly tested mobile viewport claimed; styles/responsive rules unchanged by exact source comparison.
 - Existing Analytics property linked after the disclosure save, with owner approval. Merchant Center reports Active purchase source; existing Ads/Woo links preserved. This proves connection status, not a newly tested real purchase.
+
+- Final cross-policy browser comparison: Shipping and Terms visible main content are byte-for-byte identical to their pre-change text; Returns and Privacy contain the declared edits. All four pages have document width1348px within a1363px viewport, with no horizontal page overflow in the checked desktop view. No old fixed refund-credit promise remains in Returns.
