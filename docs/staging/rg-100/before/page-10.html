@@ -1,0 +1,198 @@
+<!-- wp:html -->
+<!-- RG-13: presentation repair; policy wording and URLs preserved. CSS-only decorative journey: 300ms dwell,480ms hop. -->
+<style>
+/* RG-13 · Roun Groun · scoped, code-native policy presentation */
+@font-face{font-family:RGReturnGeist;src:url('/wp-content/plugins/rg-customer-studio/assets/geist.woff') format('woff');font-weight:100 900;font-display:swap}
+.page-id-10 .page-wrapper,.page-id-10 #content,.page-id-10 .content-area,.page-id-10 .entry-content{padding:0!important;margin:0!important;max-width:none!important}.page-id-10 .row-main{max-width:none!important;margin:0!important}
+#rg-refunds-v2{--rg-wine:#72383d;--rg-wine-deep:#4d252a;--rg-ink:#322d29;--rg-muted:#716661;--rg-cream:#efe9e1;--rg-paper:#fffdf9;--rg-rose:#f7e6e5;--rg-peach:#f7ede3;--rg-mist:#f3f1ee;--rg-line:#ded3ca;--rg-white:#fff;color:var(--rg-ink);background:var(--rg-paper);font:400 16px/1.7 RGReturnGeist,Arial,sans-serif;isolation:isolate;overflow:clip}
+#rg-refunds-v2 *,#rg-refunds-v2 *::before,#rg-refunds-v2 *::after{box-sizing:border-box}#rg-refunds-v2 :is(h1,h2,h3,p){margin-top:0}#rg-refunds-v2 :is(h1,h2,h3){color:var(--rg-ink);font-family:inherit;font-weight:550;line-height:1.22;letter-spacing:-.035em}#rg-refunds-v2 :is(h1,h2,h3) strong{font-weight:inherit}#rg-refunds-v2 strong{font-weight:600}#rg-refunds-v2 a{color:var(--rg-wine);text-underline-offset:3px;overflow-wrap:anywhere}#rg-refunds-v2 a:focus-visible{outline:3px solid #b38a87;outline-offset:4px}#rg-refunds-v2 svg{flex:none;vertical-align:middle}#rg-refunds-v2 .rgj-wrap{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+#rg-refunds-v2 .rgj-hero{position:relative;background:radial-gradient(ellipse at 90% 15%,#f1e3df,transparent 55%),linear-gradient(145deg,#fffdfa,#f8f1e9);border-bottom:1px solid var(--rg-line)}#rg-refunds-v2 .rgj-hero-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:56px;align-items:center;padding:64px 0}#rg-refunds-v2 .rgj-hero-grid>div{min-width:0}
+#rg-refunds-v2 .rgj-kicker{display:flex;align-items:center;gap:9px;color:var(--rg-wine);font-size:10px;font-weight:550;letter-spacing:.12em;margin:0 0 20px}#rg-refunds-v2 .rgj-kicker svg{width:21px;height:21px}#rg-refunds-v2 h1{max-width:620px;font-size:clamp(36px,4vw,52px);margin:0 0 22px;line-height:1.12;letter-spacing:-.05em}#rg-refunds-v2 .rgj-intro{color:#544b47;font-size:16px}#rg-refunds-v2 .rgj-intro p{margin-bottom:12px}#rg-refunds-v2 .rgj-territory{margin:22px 0 0;padding:16px 18px;border:1px solid var(--rg-line);border-left:3px solid var(--rg-wine);background:#fff9;border-radius:0 13px 13px 0;font-size:13px;line-height:1.65}
+/* All moving art remains within this SVG's 360x144 coordinate plane.
+   Labels stay in normal flow. No mobile negative margins or travel offsets. */
+#rg-refunds-v2 .rgj-journey{padding:28px 24px;background:#fffc;border:1px solid #72383d24;border-radius:24px;box-shadow:0 16px 48px #4d252a0d;min-width:0;overflow:hidden}#rg-refunds-v2 .rgj-journey-top{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:14px}#rg-refunds-v2 .rgj-journey-top h2{font-size:26px;max-width:260px;margin:0}#rg-refunds-v2 .rgj-live{display:inline-flex;align-items:center;gap:6px;flex:none;font-size:9px;font-weight:550;text-transform:uppercase;letter-spacing:.06em;color:var(--rg-wine);background:var(--rg-cream);padding:7px 9px;border-radius:30px}#rg-refunds-v2 .rgj-live::before{content:'';width:5px;height:5px;background:var(--rg-wine);border-radius:50%}
+#rg-refunds-v2 .rgj-route-stage{margin-top:20px;min-width:0}#rg-refunds-v2 .rgj-track{display:block;width:100%;height:auto;overflow:hidden}#rg-refunds-v2 .rgj-track-base{stroke:#cfb8af;stroke-width:1.5;stroke-dasharray:3 5}#rg-refunds-v2 .rgj-stop{fill:#f5ede6;stroke:#d9c9c0;stroke-width:1;animation-duration:3.6s;animation-timing-function:linear;animation-iteration-count:infinite}#rg-refunds-v2 .rgj-stop-icon{color:var(--rg-wine);animation-duration:3.6s;animation-timing-function:linear;animation-iteration-count:infinite}#rg-refunds-v2 .rgj-stop-1{animation-name:rg13Stop1}#rg-refunds-v2 .rgj-stop-2{animation-name:rg13Stop2}#rg-refunds-v2 .rgj-stop-3{animation-name:rg13Stop3}#rg-refunds-v2 .rgj-stop-icon-1{animation-name:rg13Icon1}#rg-refunds-v2 .rgj-stop-icon-2{animation-name:rg13Icon2}#rg-refunds-v2 .rgj-stop-icon-3{animation-name:rg13Icon3}
+/* 0→300ms hold on1; 300→780ms hop to2; 780→1080ms hold;
+   1080→1560ms hop to3; hold then fade/reset without a visible reverse trip. */
+#rg-refunds-v2 .rgj-parcel-hop{animation:rg13Hop 3.6s linear infinite;transform:translate(60px,64px);will-change:transform}#rg-refunds-v2 .rgj-parcel-cube{animation:rg13Squash 3.6s linear infinite;transform-origin:0 22px}#rg-refunds-v2 .rgj-arrival{color:#a75d61;opacity:0;animation:rg13Arrival 3.6s linear infinite}#rg-refunds-v2 .rgj-arrival-2{animation-delay:.78s}#rg-refunds-v2 .rgj-arrival-3{animation-delay:1.56s}
+@keyframes rg13Hop{0%,8.333%{transform:translate(60px,64px)}15%{transform:translate(120px,22px)}21.667%,30%{transform:translate(180px,64px)}36.667%{transform:translate(240px,22px)}43.333%,80%{transform:translate(300px,64px);opacity:1}87%,94%{transform:translate(300px,64px);opacity:0}95%{transform:translate(60px,64px);opacity:0}100%{transform:translate(60px,64px);opacity:1}}
+@keyframes rg13Squash{0%,21.667%,43.333%{transform:scale(1.08,.9)}4%,25%,47%,100%{transform:scale(1)}}
+@keyframes rg13Stop1{0%,80%{fill:#72383d;stroke:#72383d}90%,100%{fill:#f5ede6;stroke:#d9c9c0}}@keyframes rg13Stop2{0%,21%{fill:#f5ede6;stroke:#d9c9c0}21.667%,80%{fill:#72383d;stroke:#72383d}90%,100%{fill:#f5ede6;stroke:#d9c9c0}}@keyframes rg13Stop3{0%,42.5%{fill:#f5ede6;stroke:#d9c9c0}43.333%,80%{fill:#72383d;stroke:#72383d}90%,100%{fill:#f5ede6;stroke:#d9c9c0}}
+@keyframes rg13Icon1{0%,80%{color:#efe9e1}90%,100%{color:#72383d}}@keyframes rg13Icon2{0%,21%{color:#72383d}21.667%,80%{color:#efe9e1}90%,100%{color:#72383d}}@keyframes rg13Icon3{0%,42.5%{color:#72383d}43.333%,80%{color:#efe9e1}90%,100%{color:#72383d}}@keyframes rg13Arrival{0%{opacity:0;transform:scale(.7)}2%{opacity:.85}8.333%{opacity:0;transform:scale(1.15)}100%{opacity:0;transform:scale(1.15)}}
+#rg-refunds-v2 .rgj-nodes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:3px}#rg-refunds-v2 .rgj-node{min-width:0;text-align:center}#rg-refunds-v2 .rgj-node small{display:block;font-size:9px;color:var(--rg-wine);letter-spacing:.08em;font-weight:550;margin-bottom:7px}#rg-refunds-v2 .rgj-node strong{display:block;min-height:2.8em;font-size:14px;font-weight:550;line-height:1.4}#rg-refunds-v2 .rgj-node p{font-size:12px;line-height:1.5;margin:6px 0 0;color:var(--rg-muted)}
+#rg-refunds-v2 .rgj-journey-foot{position:relative;overflow:hidden;isolation:isolate;display:flex;align-items:center;justify-content:center;gap:10px;margin:24px 0 0;padding:16px;color:#fff;background:linear-gradient(110deg,#4d252a,#72383d);border:1px solid #9f6a6c;border-radius:13px;text-align:left;font-size:13px;font-weight:500;line-height:1.5;animation:rg13CoverageGlow 4.8s ease-in-out infinite}#rg-refunds-v2 .rgj-journey-foot svg{width:25px;height:25px}#rg-refunds-v2 .rgj-journey-foot::after{content:'';position:absolute;inset:-40% -30%;pointer-events:none;background:linear-gradient(110deg,transparent 40%,#ffffff25 48%,#ffffff55 50%,#ffffff25 52%,transparent 60%);transform:translateX(-100%);animation:rg13Shine 4.8s ease-in-out infinite;z-index:-1}@keyframes rg13Shine{0%,15%{transform:translateX(-100%)}45%,100%{transform:translateX(100%)}}@keyframes rg13CoverageGlow{0%,50%,100%{box-shadow:0 3px 12px #72383d14}30%{box-shadow:0 0 0 3px #b38a8722,0 8px 24px #72383d29}}
+#rg-refunds-v2 .rgj-scan{position:relative;z-index:2;border-bottom:1px solid var(--rg-line);background:var(--rg-paper)}#rg-refunds-v2 .rgj-scan-inner{display:flex;gap:8px;align-items:center;overflow-x:auto;padding:16px 0;scrollbar-width:thin}#rg-refunds-v2 .rgj-scan-label{display:flex;align-items:center;gap:8px;flex:none;font-size:10px;letter-spacing:.09em;color:var(--rg-wine);margin-right:8px}#rg-refunds-v2 .rgj-scan-label svg{width:18px;height:18px}#rg-refunds-v2 .rgj-chip{flex:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:10px 14px;font-size:12px;font-weight:500;line-height:1.4;color:var(--rg-ink);background:white;border:1px solid var(--rg-line);border-radius:30px;text-decoration:none;transition:background .2s,border-color .2s}#rg-refunds-v2 .rgj-chip:hover{background:var(--rg-cream);border-color:#b38a87}#rg-refunds-v2 .rgj-chip svg{width:14px;height:14px}
+#rg-refunds-v2 .rgj-glance{padding:54px 0}#rg-refunds-v2 .rgj-glance-head{display:flex;justify-content:space-between;gap:32px;align-items:end;margin-bottom:25px}#rg-refunds-v2 .rgj-eyebrow{font-size:10px;letter-spacing:.13em;color:var(--rg-wine);font-weight:550;margin-bottom:10px}#rg-refunds-v2 .rgj-glance-head h2{font-size:32px;max-width:500px;margin:0}#rg-refunds-v2 .rgj-glance-head>p{max-width:340px;margin:0;font-size:13px;color:var(--rg-muted)}#rg-refunds-v2 .rgj-trust-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}#rg-refunds-v2 .rgj-trust{min-width:0;padding:24px;background:linear-gradient(150deg,#fff,#f6f0e8);border:1px solid var(--rg-line);border-radius:18px}#rg-refunds-v2 .rgj-trust:nth-child(2){background:linear-gradient(150deg,#fff,#f7e9e6)}#rg-refunds-v2 .rgj-trust-icon{display:grid;place-items:center;width:42px;height:42px;background:var(--rg-cream);color:var(--rg-wine);border:1px solid #dec9c1;border-radius:12px;margin-bottom:18px}#rg-refunds-v2 .rgj-trust-icon svg{width:24px;height:24px}#rg-refunds-v2 .rgj-trust strong{display:block;font-size:18px;font-weight:550;line-height:1.35;margin-bottom:10px}#rg-refunds-v2 .rgj-trust p{margin:0;font-size:13px;line-height:1.65;color:var(--rg-muted)}
+#rg-refunds-v2 .rgj-policy{padding:54px 0 64px;background:linear-gradient(180deg,#faf5ef,#fffdf9);border-block:1px solid var(--rg-line)}#rg-refunds-v2 .rgj-section-head{display:flex;justify-content:space-between;align-items:center;gap:32px;margin-bottom:32px}#rg-refunds-v2 .rgj-section-head h2{font-size:34px;max-width:600px;margin:0}#rg-refunds-v2 .rgj-section-art{width:170px;height:auto;color:var(--rg-wine)}#rg-refunds-v2 .rgj-arrow-path{stroke-dasharray:4 5;animation:rg13Dash .9s linear infinite}@keyframes rg13Dash{to{stroke-dashoffset:-18}}
+#rg-refunds-v2 .rgj-faqs{display:grid;gap:16px}#rg-refunds-v2 .rgj-faq{display:grid;grid-template-columns:42px minmax(0,1fr);gap:22px;padding:28px;border:1px solid var(--rg-line);border-radius:18px;background:#fffdfb;scroll-margin-top:150px}#rg-refunds-v2 .rgj-faq:nth-child(3n+2){background:#fdf7f4}#rg-refunds-v2 .rgj-marker{display:grid;place-items:center;width:36px;height:36px;border:1px solid #d9c3bb;border-radius:11px;color:var(--rg-wine);background:var(--rg-cream);font-size:11px;font-weight:550}#rg-refunds-v2 .rgj-faq h3{font-size:22px;line-height:1.4;margin:1px 0 14px}#rg-refunds-v2 .rgj-faq p{color:#554d48;margin-bottom:12px}#rg-refunds-v2 .rgj-faq p:last-child{margin-bottom:0}#rg-refunds-v2 .rgj-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0}#rg-refunds-v2 .rgj-steps p{padding:16px;font-size:14px;border:1px solid var(--rg-line);border-radius:11px;background:#fff;margin:0;line-height:1.6}#rg-refunds-v2 .rgj-emphasis{padding:16px 18px;border:1px solid #dec3bc;border-radius:12px;background:var(--rg-rose);font-size:17px!important;line-height:1.55!important;letter-spacing:0!important;color:var(--rg-wine-deep)!important;margin:20px 0 14px!important}
+#rg-refunds-v2 .rgj-end{padding:60px 0;background:linear-gradient(145deg,#fff,#f7ede3)}#rg-refunds-v2 .rgj-end-grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:24px}#rg-refunds-v2 .rgj-shipping,#rg-refunds-v2 .rgj-support{position:relative;min-width:0;border-radius:20px;padding:30px;border:1px solid var(--rg-line)}#rg-refunds-v2 .rgj-shipping{background:#fff}#rg-refunds-v2 .rgj-shipping h3{font-size:25px;line-height:1.35;margin:16px 0 20px}#rg-refunds-v2 .rgj-shipping p{color:#554d48}#rg-refunds-v2 .rgj-truck-art{display:block;width:180px;max-width:100%;height:auto;color:var(--rg-wine);margin-bottom:16px}#rg-refunds-v2 .rgj-truck-body{animation:rg13Suspension .24s linear infinite}#rg-refunds-v2 .rgj-wheel{transform-box:view-box;animation:rg13Wheel .55s linear infinite}#rg-refunds-v2 .rgj-road{animation:rg13Road .45s linear infinite}#rg-refunds-v2 .rgj-wind{animation:rg13Wind .5s linear infinite}@keyframes rg13Suspension{0%,100%{transform:translateY(0)}50%{transform:translateY(-1px)}}@keyframes rg13Wheel{to{transform:rotate(360deg)}}@keyframes rg13Road{to{stroke-dashoffset:-30}}@keyframes rg13Wind{0%{opacity:.2;transform:translateX(4px)}50%{opacity:.7}100%{opacity:.2;transform:translateX(-2px)}}
+#rg-refunds-v2 .rgj-policy-link{display:inline-flex;align-items:center;gap:8px;text-decoration:underline}#rg-refunds-v2 .rgj-policy-link svg{width:18px;height:18px}#rg-refunds-v2 .rgj-support{color:var(--rg-cream);background:linear-gradient(145deg,#4d252a,#72383d);overflow:hidden}#rg-refunds-v2 .rgj-support p{position:relative;z-index:1}#rg-refunds-v2 .rgj-support a{color:var(--rg-cream)}#rg-refunds-v2 .rgj-help-art{position:absolute;right:20px;bottom:20px;width:130px;height:130px;opacity:.07}#rg-refunds-v2 .rgj-divider{font-size:11px;color:#c4a9a4;letter-spacing:.2em;margin-bottom:24px}#rg-refunds-v2 .rgj-contact{position:relative;z-index:1;display:inline-flex;align-items:center;gap:12px;min-height:46px;padding:12px 18px;border-radius:12px;border:1px solid #ffffff40;background:var(--rg-cream);color:var(--rg-wine-deep)!important;text-decoration:none;font-size:14px;font-weight:500;transition:transform .2s,background .2s}#rg-refunds-v2 .rgj-contact:hover{transform:translateY(-2px);background:#fff}#rg-refunds-v2 .rgj-contact svg{width:18px;height:18px}
+@media(max-width:1023px){#rg-refunds-v2 .rgj-hero-grid{gap:30px;padding:44px 0;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#rg-refunds-v2 .rgj-journey{padding:24px 18px}#rg-refunds-v2 .rgj-journey-top h2{font-size:23px}#rg-refunds-v2 .rgj-end-grid{grid-template-columns:1fr}#rg-refunds-v2 .rgj-glance-head{align-items:start}#rg-refunds-v2 .rgj-glance-head h2{font-size:29px}}
+@media(max-width:767px){#rg-refunds-v2{font-size:15px;line-height:1.7}#rg-refunds-v2 .rgj-wrap{width:calc(100% - 32px)}#rg-refunds-v2 .rgj-hero-grid{grid-template-columns:1fr;gap:28px;padding:32px 0}#rg-refunds-v2 h1{font-size:34px;max-width:500px;margin-bottom:18px}#rg-refunds-v2 .rgj-kicker{font-size:9px;letter-spacing:.08em;margin-bottom:16px}#rg-refunds-v2 .rgj-intro{font-size:15px}#rg-refunds-v2 .rgj-territory{font-size:12px;margin-top:18px;padding:14px}#rg-refunds-v2 .rgj-journey{padding:22px 16px;border-radius:19px}#rg-refunds-v2 .rgj-journey-top h2{font-size:22px;max-width:220px}#rg-refunds-v2 .rgj-live{font-size:8px}#rg-refunds-v2 .rgj-route-stage{margin-top:14px}#rg-refunds-v2 .rgj-node strong{min-height:2.9em;font-size:13px;line-height:1.45}#rg-refunds-v2 .rgj-node small{font-size:8px;margin-bottom:5px}#rg-refunds-v2 .rgj-node p{font-size:11.5px;line-height:1.5;margin-top:7px}#rg-refunds-v2 .rgj-journey-foot{padding:14px 12px;font-size:12px;margin-top:20px;gap:9px}#rg-refunds-v2 .rgj-journey-foot svg{width:23px;height:23px}#rg-refunds-v2 .rgj-glance{padding:34px 0}#rg-refunds-v2 .rgj-glance-head{display:block;margin-bottom:20px}#rg-refunds-v2 .rgj-glance-head h2{font-size:26px}#rg-refunds-v2 .rgj-glance-head>p{margin:12px 0 0;font-size:12px}#rg-refunds-v2 .rgj-trust-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}#rg-refunds-v2 .rgj-trust{padding:14px 9px;border-radius:13px}#rg-refunds-v2 .rgj-trust-icon{width:33px;height:33px;border-radius:10px;margin-bottom:13px}#rg-refunds-v2 .rgj-trust-icon svg{width:21px;height:21px}#rg-refunds-v2 .rgj-trust strong{min-height:4.35em;font-size:13px;line-height:1.45;margin-bottom:10px}#rg-refunds-v2 .rgj-trust p{font-size:12px;line-height:1.55;overflow-wrap:anywhere}#rg-refunds-v2 .rgj-policy{padding:36px 0 40px}#rg-refunds-v2 .rgj-section-head{gap:12px;align-items:start;flex-direction:column;margin-bottom:24px}#rg-refunds-v2 .rgj-section-head h2{font-size:27px}#rg-refunds-v2 .rgj-section-art{width:140px;height:auto}#rg-refunds-v2 .rgj-faq{grid-template-columns:30px minmax(0,1fr);gap:12px;padding:20px 14px;border-radius:15px;scroll-margin-top:145px}#rg-refunds-v2 .rgj-marker{width:28px;height:28px;border-radius:8px;font-size:9px}#rg-refunds-v2 .rgj-faq h3{font-size:19px;line-height:1.4;margin:0 0 12px}#rg-refunds-v2 .rgj-steps{grid-template-columns:1fr;gap:8px}#rg-refunds-v2 .rgj-steps p{padding:12px;font-size:13px}#rg-refunds-v2 .rgj-emphasis{padding:14px;font-size:15px!important}#rg-refunds-v2 .rgj-end{padding:36px 0}#rg-refunds-v2 .rgj-shipping,#rg-refunds-v2 .rgj-support{padding:22px 18px;border-radius:17px}#rg-refunds-v2 .rgj-shipping h3{font-size:21px}#rg-refunds-v2 .rgj-truck-art{width:155px;margin-bottom:14px}#rg-refunds-v2 .rgj-contact{font-size:13px}}
+@media(max-width:359px){#rg-refunds-v2 h1{font-size:31px}#rg-refunds-v2 .rgj-wrap{width:calc(100% - 28px)}#rg-refunds-v2 .rgj-journey{padding-inline:12px}#rg-refunds-v2 .rgj-nodes{gap:5px}#rg-refunds-v2 .rgj-node strong{font-size:12px;min-height:4.35em}#rg-refunds-v2 .rgj-node p{font-size:11px}#rg-refunds-v2 .rgj-trust{padding-inline:7px}#rg-refunds-v2 .rgj-trust strong{font-size:12px}}
+@media(prefers-reduced-motion:reduce){#rg-refunds-v2 *,#rg-refunds-v2 *::before,#rg-refunds-v2 *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}#rg-refunds-v2 .rgj-parcel-hop{transform:translate(180px,64px)}#rg-refunds-v2 .rgj-arrival{opacity:0}}
+
+</style>
+<main id="rg-refunds-v2">
+<section aria-labelledby="rgj-title" class="rgj-hero">
+<div class="rgj-wrap rgj-hero-grid">
+<div>
+<h1 id="rgj-title">RETURN  AND  REFUND  POLICY </h1>
+<div class="rgj-intro">
+<p>At ROUN GROUN, we understand that your active lifestyle demands gear that works for you. If something doesn't meet your expectations, our returns and refund policy is designed to make the process as seamless as your next adventure.</p>
+<p>Here are answers to common questions about our Returns and Refunds Policy to make the process smooth and hassle-free.</p>
+</div>
+<p class="rgj-territory"><strong>This page answers for the territory or INDIA, for International shipping or returns, please contact - </strong><a href="mailto:help@roungroun.com">help@roungroun.com</a></p>
+</div>
+<div aria-label="A clear three-step return journey: start a return, return shipping is covered across India, and refund is processed after inspection." class="rgj-journey">
+<div class="rgj-journey-top">
+<h2>Your return journey, clearly mapped.</h2>
+<span class="rgj-live">Always moving</span>
+</div>
+<div class="rgj-route-stage"><svg aria-hidden="true" class="rgj-track" fill="none" viewbox="0 0 360 144"><path class="rgj-track-base" d="M60 106H300"></path><g transform="translate(60 106)"><circle class="rgj-stop rgj-stop-1" r="23"></circle><g class="rgj-stop-icon rgj-stop-icon-1" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(-12 -12)"><path d="M8 4H6a3 3 0 0 0-3 3v3m0 0 3-3m-3 3L0 7" transform="translate(2 0)"></path><path d="m8 11 6-3 7 3v8l-7 3-6-3Z" fill="currentColor" opacity=".08"></path><path d="m8 11 6-3 7 3v8l-7 3-6-3Zm0 0 6 3 7-3M14 14v8M11 9.5l7 3"></path></g><g class="rgj-arrival rgj-arrival-1" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M-31-4l-7-2M31-4l7-2M-23-24l-5-5M23-24l5-5M0-33v-6"></path></g></g><g transform="translate(180 106)"><circle class="rgj-stop rgj-stop-2" r="23"></circle><g class="rgj-stop-icon rgj-stop-icon-2" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(-12 -12)"><path d="M2 5h12v12H2ZM14 9h4l4 5v3h-8Z" fill="currentColor" opacity=".07"></path><path d="M2 5h12v12H2ZM14 9h4l4 5v3h-8M16.5 9v5H22"></path><circle cx="6" cy="18" fill="var(--rg-paper)" r="2.5"></circle><circle cx="18" cy="18" fill="var(--rg-paper)" r="2.5"></circle><path d="M5 9h6M5 12h4"></path></g><g class="rgj-arrival rgj-arrival-2" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M-31-4l-7-2M31-4l7-2M-23-24l-5-5M23-24l5-5M0-33v-6"></path></g></g><g transform="translate(300 106)"><circle class="rgj-stop rgj-stop-3" r="23"></circle><g class="rgj-stop-icon rgj-stop-icon-3" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" transform="translate(-12 -12)"><path d="M6 3h12v19l-3-2-3 2-3-2-3 2Z" fill="currentColor" opacity=".07"></path><path d="M6 3h12v19l-3-2-3 2-3-2-3 2ZM10 7h4M10 10h4m-4 5 2 2 4-4"></path></g><g class="rgj-arrival rgj-arrival-3" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M-31-4l-7-2M31-4l7-2M-23-24l-5-5M23-24l5-5M0-33v-6"></path></g></g><g class="rgj-parcel-hop"><g class="rgj-parcel-cube" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="0" cy="24" fill="#322d29" opacity=".1" rx="16" ry="3"></ellipse><path d="M-17-8 0-16l17 8v22L0 22l-17-8Z" fill="#72383d" stroke="#4d252a" stroke-width="1.3"></path><path d="M-17-8 0 0l17-8M0 0v22M-9-12l17 8v8" stroke="#efe9e1" stroke-width="1.5"></path><path d="M-12 7l6 3" stroke="#efe9e1" stroke-width="1.5"></path></g></g></svg><div class="rgj-nodes">
+<div class="rgj-node">
+
+<div><small>STEP 01</small><strong>Start the return</strong><p>Click return in Orders</p></div>
+</div>
+<div class="rgj-node">
+
+<div><small>STEP 02</small><strong>Return shipping covered</strong><p>Across India</p></div>
+</div>
+<div class="rgj-node">
+
+<div><small>STEP 03</small><strong>Refund after inspection</strong><p>Email notification follows</p></div>
+</div>
+</div></div>
+<div class="rgj-journey-foot">
+<svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z" fill="currentColor" opacity=".08"></path><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z"></path><path d="m8 12 3 3 5-6"></path></svg>
+          ROUN GROUN covers return shipping across India
+        </div>
+</div>
+</div>
+</section>
+<nav aria-label="Returns policy sections" class="rgj-scan">
+<div class="rgj-wrap rgj-scan-inner">
+<span class="rgj-scan-label"><svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 5 5"></path></svg>QUICK FIND</span>
+<a class="rgj-chip" href="#rgj-cancel">Cancellation <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></a>
+<a class="rgj-chip" href="#rgj-window">Return window <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></a>
+<a class="rgj-chip" href="#rgj-start">Start a return <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></a>
+<a class="rgj-chip" href="#rgj-refund">Refunds <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></a>
+<a class="rgj-chip" href="#rgj-cost">Return shipping <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></a>
+<a class="rgj-chip" href="#rgj-eligibility">Eligibility <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></a>
+</div>
+</nav>
+<section aria-label="Policy at a glance" class="rgj-glance">
+<div class="rgj-wrap">
+<div class="rgj-glance-head">
+<div><p class="rgj-eyebrow">POLICY AT A GLANCE</p><h2>The details that matter most.</h2></div>
+<p>The complete policy remains fully visible below, with every condition kept in place.</p>
+</div>
+<div class="rgj-trust-grid">
+<div class="rgj-trust">
+<span class="rgj-trust-icon"><svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect fill="currentColor" height="16" opacity=".08" rx="3" width="18" x="3" y="5"></rect><rect height="16" rx="3" width="18" x="3" y="5"></rect><path d="M7 3v4m10-4v4M3 10h18M8 14h8l-4 5"></path></svg></span>
+<strong>7-day return window</strong>
+<p>Returns can be initiated within 7 days of delivery.</p>
+</div>
+<div class="rgj-trust">
+<span class="rgj-trust-icon"><svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z" fill="currentColor" opacity=".08"></path><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z"></path><path d="m8 12 3 3 5-6"></path></svg></span>
+<strong>Return shipping covered</strong>
+<p>ROUN GROUN covers the return shipping cost across India.</p>
+</div>
+<div class="rgj-trust">
+<span class="rgj-trust-icon"><svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" fill="currentColor" opacity=".08" r="9"></circle><circle cx="12" cy="12" r="9"></circle><path d="M12 6.5V12l3.5 2"></path><circle cx="12" cy="12" fill="currentColor" r=".6"></circle></svg></span>
+<strong>2–3 business days</strong>
+<p>Refunds to the original payment method are typically processed in this period.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="rgj-policy">
+<div class="rgj-wrap">
+<header class="rgj-section-head">
+<div><p class="rgj-eyebrow">THE COMPLETE POLICY</p><h2>FAQs About Returns and Refunds</h2></div>
+<svg aria-hidden="true" class="rgj-section-art" fill="none" viewbox="0 0 210 100"><path class="rgj-arrow-path" d="M50 66H76c44 0 32-36 74-36h28" stroke="currentColor" stroke-width="1.8"></path><path d="m169 21 9 9-9 9" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path><circle cx="30" cy="66" fill="#f7e6e5" r="19" stroke="currentColor" stroke-width="1.6"></circle><path d="m22 66 6 6 11-12" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</header>
+<div class="rgj-faqs">
+<article class="rgj-faq" id="rgj-cancel">
+<span aria-hidden="true" class="rgj-marker">01</span>
+<div><h3><strong> Can I cancel my order from Roun Groun ?</strong></h3><p><strong>Yes</strong>, you can cancel your order before it has been shipped. <br/>Simply log in to your account, go to your order details, and click on the cancel button. If you face any issues, ROUN GROUN customer support team is here to assist you.</p></div>
+</article>
+<article class="rgj-faq" id="rgj-window">
+<span aria-hidden="true" class="rgj-marker">02</span>
+<div><h3><strong> When can I return items from Roun Groun ?</strong></h3><p>If the fitness gear you purchased doesn't fit your needs, returning it is easy.<br/><strong>You can return within 7 days of delivery</strong>, and we'll take care of the rest.</p></div>
+</article>
+<article class="rgj-faq" id="rgj-start">
+<span aria-hidden="true" class="rgj-marker">03</span>
+<div>
+<h3><strong> How do I initiate a return on Roun Groun website?</strong></h3>
+<p>To initiate a return:</p>
+<div class="rgj-steps">
+<p>- Log in to your ROUN GROUN account (top right in the header).</p>
+<p>- Navigate to "Orders" tab.</p>
+<p>- Choose the item you wish to return and click on return button.</p>
+</div>
+<p>And with a single click, your cancellation and return will be taken care of.</p>
+</div>
+</article>
+<article class="rgj-faq" id="rgj-refund">
+<span aria-hidden="true" class="rgj-marker">04</span>
+<div><h3><strong> Will I get a refund for my return ?</strong></h3><p><strong>Yes</strong>, a refund will be processed once we receive the returned item and complete an inspection to ensure it meets our return criteria. <br/><em><strong>You will be notified via email once your refund is initiated.</strong></em><br/>Refunds to your original payment method are typically processed within 2-3 business days—because we know every moment counts for our community of go-getters.</p></div>
+</article>
+<article class="rgj-faq">
+<span aria-hidden="true" class="rgj-marker">05</span>
+<div><h3><strong> How will I receive my refund ?</strong></h3><p>- <u>For prepaid orders</u>, the refund will be credited back to the original payment method within 2 - 3 business days after the return is received and approved.</p><p>- <u>For COD (Cash on Delivery) orders</u>, you will need to fill out a form providing your bank account details. Once verified, the refund will be transferred to your account within 2 business days.</p></div>
+</article>
+<article class="rgj-faq" id="rgj-cost">
+<span aria-hidden="true" class="rgj-marker">06</span>
+<div><h3><strong> Who covers the return shipping costs ?</strong></h3><p>ROUN GROUN will cover the return's entire shipping costs across the territory of INDIA. <br/><strong>For International shipping and returns - contact </strong><a href="mailto:help@roungroun.com">help@roungroun.com</a></p></div>
+</article>
+<article class="rgj-faq" id="rgj-eligibility">
+<span aria-hidden="true" class="rgj-marker">07</span>
+<div>
+<h3><strong><strong> What items are not eligible for return ?</strong></strong></h3>
+<p>Certain items may not be eligible for return, such as:</p>
+<p>- Apparels that have been used, washed, or damaged by the customer.<br/>- Certain Apparels and equipments which are non-reusable or one-time use product. cannot be returned.<br/>- Items beyond the 7-day return window after the delivery.</p>
+<p>- Some products, like single-use gear or products with a focus on hygiene, are marked non-returnable to ensure the safety and integrity of your purchases.</p>
+<h3 class="rgj-emphasis"><em><strong>When a product is non returnable, it will be highlighted in the product page.</strong></em></h3>
+<p>We carefully design these policies to maintain the quality you expect from ROUN GROUN.</p>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="rgj-end">
+<div class="rgj-wrap rgj-end-grid">
+<div class="rgj-shipping">
+<svg aria-hidden="true" class="rgj-truck-art" fill="none" viewbox="0 0 180 118">
+<path class="rgj-road" d="M6 104h168" stroke="#d1c7bd" stroke-dasharray="18 12" stroke-width="2"></path>
+<g class="rgj-wind" stroke="#b38a87" stroke-linecap="round" stroke-width="2"><path d="M5 49h22M11 61h17M3 73h22"></path></g>
+<g class="rgj-truck-body" stroke="#72383d" stroke-linejoin="round" stroke-width="1.8">
+<rect fill="#f1e4df" height="53" rx="5" width="80" x="35" y="30"></rect>
+<path d="M115 47h21c4 0 7 2 9 5l15 22v11h-45Z" fill="#72383d"></path>
+<path d="M123 51h11c2 0 3 1 5 3l10 15h-26Z" fill="#d1c7bd" stroke="#efe9e1" stroke-width="1"></path>
+<path d="M42 36h66v40H42" stroke="#c8a7a1" stroke-width="1"></path>
+<path d="M33 83h129v7H33Z" fill="#4d252a"></path><path d="M123 75h5M156 77h5" stroke="#efe9e1" stroke-width="2"></path>
+<path d="M66 47h21a6 6 0 0 1 0 12H74m-8-12 5-5m-5 5 5 5" stroke="#72383d" stroke-linecap="round" stroke-width="2"></path>
+</g>
+<g class="rgj-wheel" style="transform-origin:57px 89px"><circle cx="57" cy="89" fill="#322d29" r="11"></circle><circle cx="57" cy="89" fill="#efe9e1" r="6"></circle><path d="M57 84v10m-5-5h10" stroke="#847269" stroke-width="1.5"></path><circle cx="57" cy="89" fill="#72383d" r="2"></circle></g>
+<g class="rgj-wheel" style="transform-origin:138px 89px"><circle cx="138" cy="89" fill="#322d29" r="11"></circle><circle cx="138" cy="89" fill="#efe9e1" r="6"></circle><path d="M138 84v10m-5-5h10" stroke="#847269" stroke-width="1.5"></path><circle cx="138" cy="89" fill="#72383d" r="2"></circle></g>
+</svg>
+<h3><strong>- How long does it take to ship return or replaced products within INDIA?</strong></h3>
+<p> Shipping products within India typically takes anywhere between <strong>2 to 4 business days</strong>, depending on the availability of courier services in specific pin-codes and business holidays.</p>
+<p>Please note that delivery timelines may vary based on the destination, courier partner serviceability, and unforeseen delays.</p>
+<p>At ROUN GROUN, we strive to ensure timely dispatch and delivery of all orders to provide you with the best possible service.</p>
+<p>To learn more about our shipping policy, <a class="rgj-policy-link" href="https://testarea.roungroun.com/shipping-policy/">Click here <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></a></p>
+</div>
+<aside class="rgj-support">
+<div aria-hidden="true" class="rgj-divider">---***---</div>
+<svg aria-hidden="true" class="rgj-help-art" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M5 3h14a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-8l-7 4v-4a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Z"></path><path d="M7 9h10M7 13h7"></path></svg>
+<p>For any queries regarding returns or refunds, feel free to contact our customer support team via email at <a href="mailto:help@roungroun.com"><strong>help@roungroun.com</strong></a></p>
+<p>Thank you for being part of the ROUN GROUN community.<br/>At ROUN GROUN, we’re redefining fitness and adventure gear with sustainability at heart. Thank you for choosing us to support your active lifestyle—together, we’re building a greener future, one adventure at a time.</p>
+<p><em>If you have any other queries or you couldn't find what you’re looking for, You can reach out to us directly -</em></p>
+<p>ROUN GROUN IND. <br/>East Division – 562114<br/>Bengaluru, Karnataka INDIA</p>
+<a class="rgj-contact" href="/contact">Contact  us <svg aria-hidden="true" class="" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M4 12h16m-6-6 6 6-6 6"></path></svg></a>
+</aside>
+</div>
+</section>
+</main>
+<!-- /wp:html -->

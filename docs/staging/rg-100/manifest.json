@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-04",
+  "origins": {
+    "staging": "https://testarea.roungroun.com",
+    "production": "https://roungroun.com"
+  },
+  "policyPaths": [
+    "/refund-returns/",
+    "/privacy-policy/",
+    "/shipping-policy/",
+    "/terms-and-conditions/"
+  ],
+  "products": [
+    {
+      "id": 77,
+      "path": "/product/roun-groun-drop-set-pin-steel-construction/",
+      "weight": 0.07
+    },
+    {
+      "id": 1099,
+      "path": "/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+      "weight": 0.108
+    },
+    {
+      "id": 1197,
+      "path": "/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+      "weight": 1.4
+    },
+    {
+      "id": 938,
+      "path": "/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+      "weight": 0.08
+    },
+    {
+      "id": 1063,
+      "path": "/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+      "weight": 0.5
+    },
+    {
+      "id": 1044,
+      "path": "/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+      "weight": 0.02
+    }
+  ]
+}
