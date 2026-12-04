@@ -61,3 +61,9 @@ Do not close a task issue merely because code was written. Follow the project's 
 ## Honest coordination
 
 GitHub Issues and branches are coordination mechanisms, not atomic locks. They cannot reveal another agent's local or unpushed work. Never claim that simultaneous edits are impossible or that unpushed changes have been detected. Agents must publish plans and branches early and communicate when overlap is discovered.
+
+## Standing owner instructions for policy changes
+
+Read [docs/policies/STANDING-INSTRUCTIONS.md](docs/policies/STANDING-INSTRUCTIONS.md) before any policy-related change. The owner requires review of all policy pages and relevant primary sources, reconciliation of related clauses, preservation of existing policies and page design, and reporting every policy change in both the ChatGPT conversation and GitHub. Use narrow text changes with before/after records and live verification.
+
+Return processing is one day; customer receipt of funds depends on the bank's working days and instant-payment support. Do not turn this into a one-day bank-credit guarantee. Merchant-arranged courier pickup requires no customer-printed label.
