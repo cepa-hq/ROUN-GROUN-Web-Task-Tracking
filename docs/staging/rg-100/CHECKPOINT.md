@@ -1,5 +1,5 @@
-# RG-100 checkpoint — before staging saves
+# RG-100 checkpoint — staging complete
 
-4 December 2026 (India). Owner authorizes staging mirror. Source site verified testarea.roungroun.com. Full current four policies reviewed. Seven Returns and five Privacy exact replacements prepared and each matched once. CSS/scripts/SVGs/IDs/headings unchanged. Shipping and Terms need no change. Public source snapshots saved here before mutation; no customer/account data included.
+4December2026 India. Policy edits and four band Google fields saved/read back. Staging sitemap stale-host cache refreshed; XML correct. Public comparison216passed,1production cache duplicate failure. Production native save was rejected by automatic approval review; no bypass/save. Owner's separate permission question pending. Native save added empty review-brand/MPN placeholders; no review data changed. No site source/plugin code changes; existing design versions retained. See README and PUBLISH-CHECKLIST for exact scope, evidence and limits.
 
-Staging band variations1100/1101 still have _wc_gla_multipack=5 and _wc_gla_is_bundle=yes; native correction to blank/no is pending. Product descriptions/specs/source bridge and brighter logo are already present. No live Google resync from staging is authorized or needed. Readback and publication checklist pending.
+Pre-save checkpoint d8524f74117e5ed38732293a101217f3f4146bcb. Next step only if owner approves: native unchanged production Sitemap save, fresh XML check, update report/checkpoint. No production deployment or arbitrary DB restore authorized.

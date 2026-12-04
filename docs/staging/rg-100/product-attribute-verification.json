@@ -1,0 +1,26 @@
+{
+  "1100": {
+    "before": {
+      "_wc_gla_multipack": "5",
+      "_wc_gla_isBundle": "yes"
+    },
+    "after": {
+      "_wc_gla_multipack": null,
+      "_wc_gla_isBundle": "no"
+    },
+    "protectedFieldsUnchanged": true,
+    "otherMetadataUnchanged": false
+  },
+  "1101": {
+    "before": {
+      "_wc_gla_multipack": "5",
+      "_wc_gla_isBundle": "yes"
+    },
+    "after": {
+      "_wc_gla_multipack": null,
+      "_wc_gla_isBundle": "no"
+    },
+    "protectedFieldsUnchanged": true,
+    "otherMetadataUnchanged": false
+  }
+}

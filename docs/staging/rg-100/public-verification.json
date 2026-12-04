@@ -1,0 +1,1551 @@
+{
+  "date": "2026-12-04",
+  "scope": "Anonymous public GET regression, no write/sync/purchase",
+  "passed": 216,
+  "failed": 1,
+  "checks": [
+    {
+      "name": "staging /refund-returns/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /privacy-policy/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /shipping-policy/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /terms-and-conditions/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-77/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1099/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1197/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-938/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1063/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1044/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging / HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /shop/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /robots.txt HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /sitemap_index.xml HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /refund-returns/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /privacy-policy/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /shipping-policy/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /terms-and-conditions/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-77/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1099/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1197/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-938/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1063/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1044/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production / HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /shop/ HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /robots.txt HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "production /sitemap_index.xml HTTP 200",
+      "passed": true
+    },
+    {
+      "name": "staging /refund-returns/ single title",
+      "passed": true
+    },
+    {
+      "name": "staging /refund-returns/ single description",
+      "passed": true
+    },
+    {
+      "name": "staging /refund-returns/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging /refund-returns/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /refund-returns/ single title",
+      "passed": true
+    },
+    {
+      "name": "production /refund-returns/ single description",
+      "passed": true
+    },
+    {
+      "name": "production /refund-returns/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "production /refund-returns/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /refund-returns/ no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production /refund-returns/ indexable",
+      "passed": true
+    },
+    {
+      "name": "/refund-returns/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/refund-returns/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/refund-returns/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "/refund-returns/ policy main wording parity",
+      "passed": true
+    },
+    {
+      "name": "staging /privacy-policy/ single title",
+      "passed": true
+    },
+    {
+      "name": "staging /privacy-policy/ single description",
+      "passed": true
+    },
+    {
+      "name": "staging /privacy-policy/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging /privacy-policy/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /privacy-policy/ single title",
+      "passed": true
+    },
+    {
+      "name": "production /privacy-policy/ single description",
+      "passed": true
+    },
+    {
+      "name": "production /privacy-policy/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "production /privacy-policy/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /privacy-policy/ no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production /privacy-policy/ indexable",
+      "passed": true
+    },
+    {
+      "name": "/privacy-policy/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/privacy-policy/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/privacy-policy/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "/privacy-policy/ policy main wording parity",
+      "passed": true
+    },
+    {
+      "name": "staging /shipping-policy/ single title",
+      "passed": true
+    },
+    {
+      "name": "staging /shipping-policy/ single description",
+      "passed": true
+    },
+    {
+      "name": "staging /shipping-policy/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging /shipping-policy/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /shipping-policy/ single title",
+      "passed": true
+    },
+    {
+      "name": "production /shipping-policy/ single description",
+      "passed": true
+    },
+    {
+      "name": "production /shipping-policy/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "production /shipping-policy/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /shipping-policy/ no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production /shipping-policy/ indexable",
+      "passed": true
+    },
+    {
+      "name": "/shipping-policy/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/shipping-policy/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/shipping-policy/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "/shipping-policy/ policy main wording parity",
+      "passed": true
+    },
+    {
+      "name": "staging /terms-and-conditions/ single title",
+      "passed": true
+    },
+    {
+      "name": "staging /terms-and-conditions/ single description",
+      "passed": true
+    },
+    {
+      "name": "staging /terms-and-conditions/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging /terms-and-conditions/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /terms-and-conditions/ single title",
+      "passed": true
+    },
+    {
+      "name": "production /terms-and-conditions/ single description",
+      "passed": true
+    },
+    {
+      "name": "production /terms-and-conditions/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "production /terms-and-conditions/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /terms-and-conditions/ no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production /terms-and-conditions/ indexable",
+      "passed": true
+    },
+    {
+      "name": "/terms-and-conditions/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/terms-and-conditions/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/terms-and-conditions/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "/terms-and-conditions/ policy main wording parity",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-77/ single title",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-77/ single description",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-77/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-77/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "staging product77 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "staging product77 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-77/ single title",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-77/ single description",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-77/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-77/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-77/ no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-77/ indexable",
+      "passed": true
+    },
+    {
+      "name": "production product77 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "production product77 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-77/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-77/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-77/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1099/ single title",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1099/ single description",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1099/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1099/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "staging product1099 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "staging product1099 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1099/ single title",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1099/ single description",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1099/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1099/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1099/ no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1099/ indexable",
+      "passed": true
+    },
+    {
+      "name": "production product1099 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "production product1099 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1099/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1099/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1099/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1197/ single title",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1197/ single description",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1197/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1197/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "staging product1197 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "staging product1197 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1197/ single title",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1197/ single description",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1197/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1197/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1197/ no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1197/ indexable",
+      "passed": true
+    },
+    {
+      "name": "production product1197 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "production product1197 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1197/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1197/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1197/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-938/ single title",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-938/ single description",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-938/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-938/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "staging product938 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "staging product938 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-938/ single title",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-938/ single description",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-938/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-938/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-938/ no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-938/ indexable",
+      "passed": true
+    },
+    {
+      "name": "production product938 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "production product938 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-938/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-938/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-938/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1063/ single title",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1063/ single description",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1063/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1063/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "staging product1063 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "staging product1063 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1063/ single title",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1063/ single description",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1063/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1063/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1063/ no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1063/ indexable",
+      "passed": true
+    },
+    {
+      "name": "production product1063 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "production product1063 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1063/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1063/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1063/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1044/ single title",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1044/ single description",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1044/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging /product-ID-1044/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "staging product1044 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "staging product1044 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1044/ single title",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1044/ single description",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1044/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1044/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1044/ no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production /product-ID-1044/ indexable",
+      "passed": true
+    },
+    {
+      "name": "production product1044 one Product entity",
+      "passed": true
+    },
+    {
+      "name": "production product1044 written-spec weight",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1044/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1044/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/product-ID-1044/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "staging / single title",
+      "passed": true
+    },
+    {
+      "name": "staging / single description",
+      "passed": true
+    },
+    {
+      "name": "staging / self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging / valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production / single title",
+      "passed": true
+    },
+    {
+      "name": "production / single description",
+      "passed": true
+    },
+    {
+      "name": "production / self canonical",
+      "passed": true
+    },
+    {
+      "name": "production / valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production / no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production / indexable",
+      "passed": true
+    },
+    {
+      "name": "/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "staging /shop/ single title",
+      "passed": true
+    },
+    {
+      "name": "staging /shop/ single description",
+      "passed": true
+    },
+    {
+      "name": "staging /shop/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "staging /shop/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /shop/ single title",
+      "passed": true
+    },
+    {
+      "name": "production /shop/ single description",
+      "passed": true
+    },
+    {
+      "name": "production /shop/ self canonical",
+      "passed": true
+    },
+    {
+      "name": "production /shop/ valid JSON-LD",
+      "passed": true
+    },
+    {
+      "name": "production /shop/ no staging hostname",
+      "passed": true
+    },
+    {
+      "name": "production /shop/ indexable",
+      "passed": true
+    },
+    {
+      "name": "/shop/ SEO titles parity",
+      "passed": true
+    },
+    {
+      "name": "/shop/ SEO description parity",
+      "passed": true
+    },
+    {
+      "name": "/shop/ SEO robots parity",
+      "passed": true
+    },
+    {
+      "name": "staging physical crawl block retained",
+      "passed": true
+    },
+    {
+      "name": "production crawl allowed",
+      "passed": true
+    },
+    {
+      "name": "staging Shop appears once in sitemap",
+      "passed": true
+    },
+    {
+      "name": "production Shop appears once in sitemap",
+      "passed": false
+    },
+    {
+      "name": "sitemap destination parity",
+      "passed": true
+    }
+  ],
+  "snapshots": {
+    "staging:/refund-returns/": {
+      "titles": [
+        "Returns & Refund Policy | Roun Groun"
+      ],
+      "description": [
+        "Read Roun Groun's cancellation, return and refund policy, including the return window, eligibility, return shipping and refund processing."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/refund-returns/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "54b5d2a7df7a5071fcf1ec2f4c3cd741fa4108875ccfef0a9d7b2da8c93475b3"
+    },
+    "production:/refund-returns/": {
+      "titles": [
+        "Returns & Refund Policy | Roun Groun"
+      ],
+      "description": [
+        "Read Roun Groun's cancellation, return and refund policy, including the return window, eligibility, return shipping and refund processing."
+      ],
+      "canonical": [
+        "https://roungroun.com/refund-returns/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "54b5d2a7df7a5071fcf1ec2f4c3cd741fa4108875ccfef0a9d7b2da8c93475b3"
+    },
+    "staging:/privacy-policy/": {
+      "titles": [
+        "Privacy Policy | Roun Groun"
+      ],
+      "description": [
+        "Learn what information Roun Groun collects, how it is used and protected, and your choices about cookies and personal information."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/privacy-policy/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "f0956608d58104d0f231d914162150b7e97bf73b0a90e00d0bd26dc58f230d5f"
+    },
+    "production:/privacy-policy/": {
+      "titles": [
+        "Privacy Policy | Roun Groun"
+      ],
+      "description": [
+        "Learn what information Roun Groun collects, how it is used and protected, and your choices about cookies and personal information."
+      ],
+      "canonical": [
+        "https://roungroun.com/privacy-policy/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "f0956608d58104d0f231d914162150b7e97bf73b0a90e00d0bd26dc58f230d5f"
+    },
+    "staging:/shipping-policy/": {
+      "titles": [
+        "Shipping & Delivery Policy | Roun Groun"
+      ],
+      "description": [
+        "Read Roun Groun's shipping policy for delivery coverage, dispatch, tracking and delivery estimates, including how delays are handled."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/shipping-policy/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "1ecaf9c9b7bccfeed58f4c10bbf77214807d9cf4f0e4a1eb94a4a561db27fd95"
+    },
+    "production:/shipping-policy/": {
+      "titles": [
+        "Shipping & Delivery Policy | Roun Groun"
+      ],
+      "description": [
+        "Read Roun Groun's shipping policy for delivery coverage, dispatch, tracking and delivery estimates, including how delays are handled."
+      ],
+      "canonical": [
+        "https://roungroun.com/shipping-policy/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "1ecaf9c9b7bccfeed58f4c10bbf77214807d9cf4f0e4a1eb94a4a561db27fd95"
+    },
+    "staging:/terms-and-conditions/": {
+      "titles": [
+        "Terms & Conditions | Roun Groun"
+      ],
+      "description": [
+        "Read the terms for using Roun Groun's website and placing orders, including account information, products, pricing and customer responsibilities."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/terms-and-conditions/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "446d9c7515aeb341ed72a57cd3c460210d92537c493fcc4302c2f20861467b33"
+    },
+    "production:/terms-and-conditions/": {
+      "titles": [
+        "Terms & Conditions | Roun Groun"
+      ],
+      "description": [
+        "Read the terms for using Roun Groun's website and placing orders, including account information, products, pricing and customer responsibilities."
+      ],
+      "canonical": [
+        "https://roungroun.com/terms-and-conditions/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "446d9c7515aeb341ed72a57cd3c460210d92537c493fcc4302c2f20861467b33"
+    },
+    "staging:/product-ID-77/": {
+      "titles": [
+        "Gym Drop-Set Pin for Weight-Stack Machines | Roun Groun"
+      ],
+      "description": [
+        "A steel-core drop-set pin for compatible open weight-stack machines. Choose your pin diameter and colour, and check your machine's fit before ordering."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/product-ID-77/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "d79098ee42c489a2d3010817d901030e6d217e1ef003f300d9d8a983dadf3608",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.07"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "15.5"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "height": null
+        }
+      ]
+    },
+    "production:/product-ID-77/": {
+      "titles": [
+        "Gym Drop-Set Pin for Weight-Stack Machines | Roun Groun"
+      ],
+      "description": [
+        "A steel-core drop-set pin for compatible open weight-stack machines. Choose your pin diameter and colour, and check your machine's fit before ordering."
+      ],
+      "canonical": [
+        "https://roungroun.com/product-ID-77/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "d79098ee42c489a2d3010817d901030e6d217e1ef003f300d9d8a983dadf3608",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.07"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "15.5"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "height": null
+        }
+      ]
+    },
+    "staging:/product-ID-1099/": {
+      "titles": [
+        "Latex Resistance Bands Set of 5 for Home Gym | Roun Groun"
+      ],
+      "description": [
+        "A set of five natural latex resistance bands for home strength work, mobility and controlled stretching, with five resistance levels."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/product-ID-1099/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "16761923f04199e0e0bb380d679977e624a98fc19c64b7589a3bcf16ca11c1d4",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.108"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "31.5"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "height": null
+        }
+      ]
+    },
+    "production:/product-ID-1099/": {
+      "titles": [
+        "Latex Resistance Bands Set of 5 for Home Gym | Roun Groun"
+      ],
+      "description": [
+        "A set of five natural latex resistance bands for home strength work, mobility and controlled stretching, with five resistance levels."
+      ],
+      "canonical": [
+        "https://roungroun.com/product-ID-1099/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "16761923f04199e0e0bb380d679977e624a98fc19c64b7589a3bcf16ca11c1d4",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.108"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "31.5"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "height": null
+        }
+      ]
+    },
+    "staging:/product-ID-1197/": {
+      "titles": [
+        "Portable Butane Gas Camping Stove | Roun Groun"
+      ],
+      "description": [
+        "Portable butane camping stove with an adjustable flame, stainless-steel case and built-in piezo ignition. Includes a travel bag and manual."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/product-ID-1197/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "c16bab1a7dcc9b6410259875aeff35fdd9b8097f7bb60e65a94fd92560383cd2",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "1.4"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "25"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "8.3"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "11"
+          }
+        }
+      ]
+    },
+    "production:/product-ID-1197/": {
+      "titles": [
+        "Portable Butane Gas Camping Stove | Roun Groun"
+      ],
+      "description": [
+        "Portable butane camping stove with an adjustable flame, stainless-steel case and built-in piezo ignition. Includes a travel bag and manual."
+      ],
+      "canonical": [
+        "https://roungroun.com/product-ID-1197/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "c16bab1a7dcc9b6410259875aeff35fdd9b8097f7bb60e65a94fd92560383cd2",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "1.4"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "25"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "8.3"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "11"
+          }
+        }
+      ]
+    },
+    "staging:/product-ID-938/": {
+      "titles": [
+        "Liquid Chalk for Gym & Weightlifting, 50 ml | Roun Groun"
+      ],
+      "description": [
+        "Roun Groun 50 ml liquid chalk for weightlifting, gymnastics and calisthenics. Magnesium carbonate grip formula in a compact bottle with a carry clip."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/product-ID-938/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "71bf9ffeaa4965fa05ab8d084ab43a1f7f1276e54297040b2b475ee3c3389c57",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.08"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "11.5"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "3.5"
+          }
+        }
+      ]
+    },
+    "production:/product-ID-938/": {
+      "titles": [
+        "Liquid Chalk for Gym & Weightlifting, 50 ml | Roun Groun"
+      ],
+      "description": [
+        "Roun Groun 50 ml liquid chalk for weightlifting, gymnastics and calisthenics. Magnesium carbonate grip formula in a compact bottle with a carry clip."
+      ],
+      "canonical": [
+        "https://roungroun.com/product-ID-938/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "71bf9ffeaa4965fa05ab8d084ab43a1f7f1276e54297040b2b475ee3c3389c57",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.08"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "11.5"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "3.5"
+          }
+        }
+      ]
+    },
+    "staging:/product-ID-1063/": {
+      "titles": [
+        "White PVC Beach & Shopping Tote Bag | Roun Groun"
+      ],
+      "description": [
+        "A white semi-transparent PVC tote for beach days, shopping and everyday carry. Reusable, easy to clean and finished with a button closure."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/product-ID-1063/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "b3ef93f59e093d8d166acb56194bfa21454464594fe4bfa90f6f34c5a79061cb",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.5"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "30"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "7"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "23.5"
+          }
+        }
+      ]
+    },
+    "production:/product-ID-1063/": {
+      "titles": [
+        "White PVC Beach & Shopping Tote Bag | Roun Groun"
+      ],
+      "description": [
+        "A white semi-transparent PVC tote for beach days, shopping and everyday carry. Reusable, easy to clean and finished with a button closure."
+      ],
+      "canonical": [
+        "https://roungroun.com/product-ID-1063/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "b3ef93f59e093d8d166acb56194bfa21454464594fe4bfa90f6f34c5a79061cb",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.5"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "30"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "7"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "23.5"
+          }
+        }
+      ]
+    },
+    "staging:/product-ID-1044/": {
+      "titles": [
+        "Titanium Safety Whistle for Hiking & Camping | Roun Groun"
+      ],
+      "description": [
+        "A compact titanium-alloy safety whistle for hiking, camping and sports, with a pea-less design and reflective red lanyard for easy carry."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/product-ID-1044/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "3690cf15723d287b266142504331156a7c3d5a089b0df1671463582d61f3e339",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.02"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5.5"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "0.7"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "0.7"
+          }
+        }
+      ]
+    },
+    "production:/product-ID-1044/": {
+      "titles": [
+        "Titanium Safety Whistle for Hiking & Camping | Roun Groun"
+      ],
+      "description": [
+        "A compact titanium-alloy safety whistle for hiking, camping and sports, with a pea-less design and reflective red lanyard for easy carry."
+      ],
+      "canonical": [
+        "https://roungroun.com/product-ID-1044/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "3690cf15723d287b266142504331156a7c3d5a089b0df1671463582d61f3e339",
+      "product_measurements": [
+        {
+          "weight": {
+            "@type": "QuantitativeValue",
+            "unitCode": "KGM",
+            "value": "0.02"
+          },
+          "depth": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "5.5"
+          },
+          "width": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "0.7"
+          },
+          "height": {
+            "@type": "QuantitativeValue",
+            "unitCode": "CMT",
+            "value": "0.7"
+          }
+        }
+      ]
+    },
+    "staging:/": {
+      "titles": [
+        "Roun Groun | Fitness, Outdoor & Everyday Gear"
+      ],
+      "description": [
+        "Explore Roun Groun fitness equipment, camping and outdoor essentials, and everyday carry. Find practical gear for home workouts, adventures and daily life."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "1f4a6d3f37fe9948b7b9a85b7d431a2be1c096cbbd389a3eb55ac584b6157959"
+    },
+    "production:/": {
+      "titles": [
+        "Roun Groun | Fitness, Outdoor & Everyday Gear"
+      ],
+      "description": [
+        "Explore Roun Groun fitness equipment, camping and outdoor essentials, and everyday carry. Find practical gear for home workouts, adventures and daily life."
+      ],
+      "canonical": [
+        "https://roungroun.com/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "1f4a6d3f37fe9948b7b9a85b7d431a2be1c096cbbd389a3eb55ac584b6157959"
+    },
+    "staging:/shop/": {
+      "titles": [
+        "Shop Fitness, Outdoor & Everyday Gear | Roun Groun"
+      ],
+      "description": [
+        "Shop Roun Groun fitness equipment, camping essentials and everyday carry. Explore resistance bands, liquid chalk, portable stoves, bags and training accessories."
+      ],
+      "canonical": [
+        "https://testarea.roungroun.com/shop/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "11a542cdf81d629c320c66f6ee4aca7421f5905c5795515ee149324477d6904b"
+    },
+    "production:/shop/": {
+      "titles": [
+        "Shop Fitness, Outdoor & Everyday Gear | Roun Groun"
+      ],
+      "description": [
+        "Shop Roun Groun fitness equipment, camping essentials and everyday carry. Explore resistance bands, liquid chalk, portable stoves, bags and training accessories."
+      ],
+      "canonical": [
+        "https://roungroun.com/shop/"
+      ],
+      "robots": [
+        "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      ],
+      "main_text_sha256": "11a542cdf81d629c320c66f6ee4aca7421f5905c5795515ee149324477d6904b"
+    }
+  },
+  "sitemaps": {
+    "staging": [
+      "https://roungroun.com/",
+      "https://roungroun.com/about-roun-groun/",
+      "https://roungroun.com/contact/",
+      "https://roungroun.com/privacy-policy/",
+      "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+      "https://roungroun.com/product-category/gym-tools-equipments/",
+      "https://roungroun.com/product-category/home-gym-essentials/",
+      "https://roungroun.com/product-ID-77/",
+      "https://roungroun.com/product-ID-1099/",
+      "https://roungroun.com/product-ID-938/",
+      "https://roungroun.com/product-ID-1197/",
+      "https://roungroun.com/product-ID-1044/",
+      "https://roungroun.com/product-ID-1063/",
+      "https://roungroun.com/refund-returns/",
+      "https://roungroun.com/shipping-policy/",
+      "https://roungroun.com/shop/",
+      "https://roungroun.com/terms-and-conditions/"
+    ],
+    "production": [
+      "https://roungroun.com/",
+      "https://roungroun.com/about-roun-groun/",
+      "https://roungroun.com/contact/",
+      "https://roungroun.com/privacy-policy/",
+      "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+      "https://roungroun.com/product-category/gym-tools-equipments/",
+      "https://roungroun.com/product-category/home-gym-essentials/",
+      "https://roungroun.com/product-ID-77/",
+      "https://roungroun.com/product-ID-1099/",
+      "https://roungroun.com/product-ID-938/",
+      "https://roungroun.com/product-ID-1197/",
+      "https://roungroun.com/product-ID-1044/",
+      "https://roungroun.com/product-ID-1063/",
+      "https://roungroun.com/refund-returns/",
+      "https://roungroun.com/shipping-policy/",
+      "https://roungroun.com/shop/",
+      "https://roungroun.com/terms-and-conditions/"
+    ]
+  },
+  "errors": []
+}

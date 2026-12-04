@@ -61,3 +61,9 @@ Do not close a task issue merely because code was written. Follow the project's 
 ## Honest coordination
 
 GitHub Issues and branches are coordination mechanisms, not atomic locks. They cannot reveal another agent's local or unpushed work. Never claim that simultaneous edits are impossible or that unpushed changes have been detected. Agents must publish plans and branches early and communicate when overlap is discovered.
+
+## Policy and publication preservation — owner standing instructions
+
+Before any policy change, read `docs/policies/STANDING-INSTRUCTIONS.md` and every current policy page. Preserve operational consistency and design, and report exact changes in ChatGPT and GitHub.
+
+Before any future staging-to-production design publication, read `docs/staging/rg-100/PUBLISH-CHECKLIST.md`. Preserve approved GMC/SEO/policy source, live business data and production Google connections; map environment URLs and robots correctly, regenerate caches and run the public regression comparison. Do not blindly overwrite production with a staging database. Current production sitemap cache follow-up remains separately approval-gated in RG-100.
