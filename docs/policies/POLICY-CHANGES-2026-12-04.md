@@ -66,3 +66,14 @@ Use native revisions: Returns prior revision 1690; Privacy prior revision 1686. 
 - Existing Analytics property linked after the disclosure save, with owner approval. Merchant Center reports Active purchase source; existing Ads/Woo links preserved. This proves connection status, not a newly tested real purchase.
 
 - Final cross-policy browser comparison: Shipping and Terms visible main content are byte-for-byte identical to their pre-change text; Returns and Privacy contain the declared edits. All four pages have document width1348px within a1363px viewport, with no horizontal page overflow in the checked desktop view. No old fixed refund-credit promise remains in Returns.
+
+## Additional approved Ads disclosure — pre-save record
+
+Owner approved the direct Analytics→Google Ads reporting link. Re-read all four current policies; Returns, Shipping and Terms need no wording change. Privacy source34934→34956characters with all HTML tags unchanged. Exact two replacements:
+
+| Before | After |
+|---|---|
+| We share this measurement data between Google Analytics and Google Merchant Center to understand product performance and conversions. | We share this measurement data between Google Analytics, Google Merchant Center and Google Ads to understand product performance and conversions. |
+| Browser and cookie identifiers may also be used for measurement. | Browser, cookie and ad click identifiers may also be used for measurement. |
+
+Reason: name the newly authorized reporting destination and ad-click measurement IDs; not a new remarketing/personalization promise. Prior native revision1691. Save verification pending; other pages/layout/conditions unchanged.

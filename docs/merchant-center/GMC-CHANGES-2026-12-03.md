@@ -193,3 +193,19 @@ Additional ecosystem finding: the direct Analytics > Google Ads product-links ta
 ## Checkpoint 14 — final cross-policy and layout readback
 
 Fresh browser comparison of all four current policies: Shipping and Terms main text exactly unchanged; Returns and Privacy differ only as planned/saved. Old fixed refund-credit promises absent. All four document widths1348px within1363px viewport, no horizontal page overflow. Desktop visual checks showed consistent type/spacing in the changed cards; responsive CSS and existing navigation/IDs were not altered. Direct Analytics→Ads wizard remains on unsubmitted final review, awaiting the separate confirmation; existing Analytics↔Merchant purchase source Active and three Merchant services Linked remain the completed result. No claim that a new real purchase or campaign conversion was tested.
+
+## Checkpoint 15 — specific Ads approval / exact pre-save plan
+
+## Approved Ads-link execution plan — 4 December
+
+The owner explicitly confirms: "Analytics → Google Ads link - go ahead and link that". This is the specific approval requested for the prepared existing-account conversion/reporting link and displayed terms/creator-record notice. Do not ask for it again.
+
+Native draft reset to the first step after the session pause; no link exists yet. Recreate the SAME single existing Roun Groun Ads-account selection, auto-tagging ON, Personalised Advertising OFF, and "Allow access to Analytics features from within Google Ads" OFF. Final review must match these settings before Submit. Do not activate campaigns, change spend, import duplicate conversions, add tags or grant other access.
+
+Standing policy review completed again before the related disclosure edit: all four current policy pages read; Returns5137, Shipping3194, Privacy4944, Terms19125 visible characters. Only Privacy needs the newly approved destination named. Shipping/Returns timings and Terms' privacy referral remain consistent and will not be edited.
+
+Exact Privacy page509 source replacements BEFORE Save:
+1. "We share this measurement data between Google Analytics and Google Merchant Center to understand product performance and conversions." → "We share this measurement data between Google Analytics, Google Merchant Center and Google Ads to understand product performance and conversions."
+2. "Browser and cookie identifiers may also be used for measurement." → "Browser, cookie and ad click identifiers may also be used for measurement."
+
+Both native needles match once. Source34934→34956characters; complete HTML tag sequence identical, preserving styles/scripts/headings/links/anchors/components. Prior native revision1691 is available. Save/verify disclosure first, then perform approved Ads linking and confirm Completed/status/settings after reload. Google's current primary link guide confirms data flow and possible reporting delay; no actual purchase/conversion is claimed tested. Update this conversation, policy report, dedicated GMC log and PR99 after verification. Main remainsff256000f810d06e2db68bfae0105044153c7606; open issues through99 reviewed, no new declared overlapping task.
