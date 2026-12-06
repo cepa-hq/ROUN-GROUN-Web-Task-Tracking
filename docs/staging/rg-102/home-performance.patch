@@ -12,7 +12,7 @@
          if ($url) { echo '<link rel="preload" as="image" href="'.esc_url($url).'" fetchpriority="high">'."\n"; }
      }
  }
-@@ -40,3 +43,158 @@
+@@ -40,3 +43,159 @@
  add_action('wp_print_styles',array('RGH_Home_Performance','trim'),1);
  add_action('wp_print_footer_scripts',array('RGH_Home_Performance','trim'),1);
  add_action('wp_head',array('RGH_Home_Performance','poster'),2);
@@ -61,7 +61,8 @@
 +            switch ($tags->get_tag()) {
 +                case 'SOURCE':
 +                    if ($preview && $tags->get_attribute('data-src') === self::asset('hero-preview.mp4')) {
-+                        $tags->set_attribute('data-src', $preview);
++                        // Pin this encoding to a fresh CDN key with its public cache lifetime.
++                        $tags->set_attribute('data-src', add_query_arg('v', 'a2949e9f', $preview));
 +                    }
 +                    break;
 +                case 'VIDEO':
