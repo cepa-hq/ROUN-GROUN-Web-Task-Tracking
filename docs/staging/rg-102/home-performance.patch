@@ -1,0 +1,174 @@
+--- a/includes/home-performance.php
++++ b/includes/home-performance.php
+@@ -32,7 +32,10 @@
+     public static function poster() {
+         if (!self::eligible()) { return; }
+         $values=RGH_Home_Studio::values();$url=$values['field_008'] ?? '';
+-        if (strpos($url,'asset:')===0) { $url=plugins_url('../assets/'.basename(substr($url,6)),__FILE__); }
++        if (strpos($url,'asset:')===0) { $url=plugins_url('roun-groun-home-studio/assets/'.basename(substr($url,6))); }
++        if (is_front_page() && $url === RGH_Home_Delivery::asset('hero-poster.jpg')) {
++            $url = RGH_Home_Delivery::media(1697, 'rg-home-film-poster.webp') ?: $url;
++        }
+         if ($url) { echo '<link rel="preload" as="image" href="'.esc_url($url).'" fetchpriority="high">'."\n"; }
+     }
+ }
+@@ -40,3 +43,159 @@
+ add_action('wp_print_styles',array('RGH_Home_Performance','trim'),1);
+ add_action('wp_print_footer_scripts',array('RGH_Home_Performance','trim'),1);
+ add_action('wp_head',array('RGH_Home_Performance','poster'),2);
++
++/** RG-102. Deliver the same design with fewer bytes on the public front page. */
++final class RGH_Home_Delivery {
++    public static function register() {
++        if (!is_front_page() || is_feed() || is_embed() || is_preview() || !RGH_Home_Performance::eligible()) {
++            return;
++        }
++        add_filter('do_shortcode_tag', array(__CLASS__, 'home_media'), 30, 2);
++        add_filter('render_block_core/html', array(__CLASS__, 'footer'), 60);
++        add_filter('option_rghc_header', array(__CLASS__, 'header_logo'));
++        add_action('wp_enqueue_scripts', array(__CLASS__, 'resources'), 22000);
++        // Only the standalone homepage has both account sheets exclusively for its closed sign-in dialog.
++        if (trim(wp_strip_all_tags((string) get_post_field('post_content', get_queried_object_id()))) === '[roun_groun_home]') {
++            add_filter('style_loader_tag', array(__CLASS__, 'dialog_style'), 100, 2);
++            add_action('wp_footer', array(__CLASS__, 'activate_dialog_styles'), 0);
++        }
++    }
++
++    public static function asset($name) {
++        return plugins_url('roun-groun-home-studio/assets/' . $name);
++    }
++
++    // An incomplete migration must fall back to the previous asset.
++    public static function media($id, $filename) {
++        static $urls = array();
++        if (!isset($urls[$id])) {
++            $file = get_attached_file($id);
++            $urls[$id] = $file && basename($file) === $filename && is_readable($file)
++                ? (string) wp_get_attachment_url($id) : '';
++        }
++        return $urls[$id];
++    }
++
++    public static function home_media($html, $tag) {
++        if ($tag !== 'roun_groun_home') {
++            return $html;
++        }
++        $preview = self::media(1696, 'rg-home-preview-light.mp4');
++        $poster = self::media(1697, 'rg-home-film-poster.webp');
++        $small_cards = array('product-3.webp' => 1694, 'product-4.webp' => 1695);
++        $tags = new WP_HTML_Tag_Processor($html);
++        while ($tags->next_tag()) {
++            switch ($tags->get_tag()) {
++                case 'SOURCE':
++                    if ($preview && $tags->get_attribute('data-src') === self::asset('hero-preview.mp4')) {
++                        // Pin this encoding to a fresh CDN key with its public cache lifetime.
++                        $tags->set_attribute('data-src', add_query_arg('v', 'a2949e9f', $preview));
++                    }
++                    break;
++                case 'VIDEO':
++                    if ($poster && $tags->get_attribute('poster') === self::asset('hero-poster.jpg')) {
++                        $tags->set_attribute('poster', $poster);
++                    }
++                    break;
++                case 'IMG':
++                    $src = $tags->get_attribute('src');
++                    foreach ($small_cards as $name => $id) {
++                        if ($src !== self::asset($name) || $tags->get_attribute('srcset') !== null) {
++                            continue;
++                        }
++                        $small = self::media($id, 'rg-home-' . basename($name, '.webp') . '-320.webp');
++                        if ($small) {
++                            $tags->set_attribute('srcset', $small . ' 320w, ' . $src . ' 550w');
++                            $tags->set_attribute('sizes', 'auto, (max-width: 640px) 44vw, 24vw');
++                        }
++                    }
++                    break;
++            }
++        }
++        return $tags->get_updated_html();
++    }
++
++    public static function header_logo($config) {
++        $original = content_url('uploads/2025/01/transparent-05-copy-1024x204.png');
++        if (is_array($config) && ($config['logo'] ?? $original) === $original) {
++            $logo = self::media(1693, 'rg-home-header-logo.webp');
++            if ($logo) {
++                $config['logo'] = $logo;
++            }
++        }
++        return $config;
++    }
++
++    public static function footer($html) {
++        if (strpos($html, 'data-rgf') === false || strpos($html, 'rgf-frame') === false) {
++            return $html;
++        }
++        // These hashed footer copies contain the same Geist files used above the fold.
++        $base = plugins_url('roun-groun-performance/assets/footer/');
++        $html = str_replace(
++            array($base . 'e67b4349a085f7fb1fda.woff', $base . 'e9902f087951c34c7632.woff'),
++            array(self::asset('geist-0.woff'), self::asset('geist-1.woff')),
++            $html
++        );
++        $logo = self::media(1693, 'rg-home-header-logo.webp');
++        if ($logo) {
++            $html = str_replace('src="' . $base . '46ee5a2b784aa6f44a7a.png"',
++                'loading="lazy" decoding="async" src="' . esc_url($logo) . '"', $html);
++        }
++        return $html;
++    }
++
++    public static function dialog_style($link, $handle) {
++        if (!in_array($handle, array('rgcs-account', 'rga-refinement'), true)) {
++            return $link;
++        }
++        $tag = new WP_HTML_Tag_Processor($link);
++        if (!$tag->next_tag('LINK') || $tag->get_attribute('rel') !== 'stylesheet') {
++            return $link;
++        }
++        $tag->set_attribute('rel', 'preload');
++        $tag->set_attribute('as', 'style');
++        $tag->set_attribute('data-rgh-dialog-style', '1');
++        // Preserve the original link and CSS cascade for visitors with scripting disabled.
++        return $tag->get_updated_html() . '<noscript>' . $link . '</noscript>';
++    }
++
++    public static function activate_dialog_styles() {
++        // Restore the original head links in place before any footer dialog or interaction script.
++        // WordPress supplies its normal script tag, including a CSP nonce when the site configures one.
++        wp_print_inline_script_tag(
++            "document.querySelectorAll('link[data-rgh-dialog-style]').forEach(function(link){link.rel='stylesheet';link.removeAttribute('as');});",
++            array('id' => 'rgh-activate-dialog-styles')
++        );
++    }
++
++    public static function resources() {
++        // Customer Studio's geist.woff and Home Studio's second font are byte-identical.
++        // Retain each component's family, metrics and weight range while sharing the URL.
++        $source = self::asset('geist-1.woff');
++        $customer_file = WP_PLUGIN_DIR . '/rg-customer-studio/assets/geist.woff';
++        $home_file = dirname(__DIR__) . '/assets/geist-1.woff';
++        if (is_readable($customer_file) && is_readable($home_file)
++            && hash_file('sha256', $customer_file) === hash_file('sha256', $home_file)) {
++            foreach (array('rghc-header' => 'RGHCGeist', 'rghc-shell' => 'RGNativeGeist',
++                'rgcs-account' => 'RGCSGeist') as $handle => $family) {
++                wp_add_inline_style($handle, "@font-face{font-family:$family;src:url('" . esc_url_raw($source)
++                    . "') format('woff');font-weight:100 900;font-display:swap}");
++            }
++        }
++        // WordPress may still promote a library when a head dependency requires it.
++        foreach (array('jquery','jquery-core','jquery-migrate','jquery-blockui','wc-jquery-blockui',
++            'wc-add-to-cart','wc-js-cookie','woocommerce','wc-cart-fragments') as $handle) {
++            wp_script_add_data($handle, 'group', 1);
++        }
++        // Keep timer scripts available as soon as the store publishes a campaign.
++        if (defined('HURRYT_POST_TYPE') && post_type_exists(HURRYT_POST_TYPE)
++            && empty(wp_count_posts(HURRYT_POST_TYPE)->publish)) {
++            wp_dequeue_style('hurrytimer');
++            foreach (array('hurrytimer','hurryt-countdown','hurryt-cookie') as $handle) {
++                wp_dequeue_script($handle);
++            }
++        }
++    }
++}
++add_action('wp', array('RGH_Home_Delivery', 'register'));
