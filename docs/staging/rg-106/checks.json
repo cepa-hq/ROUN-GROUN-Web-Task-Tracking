@@ -1,0 +1,354 @@
+[
+  {
+    "check": "route /",
+    "pass": true,
+    "detail": {
+      "path": "/",
+      "status": 200,
+      "cache": null,
+      "ls": "hit",
+      "cdn": "MISS",
+      "age": "125",
+      "final_path": "/"
+    }
+  },
+  {
+    "check": "public cached /",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /shop/",
+    "pass": true,
+    "detail": {
+      "path": "/shop/",
+      "status": 200,
+      "cache": null,
+      "ls": "hit",
+      "cdn": "MISS",
+      "age": null,
+      "final_path": "/shop/"
+    }
+  },
+  {
+    "check": "public cached /shop/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /cart/",
+    "pass": true,
+    "detail": {
+      "path": "/cart/",
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC",
+      "age": null,
+      "final_path": "/cart/"
+    }
+  },
+  {
+    "check": "private /cart/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /checkout/",
+    "pass": true,
+    "detail": {
+      "path": "/checkout/",
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC",
+      "age": null,
+      "final_path": "/checkout/"
+    }
+  },
+  {
+    "check": "private /checkout/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /my-account/",
+    "pass": true,
+    "detail": {
+      "path": "/my-account/",
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC",
+      "age": null,
+      "final_path": "/my-account/"
+    }
+  },
+  {
+    "check": "private /my-account/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /my-account/orders/",
+    "pass": true,
+    "detail": {
+      "path": "/my-account/orders/",
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC",
+      "age": null,
+      "final_path": "/my-account/orders/"
+    }
+  },
+  {
+    "check": "private /my-account/orders/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /my-account/warranty-requests/",
+    "pass": true,
+    "detail": {
+      "path": "/my-account/warranty-requests/",
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC",
+      "age": null,
+      "final_path": "/my-account/warranty-requests/"
+    }
+  },
+  {
+    "check": "private /my-account/warranty-requests/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /my-account/warranty-requests/?rgr_refund=0",
+    "pass": true,
+    "detail": {
+      "path": "/my-account/warranty-requests/?rgr_refund=0",
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC",
+      "age": null,
+      "final_path": "/my-account/warranty-requests/"
+    }
+  },
+  {
+    "check": "private /my-account/warranty-requests/?rgr_refund=0",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /feedback/general-feedback-mk1/",
+    "pass": true,
+    "detail": {
+      "path": "/feedback/general-feedback-mk1/",
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC",
+      "age": null,
+      "final_path": "/my-account/"
+    }
+  },
+  {
+    "check": "private /feedback/general-feedback-mk1/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /wp-json/rgfs/v1/context",
+    "pass": true,
+    "detail": {
+      "path": "/wp-json/rgfs/v1/context",
+      "status": 401,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": null,
+      "age": null,
+      "final_path": "/wp-json/rgfs/v1/context"
+    }
+  },
+  {
+    "check": "private /wp-json/rgfs/v1/context",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "survey API requires login /wp-json/rgfs/v1/context",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /wp-json/rgfs/v1/dashboard",
+    "pass": true,
+    "detail": {
+      "path": "/wp-json/rgfs/v1/dashboard",
+      "status": 403,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": null,
+      "age": null,
+      "final_path": "/wp-json/rgfs/v1/dashboard"
+    }
+  },
+  {
+    "check": "private /wp-json/rgfs/v1/dashboard",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "survey API requires login /wp-json/rgfs/v1/dashboard",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /wp-admin/admin-ajax.php?action=rgcs_login_token",
+    "pass": true,
+    "detail": {
+      "path": "/wp-admin/admin-ajax.php?action=rgcs_login_token",
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC",
+      "age": null,
+      "final_path": "/wp-admin/admin-ajax.php"
+    }
+  },
+  {
+    "check": "private /wp-admin/admin-ajax.php?action=rgcs_login_token",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /wp-admin/admin-ajax.php?action=rghc_state",
+    "pass": true,
+    "detail": {
+      "path": "/wp-admin/admin-ajax.php?action=rghc_state",
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "BYPASS",
+      "age": null,
+      "final_path": "/wp-admin/admin-ajax.php"
+    }
+  },
+  {
+    "check": "private /wp-admin/admin-ajax.php?action=rghc_state",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /wp-admin/admin-ajax.php?action=rgcs_cart_state",
+    "pass": true,
+    "detail": {
+      "path": "/wp-admin/admin-ajax.php?action=rgcs_cart_state",
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "BYPASS",
+      "age": null,
+      "final_path": "/wp-admin/admin-ajax.php"
+    }
+  },
+  {
+    "check": "private /wp-admin/admin-ajax.php?action=rgcs_cart_state",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "route /wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "pass": true,
+    "detail": {
+      "path": "/wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+      "status": 200,
+      "cache": "no-store",
+      "ls": "hit",
+      "cdn": "MISS",
+      "age": null,
+      "final_path": "/wp-json/rgh/v1/catalogue"
+    }
+  },
+  {
+    "check": "route /wp-json/rgh/v1/catalogue?category=18&sort=newest&page=1",
+    "pass": true,
+    "detail": {
+      "path": "/wp-json/rgh/v1/catalogue?category=18&sort=newest&page=1",
+      "status": 200,
+      "cache": "no-store",
+      "ls": "hit",
+      "cdn": "MISS",
+      "age": null,
+      "final_path": "/wp-json/rgh/v1/catalogue"
+    }
+  },
+  {
+    "check": "separate guest session nonces",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "other guest nonce rejected",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "guest A add item",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "guest B remains empty",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "guest B add two",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "two cart quantities isolated",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "cart prices agree with live product",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "header reflects guest A cart",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "header reflects guest B cart",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "populated checkout stays private",
+    "pass": true,
+    "detail": {
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null
+    }
+  },
+  {
+    "check": "guest A cart restored empty",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "guest B cart restored empty",
+    "pass": true,
+    "detail": null
+  }
+]
