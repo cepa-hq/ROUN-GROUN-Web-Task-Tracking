@@ -12,7 +12,7 @@
          if ($url) { echo '<link rel="preload" as="image" href="'.esc_url($url).'" fetchpriority="high">'."\n"; }
      }
  }
-@@ -40,3 +43,129 @@
+@@ -40,3 +43,158 @@
  add_action('wp_print_styles',array('RGH_Home_Performance','trim'),1);
  add_action('wp_print_footer_scripts',array('RGH_Home_Performance','trim'),1);
  add_action('wp_head',array('RGH_Home_Performance','poster'),2);
@@ -27,6 +27,11 @@
 +        add_filter('render_block_core/html', array(__CLASS__, 'footer'), 60);
 +        add_filter('option_rghc_header', array(__CLASS__, 'header_logo'));
 +        add_action('wp_enqueue_scripts', array(__CLASS__, 'resources'), 22000);
++        // Only the standalone homepage has both account sheets exclusively for its closed sign-in dialog.
++        if (trim(wp_strip_all_tags((string) get_post_field('post_content', get_queried_object_id()))) === '[roun_groun_home]') {
++            add_filter('style_loader_tag', array(__CLASS__, 'dialog_style'), 100, 2);
++            add_action('wp_footer', array(__CLASS__, 'activate_dialog_styles'), 0);
++        }
 +    }
 +
 +    public static function asset($name) {
@@ -110,6 +115,30 @@
 +                'loading="lazy" decoding="async" src="' . esc_url($logo) . '"', $html);
 +        }
 +        return $html;
++    }
++
++    public static function dialog_style($link, $handle) {
++        if (!in_array($handle, array('rgcs-account', 'rga-refinement'), true)) {
++            return $link;
++        }
++        $tag = new WP_HTML_Tag_Processor($link);
++        if (!$tag->next_tag('LINK') || $tag->get_attribute('rel') !== 'stylesheet') {
++            return $link;
++        }
++        $tag->set_attribute('rel', 'preload');
++        $tag->set_attribute('as', 'style');
++        $tag->set_attribute('data-rgh-dialog-style', '1');
++        // Preserve the original link and CSS cascade for visitors with scripting disabled.
++        return $tag->get_updated_html() . '<noscript>' . $link . '</noscript>';
++    }
++
++    public static function activate_dialog_styles() {
++        // Restore the original head links in place before any footer dialog or interaction script.
++        // WordPress supplies its normal script tag, including a CSP nonce when the site configures one.
++        wp_print_inline_script_tag(
++            "document.querySelectorAll('link[data-rgh-dialog-style]').forEach(function(link){link.rel='stylesheet';link.removeAttribute('as');});",
++            array('id' => 'rgh-activate-dialog-styles')
++        );
 +    }
 +
 +    public static function resources() {
