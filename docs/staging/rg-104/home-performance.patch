@@ -1,0 +1,101 @@
+--- a/includes/home-performance.php
++++ b/includes/home-performance.php
+@@ -199,3 +199,98 @@
+     }
+ }
+ add_action('wp', array('RGH_Home_Delivery', 'register'));
++
++/**
++ * RG-104. Inline initial styles and preload supporting styles in parallel.
++ * Preserve the complete rules and media conditions, avoiding a second network
++ * round trip before first paint. The larger document is a homepage-only tradeoff.
++ * Future/remote styles, imports, missing files and excess bytes use native links.
++ */
++final class RGH_Home_Initial_Styles {
++    public static function activate() {
++        // Retain cascade order, applying downloaded offscreen and dialog styles
++        // before the existing footer interaction scripts initialize.
++        wp_print_inline_script_tag(
++            "document.querySelectorAll('link[data-rgh-parallel-style]').forEach(function(link){link.rel='stylesheet';link.removeAttribute('as');});",
++            array('id' => 'rgh-activate-parallel-styles')
++        );
++    }
++    public static function register() {
++        if (!is_front_page() || is_preview() || !RGH_Home_Performance::eligible()) {
++            return;
++        }
++        add_filter('style_loader_tag', array(__CLASS__, 'render'), 110, 2);
++        add_action('wp_footer', array(__CLASS__, 'activate'), 0);
++    }
++
++    public static function render($html, $handle) {
++        static $bytes = 0;
++        $handles = array('rgh-home', 'rgh-home-integration', 'woocommerce-layout',
++            'woocommerce-smallscreen', 'woocommerce-general', 'hurrytimer',
++            'rghc-ui-vectors', 'rgh-store-ui', 'rgcs-cart', 'rgcs-integration',
++            'rgh-modal-controls', 'rgcs-catalogue', 'rghc-header', 'rghc-shell');
++        if (!in_array($handle, $handles, true)) {
++            return $html;
++        }
++        $tag = new WP_HTML_Tag_Processor($html);
++        if (!$tag->next_tag('LINK') || $tag->get_attribute('rel') !== 'stylesheet') {
++            return $html;
++        }
++        $critical = array('rgh-home', 'rgh-home-integration', 'rghc-header', 'rghc-shell', 'rghc-ui-vectors');
++        if (!in_array($handle, $critical, true)) {
++            $tag->set_attribute('rel', 'preload');
++            $tag->set_attribute('as', 'style');
++            $tag->set_attribute('data-rgh-parallel-style', '1');
++            return $tag->get_updated_html() . '<noscript>' . $html . '</noscript>';
++        }
++        $href = $tag->get_attribute('href');
++        $content = wp_parse_url(content_url('/'));
++        $url = wp_parse_url($href);
++        if (!$url || ($url['host'] ?? '') !== ($content['host'] ?? '')
++            || strpos($url['path'] ?? '', $content['path']) !== 0) {
++            return $html;
++        }
++        $relative = substr($url['path'], strlen($content['path']));
++        $root = realpath(WP_CONTENT_DIR);
++        $file = realpath(WP_CONTENT_DIR . '/' . $relative);
++        if (!$root || !$file || strpos($file, $root . DIRECTORY_SEPARATOR) !== 0
++            || pathinfo($file, PATHINFO_EXTENSION) !== 'css' || !is_readable($file)
++            || !filesize($file) || $bytes + filesize($file) > 524288) {
++            return $html;
++        }
++        $css = file_get_contents($file);
++        if ($css === false || stripos($css, '@import') !== false || stripos($css, '</style') !== false) {
++            return $html;
++        }
++        // A style element resolves URLs against the document. Restore each URL's
++        // original stylesheet base, including ../ paths and quoted data URLs.
++        $css = preg_replace_callback(
++            '~url\(\s*(?:"([^"]*)"|\'([^\']*)\'|([^)\s]*))\s*\)~i',
++            static function ($match) use ($href) {
++                $value = $match[1] !== '' ? $match[1] : ($match[2] !== '' ? $match[2] : ($match[3] ?? ''));
++                if ($value === '' || preg_match('~^(?:[a-z][a-z0-9+.-]*:|//|#)~i', $value)) {
++                    return $match[0];
++                }
++                $absolute = WP_Http::make_absolute_url($value, $href);
++                return 'url("' . str_replace(array('\\', '"', "\r", "\n"), array('\\\\', '\\"', '', ''), $absolute) . '")';
++            },
++            $css
++        );
++        if ($css === null) {
++            return $html;
++        }
++        $bytes += strlen($css);
++        $css = preg_replace('/^\s*@charset\s+["\'][^"\']+["\'];\s*/i', '', $css);
++        $attributes = array(
++            'id' => $handle . '-css',
++            'media' => $tag->get_attribute('media') ?: 'all',
++            'data-rgh-initial-style' => '1',
++        );
++        if ($tag->get_attribute('nonce')) {
++            $attributes['nonce'] = $tag->get_attribute('nonce');
++        }
++        return '<style' . wp_sanitize_script_attributes($attributes) . '>' . $css . '</style>';
++
++    }
++}
++add_action('wp', array('RGH_Home_Initial_Styles', 'register'));
