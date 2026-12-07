@@ -1,5 +1,8 @@
 PASS performance-after.php syntax PHP 8.2.35
 PASS header-after.php syntax PHP 8.2.35
+PASS actual-class shared helper visibility
+PASS actual-class native embed collection
+
 PASS unknown stylesheet unchanged
 PASS external critical stylesheet unchanged
 PASS missing file preserves external fallback
@@ -56,7 +59,11 @@ PASS native account keeps Woo presentation
 PASS native cart keeps Woo presentation
 PASS native checkout keeps Woo presentation
 PASS native product keeps Woo presentation
-55 total delivery and render-blocking checks passed
+PASS final PSI blocker inlined: wc-jquery-blockui
+PASS final PSI blocker inlined: jquery-blockui
+PASS final PSI blocker inlined: password-strength-meter
+PASS admin asset traversal rejected
+59 total delivery and render-blocking checks passed
 
 PASS existing resized logo resolves to native responsive sizes
 PASS responsive sizes match header CSS widths
