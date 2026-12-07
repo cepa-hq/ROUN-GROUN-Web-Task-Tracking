@@ -1,0 +1,87 @@
+[
+  {
+    "page": "home",
+    "mobile": {
+      "score": 87,
+      "fcp_ms": 1409,
+      "lcp_ms": 3918,
+      "tbt_ms": 118
+    },
+    "desktop": {
+      "score": 97,
+      "fcp_ms": 337,
+      "lcp_ms": 1249,
+      "tbt_ms": 25
+    },
+    "report_id": "q8ex63uhtl84wewcberabh",
+    "staging_robots_block_retained": true
+  },
+  {
+    "page": "shop",
+    "mobile": {
+      "score": 69,
+      "fcp_ms": 4753,
+      "lcp_ms": 4753,
+      "tbt_ms": 56
+    },
+    "desktop": {
+      "score": 77,
+      "fcp_ms": 425,
+      "lcp_ms": 425,
+      "tbt_ms": 572
+    },
+    "report_id": "cr9w2wtsrvqhtp1cmr3abn",
+    "staging_robots_block_retained": true
+  },
+  {
+    "page": "product",
+    "mobile": {
+      "score": 49,
+      "fcp_ms": 2257,
+      "lcp_ms": 11552,
+      "tbt_ms": 635
+    },
+    "desktop": {
+      "score": 97,
+      "fcp_ms": 464,
+      "lcp_ms": 922,
+      "tbt_ms": 84
+    },
+    "report_id": "yug5iztm82shyzr95cjcll",
+    "staging_robots_block_retained": true
+  },
+  {
+    "page": "policy",
+    "mobile": {
+      "score": 68,
+      "fcp_ms": 4772,
+      "lcp_ms": 4772,
+      "tbt_ms": 48
+    },
+    "desktop": {
+      "score": 96,
+      "fcp_ms": 384,
+      "lcp_ms": 384,
+      "tbt_ms": 156
+    },
+    "report_id": "vhyu2qns9f0eeruh6daj8z",
+    "staging_robots_block_retained": true
+  },
+  {
+    "page": "account",
+    "mobile": {
+      "score": 75,
+      "fcp_ms": 1728,
+      "lcp_ms": 1728,
+      "tbt_ms": 1192
+    },
+    "desktop": {
+      "score": 82,
+      "fcp_ms": 401,
+      "lcp_ms": 854,
+      "tbt_ms": 387
+    },
+    "report_id": "cyizwfvqf8mpksavkyyuwx",
+    "staging_robots_block_retained": true
+  }
+]
