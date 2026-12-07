@@ -1,0 +1,124 @@
+[
+  {
+    "url": "https://roungroun.com/",
+    "final": "https://roungroun.com/",
+    "status": 200,
+    "headers": {
+      "x-litespeed-cache": "hit"
+    }
+  },
+  {
+    "url": "https://roungroun.com/shop/",
+    "final": "https://roungroun.com/shop/",
+    "status": 200,
+    "headers": {
+      "x-litespeed-cache": "hit"
+    }
+  },
+  {
+    "url": "https://roungroun.com/cart/",
+    "final": "https://roungroun.com/cart/",
+    "status": 200,
+    "headers": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "url": "https://roungroun.com/checkout/",
+    "final": "https://roungroun.com/checkout/",
+    "status": 200,
+    "headers": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "url": "https://roungroun.com/my-account/",
+    "final": "https://roungroun.com/my-account/",
+    "status": 200,
+    "headers": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "url": "https://roungroun.com/feedback/general-feedback-mk1/",
+    "final": "https://roungroun.com/my-account/?rgfs_return=https%3A%2F%2Froungroun.com%2Ffeedback%2Fgeneral-feedback-mk1%2F",
+    "status": 200,
+    "headers": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "url": "https://roungroun.com/wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "final": "https://roungroun.com/wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "status": 200,
+    "headers": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "url": "https://roungroun.com/?rest_route=/rgh/v1/catalogue&category=18&sort=newest&page=1",
+    "final": "https://roungroun.com/?rest_route=/rgh/v1/catalogue&category=18&sort=newest&page=1",
+    "status": 200,
+    "headers": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "url": "https://roungroun.com/wp-json/wc/store/v1/cart",
+    "final": "https://roungroun.com/wp-json/wc/store/v1/cart",
+    "status": 200,
+    "headers": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "url": "https://roungroun.com/wp-json/rgfs/v1/context",
+    "final": "https://roungroun.com/wp-json/rgfs/v1/context",
+    "status": 401,
+    "headers": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "url": "https://roungroun.com/wp-sitemap.xml",
+    "final": "https://roungroun.com/sitemap_index.xml",
+    "status": 200,
+    "headers": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "url": "https://roungroun.com/wp-sitemap-posts-page-1.xml",
+    "final": "https://roungroun.com/page-sitemap.xml",
+    "status": 200,
+    "headers": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "url": "https://roungroun.com/wp-sitemap-posts-product-1.xml",
+    "final": "https://roungroun.com/product-sitemap.xml",
+    "status": 200,
+    "headers": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  }
+]
