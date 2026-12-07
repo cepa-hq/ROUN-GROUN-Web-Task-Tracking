@@ -1,0 +1,115 @@
+--- a/wp-content/plugins/roun-groun-performance/roun-groun-performance.php
++++ b/wp-content/plugins/roun-groun-performance/roun-groun-performance.php
+@@ -254,3 +254,112 @@
+     if ($handle === 'rgcs-cart' && !is_admin() && is_404()) return add_query_arg('rg90', '1', $src);
+     return $src;
+ }, 20, 2);
++
++/**
++ * RG-108: shared cache policy. Public presentation may be cached; current
++ * commerce/session/form data may not. Explicit LSCache signals are necessary:
++ * a no-store response header alone did not prevent cached REST responses.
++ */
++final class RG_Commerce_Cache {
++    private static $changed = array();
++    private static $tagged = array();
++
++    public static function boot() {
++        add_filter('rest_pre_dispatch', array(__CLASS__, 'rest'), PHP_INT_MAX, 3);
++        add_filter('rest_post_dispatch', array(__CLASS__, 'rest_headers'), PHP_INT_MAX, 3);
++        add_action('template_redirect', array(__CLASS__, 'private_page'), 0);
++        foreach (array('woocommerce_product_get_price', 'woocommerce_product_variation_get_price',
++            'woocommerce_product_get_stock_status', 'woocommerce_product_variation_get_stock_status') as $hook) {
++            add_filter($hook, array(__CLASS__, 'product_tag'), 100, 2);
++        }
++        foreach (array('save_post_product', 'save_post_product_variation', 'woocommerce_update_product',
++            'woocommerce_update_product_variation', 'woocommerce_product_set_stock',
++            'woocommerce_variation_set_stock', 'woocommerce_product_set_stock_status',
++            'woocommerce_variation_set_stock_status') as $hook) {
++            add_action($hook, array(__CLASS__, 'product_changed'), 100);
++        }
++        add_action('before_delete_post', array(__CLASS__, 'before_delete'));
++        // Flush before LiteSpeed sends its purge headers (shutdown priority 0),
++        // including REST saves whose response may be finalized earlier.
++        add_action('litespeed_purge_finalize', array(__CLASS__, 'purge_changes'));
++        add_action('shutdown', array(__CLASS__, 'purge_changes'), -100);
++    }
++
++    public static function live_route($route) {
++        return (bool) preg_match('~^/(?:rgh|rgfs|wc/store)(?:/|$)~', $route);
++    }
++
++    public static function no_cache() {
++        if (!defined('DONOTCACHEPAGE')) { define('DONOTCACHEPAGE', true); }
++        do_action('litespeed_control_set_nocache', 'Roun Groun live commerce/session data');
++        if (!headers_sent()) {
++            nocache_headers();
++            header('Cache-Control: private, no-store, no-cache, must-revalidate, max-age=0');
++            header('Vary: Cookie', false);
++        }
++    }
++
++    public static function rest($result, $server, $request) {
++        // Home Studio also calls rest_do_request while building public HTML.
++        // Only an actual incoming REST request may change the outer response.
++        if (defined('REST_REQUEST') && REST_REQUEST && self::live_route($request->get_route())) { self::no_cache(); }
++        return $result;
++    }
++
++    public static function rest_headers($response, $server, $request) {
++        if (self::live_route($request->get_route())) {
++            if (defined('REST_REQUEST') && REST_REQUEST) { self::no_cache(); }
++            $response->header('Cache-Control', 'private, no-store, no-cache, must-revalidate, max-age=0');
++            $response->header('Vary', 'Cookie');
++        }
++        return $response;
++    }
++
++    public static function private_page() {
++        if ((function_exists('is_account_page') && is_account_page())
++            || (function_exists('is_cart') && is_cart())
++            || (function_exists('is_checkout') && is_checkout())
++            || get_query_var('rgfs_form') || (class_exists('RGR_Centre') && RGR_Centre::mode())) {
++            self::no_cache();
++        }
++    }
++
++    public static function product_tag($value, $product) {
++        if (is_admin() || !$product instanceof WC_Product) { return $value; }
++        foreach (array_filter(array($product->get_id(), $product->get_parent_id())) as $id) {
++            if (!isset(self::$tagged[$id])) {
++                self::$tagged[$id] = true;
++                do_action('litespeed_tag_add_post', $id);
++            }
++        }
++        return $value;
++    }
++
++    public static function product_changed($product) {
++        $id = $product instanceof WC_Product ? $product->get_id() : absint($product);
++        if (!$id) { return; }
++        self::$changed[$id] = true;
++        $parent = wp_get_post_parent_id($id);
++        if ($parent) { self::$changed[$parent] = true; }
++    }
++
++    public static function before_delete($id) {
++        if (in_array(get_post_type($id), array('product', 'product_variation'), true)) {
++            self::product_changed($id);
++        }
++    }
++
++    public static function purge_changes() {
++        if (!self::$changed) { return; }
++        // One batch per request, after Woo saves metadata/terms/stock. Product
++        // tags invalidate every custom card placement, including query variants.
++        $ids = array_keys(self::$changed);
++        self::$changed = array();
++        $ids[] = absint(get_option('page_on_front'));
++        if (function_exists('wc_get_page_id')) { $ids[] = wc_get_page_id('shop'); }
++        foreach (array_unique(array_filter($ids, static function($id){ return $id > 0; })) as $id) {
++            do_action('litespeed_purge_post', $id);
++        }
++    }
++}
++RG_Commerce_Cache::boot();

@@ -1,0 +1,56 @@
+[
+  {
+    "path": "/",
+    "round": 0,
+    "status": 200,
+    "cache": null,
+    "ls": "miss",
+    "cdn": "MISS",
+    "tags": null
+  },
+  {
+    "path": "/",
+    "round": 1,
+    "status": 200,
+    "cache": null,
+    "ls": "hit",
+    "cdn": "HIT",
+    "tags": null
+  },
+  {
+    "path": "/shop/",
+    "round": 0,
+    "status": 200,
+    "cache": null,
+    "ls": "hit",
+    "cdn": "MISS",
+    "tags": null
+  },
+  {
+    "path": "/shop/",
+    "round": 1,
+    "status": 200,
+    "cache": null,
+    "ls": "hit",
+    "cdn": "HIT",
+    "tags": null
+  },
+  {
+    "path": "/wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "round": 0,
+    "status": 200,
+    "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "ls": null,
+    "cdn": "DYNAMIC",
+    "tags": "82f_Po.1197,82f_Po.1199,82f_Po.1200,82f_Po.1201,82f_Po.1063,82f_Po.1044"
+  },
+  {
+    "path": "/wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "round": 1,
+    "status": 200,
+    "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "ls": null,
+    "cdn": "DYNAMIC",
+    "tags": "82f_Po.1197,82f_Po.1199,82f_Po.1200,82f_Po.1201,82f_Po.1063,82f_Po.1044"
+  }
+]
