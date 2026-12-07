@@ -1,0 +1,38 @@
+{
+  "property": "sc-domain:roungroun.com",
+  "index_report_last_update": "2026-12-04",
+  "indexed": 14,
+  "not_indexed": 27,
+  "exclusions": {
+    "noindex": {"count": 10, "examples_summary": "Login/social-login, account/help/orders, search, historical cart-action URLs. Intentional utility exclusions; do not remove noindex globally."},
+    "redirect": {"count": 3, "examples": ["http://roungroun.com/", "http://www.roungroun.com/", "https://www.roungroun.com/"]},
+    "proper_canonical": {"count": 3, "examples": ["https://roungroun.com/?rgh_cat=18", "https://roungroun.com/?rgh_cat=43", "https://roungroun.com/?rgh_cat=20"]},
+    "other_4xx": {"count": 1, "example": "https://roungroun.com/wp-admin/admin-ajax.php?action=rest-nonce"},
+    "robots": {"count": 1, "example": "https://testarea.roungroun.com/", "interpretation": "Expected staging exclusion, not evidence that production was already blocked in this historical report."},
+    "crawled_not_indexed": {"count": 6, "examples_summary": "Uncategorized archive, four feed URLs, wishlist. These do not need indexing."},
+    "discovered_not_indexed": {"count": 3, "examples": ["https://roungroun.com/refund-returns/", "https://roungroun.com/shipping-policy/", "https://roungroun.com/terms-and-conditions/"]}
+  },
+  "manual_actions": "No issues detected",
+  "security_issues": "No issues detected",
+  "product_snippets": {"valid": 6, "invalid": 0},
+  "merchant_listings": {"valid": 6, "invalid": 0},
+  "breadcrumbs": {"valid": 2, "invalid": 0},
+  "https": {"https": 13, "non_https": 0},
+  "core_web_vitals": "No data for mobile or desktop",
+  "sitemaps": {
+    "current_index": {"url": "https://roungroun.com/sitemap_index.xml", "status": "Success", "last_read": "2026-12-06", "discovered_pages": 18},
+    "old_successful_submissions": ["https://roungroun.com/wp-sitemap-posts-page-1.xml", "https://roungroun.com/wp-sitemap-posts-product-1.xml", "https://roungroun.com/wp-sitemap.xml"]
+  },
+  "homepage_stored_inspection": "URL is on Google; Page is indexed",
+  "homepage_live_inspection": {
+    "test_time_displayed": "2026-12-07 03:17:14 UTC",
+    "status": "URL is available to Google; Page can be indexed",
+    "crawler": "Google Inspection Tool smartphone",
+    "crawl_allowed": true,
+    "page_fetch": "Successful",
+    "indexing_allowed": true,
+    "canonical": "https://roungroun.com/",
+    "conflict": "At 03:18:49 UTC, fresh public robots.txt requests (cache HIT and cache MISS query variant) still return Disallow: /. Rank Math's saved custom rule also blocks all crawling, and PageSpeed identifies robots.txt:2 as a blocking source. Cache differences are a possible explanation, not established fact. Do not treat the live inspection pass as clearing the public rule."
+  },
+  "indexing_or_validation_requests_submitted": false
+}
