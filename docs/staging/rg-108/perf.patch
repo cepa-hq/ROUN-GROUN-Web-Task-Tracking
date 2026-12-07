@@ -1,6 +1,6 @@
 --- a/wp-content/plugins/roun-groun-performance/roun-groun-performance.php
 +++ b/wp-content/plugins/roun-groun-performance/roun-groun-performance.php
-@@ -254,3 +254,110 @@
+@@ -254,3 +254,112 @@
      if ($handle === 'rgcs-cart' && !is_admin() && is_404()) return add_query_arg('rg90', '1', $src);
      return $src;
  }, 20, 2);
@@ -50,13 +50,15 @@
 +    }
 +
 +    public static function rest($result, $server, $request) {
-+        if (self::live_route($request->get_route())) { self::no_cache(); }
++        // Home Studio also calls rest_do_request while building public HTML.
++        // Only an actual incoming REST request may change the outer response.
++        if (defined('REST_REQUEST') && REST_REQUEST && self::live_route($request->get_route())) { self::no_cache(); }
 +        return $result;
 +    }
 +
 +    public static function rest_headers($response, $server, $request) {
 +        if (self::live_route($request->get_route())) {
-+            self::no_cache();
++            if (defined('REST_REQUEST') && REST_REQUEST) { self::no_cache(); }
 +            $response->header('Cache-Control', 'private, no-store, no-cache, must-revalidate, max-age=0');
 +            $response->header('Vary', 'Cookie');
 +        }
