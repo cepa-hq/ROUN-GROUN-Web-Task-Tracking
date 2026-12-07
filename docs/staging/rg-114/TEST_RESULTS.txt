@@ -1,0 +1,101 @@
+Complete plugin PHP 8.2.35 syntax passed
+PASS unknown stylesheet unchanged
+PASS external critical stylesheet unchanged
+PASS missing file preserves external fallback
+PASS critical CSS same cascade/media/CSP
+PASS CSS rules and relative URL base preserved
+PASS offscreen auth style nonblocking with no-JS fallback
+PASS native visible account Woo CSS remains blocking
+PASS native checkout Woo CSS remains unchanged
+PASS hidden native Woo styles deferred on information pages
+PASS import stylesheet safety fallback
+PASS large critical inline budget bounded
+PASS featured gallery image eager/high
+PASS gallery zoom/srcset preserved
+PASS non-main gallery frame lazy/async
+PASS non-product gallery markup unchanged
+PASS gallery URL stable with unrelated query preserved
+PASS timestamp-only differences converge on same asset URL
+PASS other handles untouched
+PASS foreign/CDN URL not remapped
+PASS custom wishlist removes redundant native React UI root
+PASS custom wishlist handlers retained
+PASS unrelated route keeps unknown native UI use
+PASS checkout unused wishlist UI removed
+PASS password interaction bootstrap preserves CSP nonce
+PASS gateway script untouched
+25 delivery checks passed
+
+
+PASS ordinary login password does not fetch scorer
+PASS blank page does not fetch scorer on window load
+PASS native password interactions share one scorer load
+PASS native password submit waits for scorer
+PASS native validation replays once after strong score loads
+PASS busy state cleared
+PASS native weak-password disabled submit is not bypassed
+PASS failed checker never submits password form
+PASS checker failure can be retried
+PASS prefilled native new-password control eagerly validates
+PASS already loaded native scorer keeps normal submit flow
+11 password loading/security regression checks passed
+
+PASS real server gallery survives identical default variation
+PASS new colour rebuilds normally
+PASS caption changes rebuild normally
+PASS alt changes rebuild normally
+PASS full resolution zoom changes rebuild normally
+PASS responsive image changes rebuild normally
+PASS sizes changes rebuild normally
+PASS thumbnail changes rebuild normally
+PASS reordered gallery rebuilds normally
+PASS different gallery count rebuilds normally
+PASS video galleries use native handling
+PASS existing embedded media uses native handling
+PASS grid galleries use native handling
+PASS unknown extra parameters use native handling
+PASS unknown gallery host uses native handling
+PASS missing thumbnail wrapper uses native handling
+PASS unexpected DOM errors fail to native handling
+PASS native initialization retained without an existing Swiper
+18 gallery preservation checks passed
+
+PASS unknown stylesheet unchanged
+PASS external critical stylesheet unchanged
+PASS missing file preserves external fallback
+PASS critical CSS same cascade/media/CSP
+PASS CSS rules and relative URL base preserved
+PASS offscreen auth style nonblocking with no-JS fallback
+PASS native visible account Woo CSS remains blocking
+PASS native checkout Woo CSS remains unchanged
+PASS hidden native Woo styles deferred on information pages
+PASS import stylesheet safety fallback
+PASS large critical inline budget bounded
+PASS featured gallery image eager/high
+PASS gallery zoom/srcset preserved
+PASS non-main gallery frame lazy/async
+PASS non-product gallery markup unchanged
+PASS gallery URL stable with unrelated query preserved
+PASS timestamp-only differences converge on same asset URL
+PASS other handles untouched
+PASS foreign/CDN URL not remapped
+PASS custom wishlist removes redundant native React UI root
+PASS custom wishlist handlers retained
+PASS unrelated route keeps unknown native UI use
+PASS checkout unused wishlist UI removed
+PASS password interaction bootstrap preserves CSP nonce
+PASS gateway script untouched
+25 delivery checks passed
+PASS known minified vendor compiles on owned product
+PASS compiled static file contains guard
+PASS installed vendor source untouched
+PASS compiled asset retains unrelated query values
+PASS identical bytes reuse identical static URL
+PASS damaged compiled file rebuilt atomically
+PASS reviewed nonminified vendor compiles
+PASS upload failure retains native source
+PASS unwritable cache retains native source
+PASS changed vendor bytes fall back to native source
+PASS non-product route does not compile
+11 static adapter checks passed
+
