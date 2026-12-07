@@ -1,0 +1,1 @@
+{"private":true,"type":"module","scripts":{"test":"node check.mjs"},"dependencies":{"@php-wasm/universal":"3.1.66","@php-wasm/node-8-2":"3.1.66"}}
