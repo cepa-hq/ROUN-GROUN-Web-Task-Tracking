@@ -1,0 +1,12 @@
+PASS ordinary login password does not fetch scorer
+PASS blank page does not fetch scorer on window load
+PASS native password interactions share one scorer load
+PASS native password submit waits for scorer
+PASS native validation replays once after strong score loads
+PASS busy state cleared
+PASS native weak-password disabled submit is not bypassed
+PASS failed checker never submits password form
+PASS checker failure can be retried
+PASS prefilled native new-password control eagerly validates
+PASS already loaded native scorer keeps normal submit flow
+11 password loading/security regression checks passed
