@@ -1,0 +1,274 @@
+[
+  {
+    "name": "17 unique sitemap URLs, no duplicate Shop",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /shop/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /about-roun-groun/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /contact/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /shipping-policy/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /privacy-policy/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /terms-and-conditions/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /refund-returns/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /product/roun-groun-drop-set-pin-steel-construction/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /product-category/gym-tools-equipments/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /product-category/camping-outdoor-equipments-essentials/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Indexable canonical page /product-category/home-gym-essentials/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "No staging references, font path corruption or old shortcodes in 34-route crawl",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Real HTTP404 https://roungroun.com/404/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Real HTTP404 https://roungroun.com/rg-production-audit-missing-20261207/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Public page cache HIT /",
+    "pass": true,
+    "detail": {
+      "x-litespeed-cache": "hit"
+    }
+  },
+  {
+    "name": "Public page cache HIT /shop/",
+    "pass": true,
+    "detail": {
+      "x-litespeed-cache": "hit"
+    }
+  },
+  {
+    "name": "Dynamic response private/no-store /cart/",
+    "pass": true,
+    "detail": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "name": "Dynamic response private/no-store /checkout/",
+    "pass": true,
+    "detail": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "name": "Dynamic response private/no-store /my-account/",
+    "pass": true,
+    "detail": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "name": "Dynamic response private/no-store /feedback/general-feedback-mk1/",
+    "pass": true,
+    "detail": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "name": "Dynamic response private/no-store /wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "pass": true,
+    "detail": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "name": "Dynamic response private/no-store /?rest_route=/rgh/v1/catalogue&category=18&sort=newest&page=1",
+    "pass": true,
+    "detail": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "name": "Dynamic response private/no-store /wp-json/wc/store/v1/cart",
+    "pass": true,
+    "detail": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "name": "Dynamic response private/no-store /wp-json/rgfs/v1/context",
+    "pass": true,
+    "detail": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    }
+  },
+  {
+    "name": "Private/utility noindex /cart/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Private/utility noindex /checkout/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Private/utility noindex /my-account/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Private/utility noindex /return-request/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Private/utility noindex /cancellation-request/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Single-result native search redirects to canonical indexable product",
+    "pass": true,
+    "detail": {
+      "url": "https://roungroun.com/?s=bands&post_type=product",
+      "final": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+      "status": 200,
+      "meta": [
+        {
+          "name": "robots",
+          "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+        },
+        {
+          "rel": "canonical",
+          "href": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/"
+        }
+      ],
+      "headers": {
+        "x-litespeed-cache": "hit"
+      }
+    }
+  },
+  {
+    "name": "Canonical HTTPS redirect http://roungroun.com/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Canonical HTTPS redirect https://www.roungroun.com/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Canonical HTTPS redirect http://www.roungroun.com/",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "name": "Correct environment crawl policy https://roungroun.com",
+    "pass": true,
+    "detail": "User-agent: *\nDisallow: /wp-content/uploads/wc-logs/\nDisallow: /wp-content/uploads/woocommerce_transient_files/\nDisallow: /wp-content/uploads/woocommerce_uploads/\nDisallow: /*?add-to-cart=\nDisallow: /*?*add-to-cart=\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://roungroun.com/sitemap_index.xml\n"
+  },
+  {
+    "name": "Correct environment crawl policy https://testarea.roungroun.com",
+    "pass": true,
+    "detail": "User-agent: *\nDisallow: /"
+  },
+  {
+    "name": "Actual custom search results noindex",
+    "pass": true,
+    "detail": {
+      "url": "https://roungroun.com/?s=bands&post_type=product&rghc_results=1",
+      "final": "https://roungroun.com/?s=bands&post_type=product&rghc_results=1",
+      "status": 200,
+      "robots": [
+        "follow, noindex"
+      ],
+      "canonical": []
+    }
+  }
+]

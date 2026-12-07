@@ -1,0 +1,19 @@
+PHP 8.2.35 syntax passed
+25 root-cause regression checks passed
+
+PASS production known block removed, other options preserved
+PASS www production guarded
+PASS staging block preserved
+PASS unrelated host preserved
+PASS explicit WordPress privacy respected
+PASS intentional guard opt-out respected
+PASS custom rule preserved: "User-agent: *\nDisallow: \/private\/"
+PASS custom rule preserved: "User-agent: Googlebot\nDisallow: \/"
+PASS custom rule preserved: "User-agent: *\nDisallow: \/\nAllow: \/shop\/"
+PASS custom rule preserved: ""
+PASS custom rule preserved: "# custom\nUser-agent: *\nDisallow: \/"
+PASS CRLF/outer whitespace normalized
+PASS malformed options passed through
+PASS missing option passed through
+14 semantic checks passed
+

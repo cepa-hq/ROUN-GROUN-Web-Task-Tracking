@@ -1,0 +1,122 @@
+[
+  {
+    "url": "https://roungroun.com/wp-content/plugins/roun-groun-home-studio/assets/geist-0.woff",
+    "status": 206,
+    "mime": "application/font-woff",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:39 GMT",
+    "length": "96",
+    "range": "bytes 0-95/36588",
+    "signature": "774f46460001000000008eec"
+  },
+  {
+    "url": "https://roungroun.com/wp-content/plugins/roun-groun-home-studio/assets/geist-1.woff",
+    "status": 206,
+    "mime": "application/font-woff",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:39 GMT",
+    "length": "96",
+    "range": "bytes 0-95/37340",
+    "signature": "774f464600010000000091dc"
+  },
+  {
+    "url": "https://roungroun.com/wp-content/plugins/rg-customer-studio/assets/geist.woff",
+    "status": 206,
+    "mime": "application/font-woff",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:39 GMT",
+    "length": "96",
+    "range": "bytes 0-95/37340",
+    "signature": "774f464600010000000091dc"
+  },
+  {
+    "url": "https://roungroun.com/wp-content/themes/twentytwentyfive/assets/fonts/manrope/Manrope-VariableFont_wght.woff2",
+    "status": 206,
+    "mime": "font/woff2",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:39 GMT",
+    "length": "96",
+    "range": "bytes 0-95/53600",
+    "signature": "774f4632000100000000d160"
+  },
+  {
+    "url": "https://roungroun.com/wp-content/themes/twentytwentyfive/assets/fonts/fira-code/FiraCode-VariableFont_wght.woff2",
+    "status": 206,
+    "mime": "font/woff2",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:46 GMT",
+    "length": "96",
+    "range": "bytes 0-95/106112",
+    "signature": "774f46320001000000019e80"
+  },
+  {
+    "url": "https://roungroun.com/wp-content/uploads/2026/11/cropped-roun-groun-rg-favicon-115-master-32x32.png",
+    "status": 206,
+    "mime": "image/png",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:46 GMT",
+    "length": "96",
+    "range": "bytes 0-95/1291",
+    "signature": "89504e470d0a1a0a0000000d"
+  },
+  {
+    "url": "https://roungroun.com/wp-content/uploads/2026/11/cropped-roun-groun-rg-favicon-115-master-192x192.png",
+    "status": 206,
+    "mime": "image/png",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:46 GMT",
+    "length": "96",
+    "range": "bytes 0-95/8356",
+    "signature": "89504e470d0a1a0a0000000d"
+  },
+  {
+    "url": "https://roungroun.com/wp-content/uploads/2026/11/cropped-roun-groun-rg-favicon-115-master-180x180.png",
+    "status": 206,
+    "mime": "image/png",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:46 GMT",
+    "length": "96",
+    "range": "bytes 0-95/7490",
+    "signature": "89504e470d0a1a0a0000000d"
+  },
+  {
+    "url": "https://roungroun.com/wp-content/uploads/2026/12/rg-home-film-poster.webp",
+    "status": 206,
+    "mime": "image/webp",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:53 GMT",
+    "length": "96",
+    "range": "bytes 0-95/15310",
+    "signature": "52494646c63b000057454250"
+  },
+  {
+    "url": "https://roungroun.com/wp-content/uploads/2026/12/rg-home-preview-light.mp4?v=a2949e9f",
+    "status": 206,
+    "mime": "video/mp4",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:53 GMT",
+    "length": "96",
+    "range": "bytes 0-95/909196",
+    "signature": "000000206674797069736f6d"
+  },
+  {
+    "url": "https://roungroun.com/wp-content/uploads/2026/11/roun-groun-hero-faststart.mp4",
+    "status": 206,
+    "mime": "video/mp4",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:53 GMT",
+    "length": "96",
+    "range": "bytes 0-95/9356360",
+    "signature": "000000206674797069736f6d"
+  },
+  {
+    "url": "https://roungroun.com/wp-content/uploads/2026/11/cropped-roun-groun-rg-favicon-115-master.png",
+    "status": 206,
+    "mime": "image/png",
+    "cache": "public, max-age=31557600",
+    "expires": "Tue, 07 Dec 2027 09:44:53 GMT",
+    "length": "96",
+    "range": "bytes 0-95/33406",
+    "signature": "89504e470d0a1a0a0000000d"
+  }
+]

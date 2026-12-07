@@ -1,0 +1,1017 @@
+[
+  {
+    "url": "https://roungroun.com/",
+    "final": "https://roungroun.com/",
+    "status": 200,
+    "elapsed_ms": 7261,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Roun Groun | Fitness, Outdoor & Everyday Gear",
+    "h1": [
+      "Fitness, outdoor & everyday gear.",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Explore Roun Groun fitness equipment, camping and outdoor essentials, and everyday carry. Find practical gear for home workouts, adventures and daily life."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/shop/",
+    "final": "https://roungroun.com/shop/",
+    "status": 200,
+    "elapsed_ms": 7386,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Shop Fitness, Outdoor & Everyday Gear | Roun Groun",
+    "h1": [
+      "Room foryour next move.",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Shop Roun Groun fitness equipment, camping essentials and everyday carry. Explore resistance bands, liquid chalk, portable stoves, bags and training accessories."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/shop/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/about-roun-groun/",
+    "final": "https://roungroun.com/about-roun-groun/",
+    "status": 200,
+    "elapsed_ms": 7145,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "About Roun Groun | Fitness, Outdoors & Everyday Life",
+    "h1": [
+      "A little morelife in motion.",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Meet Roun Groun, a Bengaluru-based active-lifestyle brand by CEPA Group. Discover our approach to fitness gear, outdoor essentials and everyday movement."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/about-roun-groun/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/contact/",
+    "final": "https://roungroun.com/contact/",
+    "status": 200,
+    "elapsed_ms": 7341,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Contact Roun Groun | Product Help & Order Support",
+    "h1": [
+      "Good questions.Friendly answers.",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Contact Roun Groun for product advice, delivery updates, returns and bulk enquiries. Reach our Bengaluru team by WhatsApp, phone, email or callback request."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/contact/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/shipping-policy/",
+    "final": "https://roungroun.com/shipping-policy/",
+    "status": 200,
+    "elapsed_ms": 6276,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Shipping & Delivery Policy | Roun Groun",
+    "h1": [
+      "We offer free shipping !!!",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Read Roun Groun's shipping policy for delivery coverage, dispatch, tracking and delivery estimates, including how delays are handled."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/shipping-policy/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/refund_returns/",
+    "final": "https://roungroun.com/refund-returns/",
+    "status": 200,
+    "elapsed_ms": 13443,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Returns & Refund Policy | Roun Groun",
+    "h1": [
+      "RETURN\u00a0 AND\u00a0 REFUND\u00a0 POLICY",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Read Roun Groun's cancellation, return and refund policy, including the return window, eligibility, return shipping and refund processing."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/refund-returns/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/privacy-policy/",
+    "final": "https://roungroun.com/privacy-policy/",
+    "status": 200,
+    "elapsed_ms": 6332,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Privacy Policy | Roun Groun",
+    "h1": [
+      "ROUN GROUNPRIVACY POLICY",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Learn what information Roun Groun collects, how it is used and protected, and your choices about cookies and personal information."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/privacy-policy/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/terms-and-conditions/",
+    "final": "https://roungroun.com/terms-and-conditions/",
+    "status": 200,
+    "elapsed_ms": 6176,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Terms & Conditions | Roun Groun",
+    "h1": [
+      "Terms and Conditions",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Read the terms for using Roun Groun's website and placing orders, including account information, products, pricing and customer responsibilities."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/terms-and-conditions/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/cart/",
+    "final": "https://roungroun.com/cart/",
+    "status": 200,
+    "elapsed_ms": 7424,
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "Cart \u00bb ROUN GROUN",
+    "h1": [
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Cart Page"
+      },
+      {
+        "name": "robots",
+        "content": "noindex, follow"
+      }
+    ],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/checkout/",
+    "final": "https://roungroun.com/checkout/",
+    "status": 200,
+    "elapsed_ms": 7205,
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "Checkout \u00bb ROUN GROUN",
+    "h1": [
+      "Your cart is empty."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Checkout Page"
+      },
+      {
+        "name": "robots",
+        "content": "noindex, follow"
+      }
+    ],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/my-account/",
+    "final": "https://roungroun.com/my-account/",
+    "status": 200,
+    "elapsed_ms": 7140,
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "My account \u00bb ROUN GROUN",
+    "h1": [
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "My Account Page"
+      },
+      {
+        "name": "robots",
+        "content": "noindex, follow"
+      }
+    ],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/my-account/orders/",
+    "final": "https://roungroun.com/my-account/orders/",
+    "status": 200,
+    "elapsed_ms": 6865,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "My account \u00bb ROUN GROUN",
+    "h1": [
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "My Account Page"
+      },
+      {
+        "name": "robots",
+        "content": "noindex, follow"
+      }
+    ],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/my-account/warranty-requests/",
+    "final": "https://roungroun.com/my-account/warranty-requests/",
+    "status": 200,
+    "elapsed_ms": 6946,
+    "cache": {
+      "x-robots-tag": "noindex, nofollow",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "My account \u00bb ROUN GROUN",
+    "h1": [
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "My Account Page"
+      },
+      {
+        "name": "robots",
+        "content": "noindex, follow"
+      }
+    ],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/feedback/general-feedback-mk1/",
+    "final": "https://roungroun.com/my-account/?rgfs_return=https%3A%2F%2Froungroun.com%2Ffeedback%2Fgeneral-feedback-mk1%2F",
+    "status": 200,
+    "elapsed_ms": 13672,
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "My account \u00bb ROUN GROUN",
+    "h1": [
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "My Account Page"
+      },
+      {
+        "name": "robots",
+        "content": "noindex, follow"
+      }
+    ],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/return-request/",
+    "final": "https://roungroun.com/return-request/",
+    "status": 200,
+    "elapsed_ms": 7008,
+    "cache": {
+      "x-robots-tag": "noindex, nofollow",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "Return request \u00bb ROUN GROUN",
+    "h1": [
+      "Let\u2019s make it right.",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "robots",
+        "content": "follow, noindex"
+      }
+    ],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/cancellation-request/",
+    "final": "https://roungroun.com/cancellation-request/",
+    "status": 200,
+    "elapsed_ms": 6989,
+    "cache": {
+      "x-robots-tag": "noindex, nofollow",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "Cancellation request \u00bb ROUN GROUN",
+    "h1": [
+      "A change of plans.",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "robots",
+        "content": "follow, noindex"
+      }
+    ],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/404/",
+    "final": "https://roungroun.com/404/",
+    "status": 404,
+    "elapsed_ms": 6499,
+    "cache": {
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Page Not Found \u00bb ROUN GROUN",
+    "h1": [
+      "Page not found.",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "robots",
+        "content": "follow, noindex"
+      }
+    ],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/rg-production-audit-missing-20261207/",
+    "final": "https://roungroun.com/rg-production-audit-missing-20261207/",
+    "status": 404,
+    "elapsed_ms": 6327,
+    "cache": {
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Page Not Found \u00bb ROUN GROUN",
+    "h1": [
+      "Page not found.",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "robots",
+        "content": "follow, noindex"
+      }
+    ],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "final": "https://roungroun.com/wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "status": 200,
+    "elapsed_ms": 6935,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "",
+    "h1": [],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/wp-json/rgh/v1/catalogue?category=18&sort=newest&page=1",
+    "final": "https://roungroun.com/wp-json/rgh/v1/catalogue?category=18&sort=newest&page=1",
+    "status": 200,
+    "elapsed_ms": 7156,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "",
+    "h1": [],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/?rest_route=/rgh/v1/catalogue&category=20&sort=newest&page=1",
+    "final": "https://roungroun.com/?rest_route=/rgh/v1/catalogue&category=20&sort=newest&page=1",
+    "status": 200,
+    "elapsed_ms": 6684,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "",
+    "h1": [],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/wp-json/rgfs/v1/context",
+    "final": "https://roungroun.com/wp-json/rgfs/v1/context",
+    "status": 401,
+    "elapsed_ms": 6474,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "",
+    "h1": [],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/wp-json/wc/store/v1/cart",
+    "final": "https://roungroun.com/wp-json/wc/store/v1/cart",
+    "status": 200,
+    "elapsed_ms": 6757,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "title": "",
+    "h1": [],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/wp-admin/admin-ajax.php?action=rgps_buy_token&product_id=77",
+    "final": "https://roungroun.com/wp-admin/admin-ajax.php?action=rgps_buy_token&product_id=77",
+    "status": 405,
+    "elapsed_ms": 6705,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-litespeed-cache-control": "no-cache"
+    },
+    "title": "",
+    "h1": [],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [],
+    "canonical": [],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 0
+  },
+  {
+    "url": "https://roungroun.com/refund-returns/",
+    "final": "https://roungroun.com/refund-returns/",
+    "status": 200,
+    "elapsed_ms": 6468,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Returns & Refund Policy | Roun Groun",
+    "h1": [
+      "RETURN\u00a0 AND\u00a0 REFUND\u00a0 POLICY",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Read Roun Groun's cancellation, return and refund policy, including the return window, eligibility, return shipping and refund processing."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/refund-returns/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+    "final": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+    "status": 200,
+    "elapsed_ms": 6276,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Latex Resistance Bands Set of 5 for Home Gym | Roun Groun",
+    "h1": [
+      "Roun Groun Natural Latex Resistance Bands, Set of 5",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "A set of five natural latex resistance bands for home strength work, mobility and controlled stretching, with five resistance levels."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+    "final": "https://roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+    "status": 200,
+    "elapsed_ms": 7120,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Titanium Safety Whistle for Hiking & Camping | Roun Groun",
+    "h1": [
+      "Roun Groun Titanium Safety Whistle with Reflective Lanyard",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "A compact titanium-alloy safety whistle for hiking, camping and sports, with a pea-less design and reflective red lanyard for easy carry."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+    "final": "https://roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+    "status": 200,
+    "elapsed_ms": 6892,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Liquid Chalk for Gym & Weightlifting, 50 ml | Roun Groun",
+    "h1": [
+      "Roun Groun Liquid Chalk, 50 ml",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Roun Groun 50 ml liquid chalk for weightlifting, gymnastics and calisthenics. Magnesium carbonate grip formula in a compact bottle with a carry clip."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+    "final": "https://roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+    "status": 200,
+    "elapsed_ms": 6739,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Portable Butane Gas Camping Stove | Roun Groun",
+    "h1": [
+      "Roun Groun Portable Butane Camping Stove",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Portable butane camping stove with an adjustable flame, stainless-steel case and built-in piezo ignition. Includes a travel bag and manual."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+    "final": "https://roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+    "status": 200,
+    "elapsed_ms": 7445,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Gym Drop-Set Pin for Weight-Stack Machines | Roun Groun",
+    "h1": [
+      "Roun Groun Drop-Set Pin for Weight-Stack Machines",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "A steel-core drop-set pin for compatible open weight-stack machines. Choose your pin diameter and colour, and check your machine's fit before ordering."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/product/roun-groun-drop-set-pin-steel-construction/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+    "final": "https://roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+    "status": 200,
+    "elapsed_ms": 6105,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "White PVC Beach & Shopping Tote Bag | Roun Groun",
+    "h1": [
+      "Roun Groun Semi-Transparent PVC Tote Bag, White",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "A white semi-transparent PVC tote for beach days, shopping and everyday carry. Reusable, easy to clean and finished with a button closure."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/product-category/gym-tools-equipments/",
+    "final": "https://roungroun.com/product-category/gym-tools-equipments/",
+    "status": 200,
+    "elapsed_ms": 6152,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Gym Tools & Training Equipment | Roun Groun",
+    "h1": [
+      "Gym Tools & Equipments",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Explore Roun Groun training equipment, including drop-set pins, liquid chalk and resistance bands. Find practical tools for your gym or home workouts."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/product-category/gym-tools-equipments/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+    "final": "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+    "status": 200,
+    "elapsed_ms": 5488,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Camping & Outdoor Essentials | Roun Groun",
+    "h1": [
+      "Camping and outdoor essentials",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Browse Roun Groun camping and outdoor essentials, including portable butane stoves, safety whistles and reusable tote bags."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/product-category/camping-outdoor-equipments-essentials/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  },
+  {
+    "url": "https://roungroun.com/product-category/home-gym-essentials/",
+    "final": "https://roungroun.com/product-category/home-gym-essentials/",
+    "status": 200,
+    "elapsed_ms": 5001,
+    "cache": {
+      "x-litespeed-cache": "hit"
+    },
+    "title": "Home Gym Essentials | Roun Groun",
+    "h1": [
+      "Home Gym Essentials",
+      "Welcome back.",
+      "Make yourself at home."
+    ],
+    "staging_refs": [],
+    "old_shortcodes": 0,
+    "font_bad_paths": false,
+    "meta": [
+      {
+        "name": "description",
+        "content": "Shop Roun Groun home gym essentials, including natural latex resistance bands for strength, mobility and controlled stretching."
+      },
+      {
+        "name": "robots",
+        "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+      }
+    ],
+    "canonical": [
+      "https://roungroun.com/product-category/home-gym-essentials/"
+    ],
+    "jsonld_valid_syntax": true,
+    "jsonld_count": 1
+  }
+]

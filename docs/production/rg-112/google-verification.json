@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-07",
+  "timezone_for_report": "Asia/Calcutta",
+  "psi": {
+    "url": "https://pagespeed.web.dev/analysis/https-roungroun-com/olwjnbhct12upx5b7hw29y?form_factor=mobile",
+    "captured_utc": "2026-12-07T03:40:44Z",
+    "mobile": {
+      "performance": 72,
+      "accessibility": 93,
+      "best_practices": 100,
+      "seo": 100,
+      "fcp_s": 1.4,
+      "lcp_s": 6.9,
+      "tbt_ms": 60,
+      "cls": 0.001,
+      "speed_index_s": 5.1,
+      "cache_savings_kib": 2,
+      "remaining_cache_requests": "Google Tag Manager /a analytics requests; first-party asset cache fixed"
+    },
+    "desktop": {
+      "performance": 91,
+      "accessibility": 93,
+      "best_practices": 100,
+      "seo": 100,
+      "fcp_s": 0.3,
+      "lcp_s": 1.5,
+      "tbt_ms": 60,
+      "cls": 0.002,
+      "speed_index_s": 2.2,
+      "cache_lifetime_opportunity_shown": false
+    },
+    "before": {
+      "mobile_performance": 74,
+      "desktop_performance": 94,
+      "seo_both": 69,
+      "cache_savings_kib": 995
+    },
+    "interpretation": "Fresh lab runs vary. SEO and cache-audit changes are directly verified; no claim of first-load performance improvement. No real-user CrUX data."
+  },
+  "search_console": {
+    "live_test_utc": "2026-12-07T03:43:34Z",
+    "url": "https://roungroun.com/",
+    "crawl_allowed": true,
+    "fetch": "Successful",
+    "indexing_allowed": true,
+    "user_canonical": "https://roungroun.com/",
+    "sitemap_status": "Success",
+    "sitemap_last_read": "2026-12-06",
+    "historical_sitemap_entries": 18,
+    "current_public_unique_sitemap_entries": 17,
+    "note": "Historical reports lag. No index/ranking guarantee; intentional private/staging exclusions retained. No new sitemap submission or request indexing performed."
+  },
+  "deployment": {
+    "production_and_staging_php_sha256": "80eb317cf4a7632f39226a35a0aa90ec5b01934d61c601795e6a84853d065710",
+    "previous_php_sha256": "401525ae7a1b65c6a7c8187616017a89d25509ad83eaa6bc56f1ce032ae7a8af",
+    "version": "1.2.4",
+    "native_editor_reload_verified": true,
+    "staging_browser_cache": true,
+    "production_browser_cache": true,
+    "browser_ttl_seconds": 31557600
+  }
+}

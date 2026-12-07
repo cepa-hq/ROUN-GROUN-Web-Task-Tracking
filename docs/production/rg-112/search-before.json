@@ -1,0 +1,18 @@
+{
+  "url": "https://roungroun.com/?s=bands&post_type=product",
+  "final": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+  "status": 200,
+  "meta": [
+    {
+      "name": "robots",
+      "content": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large"
+    },
+    {
+      "rel": "canonical",
+      "href": "https://roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/"
+    }
+  ],
+  "headers": {
+    "x-litespeed-cache": "hit"
+  }
+}

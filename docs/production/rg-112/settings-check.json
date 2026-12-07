@@ -1,0 +1,58 @@
+[
+  {
+    "url": "https://roungroun.com/robots.txt",
+    "status": 200,
+    "headers": {
+      "content-type": "text/plain; charset=utf-8",
+      "x-litespeed-cache": "miss"
+    },
+    "body": "User-agent: *\nDisallow: /wp-content/uploads/wc-logs/\nDisallow: /wp-content/uploads/woocommerce_transient_files/\nDisallow: /wp-content/uploads/woocommerce_uploads/\nDisallow: /*?add-to-cart=\nDisallow: /*?*add-to-cart=\nDisallow: /wp-admin/\nAllow: /wp-admin/admin-ajax.php\n\nSitemap: https://roungroun.com/sitemap_index.xml\n",
+    "shop_count": null
+  },
+  {
+    "url": "https://roungroun.com/page-sitemap.xml",
+    "status": 200,
+    "headers": {
+      "content-type": "text/xml; charset=UTF-8",
+      "expires": "0",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "body": null,
+    "shop_count": 0
+  },
+  {
+    "url": "https://roungroun.com/product-sitemap.xml",
+    "status": 200,
+    "headers": {
+      "content-type": "text/xml; charset=UTF-8",
+      "expires": "0",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "body": null,
+    "shop_count": 1
+  },
+  {
+    "url": "https://roungroun.com/wp-content/plugins/roun-groun-home-studio/assets/geist-1.woff",
+    "status": 206,
+    "headers": {
+      "cache-control": "public, max-age=31557600",
+      "expires": "Tue, 07 Dec 2027 09:37:54 GMT",
+      "content-type": "application/font-woff"
+    },
+    "body": null,
+    "shop_count": null
+  },
+  {
+    "url": "https://roungroun.com/wp-content/uploads/2026/12/rg-home-preview-light.mp4?v=a2949e9f",
+    "status": 206,
+    "headers": {
+      "cache-control": "public, max-age=31557600",
+      "expires": "Tue, 07 Dec 2027 09:37:54 GMT",
+      "content-type": "video/mp4"
+    },
+    "body": null,
+    "shop_count": null
+  }
+]
