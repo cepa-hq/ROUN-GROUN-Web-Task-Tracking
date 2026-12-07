@@ -1,0 +1,27 @@
+<?php
+$context='info';$own=true;
+$u=includes_url('js/jquery/jquery.min.js').'?ver=3.7.1';
+$tag='<script id="jquery-core-js" nonce="csp" src="'.$u.'"></script>';
+$out=RG_Site_Delivery::blocking_script($tag,'jquery-core',$u);
+check(str_contains($out,'window.jQuery')&&!str_contains($out,' src=')&&str_contains($out,'nonce="csp"'),'core JS identical local bytes with nonce and no network dependency');
+check(str_contains($out,'id="jquery-core-js"'),'native script identity retained');
+foreach(['async','defer','nomodule','integrity="sha384-test"','onload="ready()"','type="module"'] as $attribute){
+ $modified=str_replace('<script ','<script '.$attribute.' ',$tag);
+ check(RG_Site_Delivery::blocking_script($modified,'jquery-core',$u)===$modified,'retains script with '.$attribute);
+}
+check(RG_Site_Delivery::blocking_script($tag,'gateway',$u)===$tag,'gateway script unchanged');
+$foreign=str_replace('testarea.roungroun.com','cdn.example',$u);
+check(RG_Site_Delivery::blocking_script(str_replace($u,$foreign,$tag),'jquery-core',$foreign)===str_replace($u,$foreign,$tag),'foreign script source unchanged');
+check(RG_Site_Delivery::blocking_script(str_replace($u,$foreign,$tag),'jquery-core',$u)===str_replace($u,$foreign,$tag),'HTML tag CDN rewrite respected');
+$own=false;check(RG_Site_Delivery::blocking_script($tag,'jquery-core',$u)===$tag,'unowned route unchanged');$own=true;
+file_put_contents('/core/wp-includes/js/jquery/jquery.min.js','"</script>"');check(RG_Site_Delivery::blocking_script($tag,'jquery-core',$u)===$tag,'closing script content stays external');
+unlink('/core/wp-includes/js/jquery/jquery.min.js');check(RG_Site_Delivery::blocking_script($tag,'jquery-core',$u)===$tag,'missing core file keeps native loading');
+file_put_contents('/core/wp-includes/js/jquery/jquery.min.js',str_repeat('x',262145));clearstatcache();check(RG_Site_Delivery::blocking_script($tag,'jquery-core',$u)===$tag,'script inline budget enforced');
+check(RG_Site_Delivery::local_asset(content_url('../outside.js'),'js')===false,'asset path traversal rejected');
+check(RG_Site_Delivery::local_asset(content_url('plugins/header.css'),'js')===false,'wrong asset extension rejected');
+$native='<link rel="stylesheet" media="screen" nonce="style" href="'.content_url('plugins/header.css').'">';
+foreach(['account','cart','checkout','product'] as $route){$context=$route;$value=RG_Site_Delivery::style($native,'woocommerce-general');check(str_contains($value,'data-rg-initial-style')&&str_contains($value,'media="screen"')&&str_contains($value,'nonce="style"'),'native '.$route.' CSS remains present at original cascade');}
+$context='info';$dequeued=[];$contextText='custom content';RG_Site_Delivery::trim();check(in_array('css:woocommerce-general',$dequeued),'custom information drops unused native Woo styles');check(!in_array('js:woocommerce',$dequeued),'commerce script registrations retained');
+foreach(['[woocommerce_checkout]','[products]','<!-- wp:woocommerce/cart -->'] as $content){$contextText=$content;$dequeued=[];RG_Site_Delivery::trim();check(!in_array('css:woocommerce-general',$dequeued),'native content embed keeps Woo styles: '.$content);}
+$contextText='';foreach(['account','cart','checkout','product'] as $route){$context=$route;$dequeued=[];RG_Site_Delivery::trim();check(!in_array('css:woocommerce-general',$dequeued),'native '.$route.' keeps Woo presentation');}
+echo "$n total delivery and render-blocking checks passed\n";
