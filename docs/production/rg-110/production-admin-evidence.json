@@ -1,0 +1,36 @@
+{
+  "date_india": "2026-12-07",
+  "mode": "read-only production audit",
+  "wordpress_discourage_indexing": false,
+  "rank_math_robots_txt_content": "User-agent: *\nDisallow: /",
+  "cache": {
+    "enabled": true,
+    "rest_cache": false,
+    "public_ttl_seconds": 3600,
+    "front_page_ttl_seconds": 3600,
+    "private_ttl_seconds": 1800,
+    "object_cache": "Memcached enabled; Connection Test Passed",
+    "browser_cache_plugin_toggle": false,
+    "esi": false,
+    "excluded_uri_prefixes": ["^/wp-json/rgh/", "^/wp-json/rgfs/", "^/wp-json/wc/store/", "^/feedback/", "^/my-account/", "^/cart/", "^/checkout/"],
+    "excluded_query_keys": ["rest_route"]
+  },
+  "exact_source_sha256_match_to_staging": {
+    "plugins/roun-groun-performance/roun-groun-performance.php": "401525ae7a1b65c6a7c8187616017a89d25509ad83eaa6bc56f1ce032ae7a8af",
+    "plugins/roun-groun-product-studio/includes/buy-now.php": "7f81fceda394a7e3270c2e3da1105a8929b4f306d986aeb16a412afe1dbfe93b",
+    "plugins/roun-groun-home-studio/includes/home-performance.php": "a06c0fb4695827ac9b1b79461451e2c2fa3a2f058692c78df7cfe986af3a0e14",
+    "plugins/roun-groun-interface-studio/includes/shop-gallery.php": "8ad0496aa9bc5c3ce46ed58c0791cd393d9421b1d492d97cab58c8f15375dbd7"
+  },
+  "site_health": {
+    "status": "Good",
+    "critical_issues": 0,
+    "passed_tests": 34,
+    "recommended": ["Remove inactive plugins", "Remove inactive themes", "PHP 8.2.36 should be updated", "Scheduled event litespeed_task_lqip is late"],
+    "internal_loopback_page_cache_median_ms": 4,
+    "updates_available": "33 plugins and one theme",
+    "elementor_license": "inactive notice"
+  },
+  "tracking_ids_present_in_public_html": ["G-5N13BL88FK", "GTM-KL2B7P56", "AW-11510413241"],
+  "rank_math_analytics": "Prompts to connect Rank Math account; does not establish whether Google Analytics or Search Console itself is connected. Direct Search Console session was available.",
+  "production_mutations": []
+}

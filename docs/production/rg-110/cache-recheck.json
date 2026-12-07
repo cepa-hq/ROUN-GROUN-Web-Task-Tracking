@@ -1,0 +1,65 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "ls": "hit",
+    "cache": null,
+    "pass": true
+  },
+  {
+    "path": "/shop/",
+    "status": 200,
+    "ls": "hit",
+    "cache": null,
+    "pass": true
+  },
+  {
+    "path": "/cart/",
+    "status": 200,
+    "ls": null,
+    "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "pass": true
+  },
+  {
+    "path": "/checkout/",
+    "status": 200,
+    "ls": null,
+    "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "pass": true
+  },
+  {
+    "path": "/my-account/",
+    "status": 200,
+    "ls": null,
+    "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "pass": true
+  },
+  {
+    "path": "/feedback/general-feedback-mk1/",
+    "status": 200,
+    "ls": null,
+    "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "pass": true
+  },
+  {
+    "path": "/wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "status": 200,
+    "ls": null,
+    "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "pass": true
+  },
+  {
+    "path": "/?rest_route=/rgh/v1/catalogue&category=20&sort=newest&page=1",
+    "status": 200,
+    "ls": null,
+    "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "pass": true
+  },
+  {
+    "path": "/wp-json/rgfs/v1/context",
+    "status": 401,
+    "ls": null,
+    "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+    "pass": true
+  }
+]
