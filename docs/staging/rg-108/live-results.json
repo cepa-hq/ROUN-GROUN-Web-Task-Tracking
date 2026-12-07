@@ -1,0 +1,100 @@
+[
+  {
+    "check": "fresh purchase token private 0",
+    "pass": true,
+    "detail": {
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC"
+    }
+  },
+  {
+    "check": "fresh purchase token private 1",
+    "pass": true,
+    "detail": {
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC"
+    }
+  },
+  {
+    "check": "issuing tokens never mutates cart",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "token endpoint rejects GET",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "unavailable product rejects token",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "stale token never adds item",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "stale native form returns private retry",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "fresh token native Buy now adds exactly chosen quantity",
+    "pass": true,
+    "detail": {
+      "quantity": 2,
+      "destination": "/checkout/"
+    }
+  },
+  {
+    "check": "native checkout remains private",
+    "pass": true,
+    "detail": null
+  },
+  {
+    "check": "live REST remains uncached /wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "pass": true,
+    "detail": {
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC"
+    }
+  },
+  {
+    "check": "live REST remains uncached /wp-json/rgh/v1/catalogue?category=18&sort=newest&page=1",
+    "pass": true,
+    "detail": {
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC"
+    }
+  },
+  {
+    "check": "live REST remains uncached /?rest_route=/rgh/v1/catalogue&category=20&sort=newest&page=1",
+    "pass": true,
+    "detail": {
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC"
+    }
+  },
+  {
+    "check": "live REST remains uncached /wp-json/wc/store/v1/cart",
+    "pass": true,
+    "detail": {
+      "status": 200,
+      "cache": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "ls": null,
+      "cdn": "DYNAMIC"
+    }
+  }
+]
