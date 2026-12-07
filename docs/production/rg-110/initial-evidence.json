@@ -662,7 +662,7 @@
         "x-litespeed-cache-control": "public,max-age=3600",
         "x-litespeed-cache": "miss"
       },
-      "title": "Roun Groun animated privacy shield",
+      "title": "Privacy Policy | Roun Groun",
       "meta": [
         {
           "name": "viewport",
@@ -2681,5 +2681,6 @@
       "speed_index_s": 1.8
     },
     "report": "https://pagespeed.web.dev/analysis/https-roungroun-com/yznjeqixwh6gwtguvewp1q?form_factor=mobile"
-  }
+  },
+  "audit_correction": "Privacy title initially reflected a nested SVG title; actual head/document title independently verified correct. See REPORT.md."
 }
