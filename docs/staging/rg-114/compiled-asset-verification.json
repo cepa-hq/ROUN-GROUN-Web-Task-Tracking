@@ -1,0 +1,14 @@
+{
+  "url": "https://testarea.roungroun.com/wp-content/uploads/roun-groun-delivery/radius-727c16bf8dbc38e9f348f33c.js?ver=rg114-1796611560-9962",
+  "status": 200,
+  "bytes": 11678,
+  "sha256": "727c16bf8dbc38e9f348f33c42cead64f751344103d7d1b21275f6107889fd9a",
+  "matches_tested_compilation": true,
+  "headers": {
+    "content-type": "application/x-javascript",
+    "cache-control": "public, max-age=31557600",
+    "x-hcdn-cache-status": "MISS"
+  },
+  "page_references": 6,
+  "semantic_differences": []
+}
