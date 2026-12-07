@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Roun Groun Performance
  * Description: Reversible font repairs, context-aware asset loading and identical-byte footer asset delivery. RG-19 / RG-41. Lightweight, validated customer journey tracking (RG-45).
- * Version: 1.4.0
+ * Version: 1.4.2
  * Requires PHP: 7.4
  * Author: Roun Groun
  * License: GPL-2.0-or-later
@@ -10,7 +10,7 @@
 defined('ABSPATH') || exit;
 
 final class RG_Performance {
-    const VERSION = '1.4.0';
+    const VERSION = '1.4.2';
     const HERO_ATTACHMENT = 1523;
 
     public static function boot() {
@@ -442,6 +442,8 @@ final class RG_Site_Delivery {
             'wp-hooks'=>'js/dist/hooks.min.js','wp-i18n'=>'js/dist/i18n.min.js');
         if (isset($core[$handle])) $expected=includes_url($core[$handle]);
         elseif ($handle==='rgcs-signin') $expected=content_url('/plugins/rg-customer-studio/assets/signin.js');
+        elseif (in_array($handle,array('jquery-blockui','wc-jquery-blockui'),true)) $expected=content_url('/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js');
+        elseif ($handle==='password-strength-meter') $expected=admin_url('js/password-strength-meter.min.js');
         else return $html;
         $url=wp_parse_url($src);$allow=wp_parse_url($expected);
         if (!$url || ($url['host']??'')!==($allow['host']??'') || ($url['path']??'')!==($allow['path']??'')) return $html;
@@ -459,11 +461,14 @@ final class RG_Site_Delivery {
         if ($tag->get_attribute('nonce')) $attrs['nonce']=$tag->get_attribute('nonce');
         return wp_get_inline_script_tag($js,$attrs);
     }
-    /** Resolve only local content/includes assets, with realpath containment. */
+    /** Resolve only local content/includes/admin public assets, with realpath containment. */
     public static function local_asset($href,$extension) {
         $url=wp_parse_url($href);if (!$url || !isset($url['host'],$url['path'])) return false;
         $roots=array(array(content_url('/'),WP_CONTENT_DIR));
-        if (defined('ABSPATH') && defined('WPINC')) $roots[]=array(includes_url('/'),ABSPATH.WPINC);
+        if (defined('ABSPATH') && defined('WPINC')) {
+            $roots[]=array(includes_url('/'),ABSPATH.WPINC);
+            $roots[]=array(admin_url('/'),ABSPATH.'wp-admin');
+        }
         foreach ($roots as $pair) {
             $base=wp_parse_url($pair[0]);
             if (($url['host']??'')!==($base['host']??'') || strpos($url['path'],$base['path'])!==0) continue;
