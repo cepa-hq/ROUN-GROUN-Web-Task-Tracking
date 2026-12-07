@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+import {PHP,loadPHPRuntime} from '../store-corrections/runtime/node_modules/@php-wasm/universal/index.js';
+import {getPHPLoaderModule} from '../store-corrections/runtime/node_modules/@php-wasm/node-8-2/index.js';
+const php=new PHP(await loadPHPRuntime(await getPHPLoaderModule()));
+const buy=fs.readFileSync('cache-root/buy-after.php','utf8');
+const perf=fs.readFileSync('cache-root/perf-after.php','utf8');
+php.writeFile('/buy.php',buy);php.writeFile('/perf.php',perf);
+php.writeFile('/policy.php','<?php\n'+perf.slice(perf.indexOf('final class RG_Commerce_Cache')));
+let r=await php.run({code:"<?php foreach(['/buy.php','/perf.php'] as $f)token_get_all(file_get_contents($f),TOKEN_PARSE);echo 'PHP '.PHP_VERSION.' syntax passed';"});
+console.log(r.text);if(r.errors||r.exitCode)throw Error(r.errors);
+php.writeFile('/tests.php',fs.readFileSync('cache-root/tests.php','utf8'));
+r=await php.run({scriptPath:'/tests.php'});console.log(r.text);if(r.errors||r.exitCode)throw Error(r.errors||r.text);php.exit();
