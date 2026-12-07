@@ -147,7 +147,8 @@ final class RG_Performance {
             (function_exists('is_product_taxonomy') && is_product_taxonomy()) ||
             (function_exists('is_product') && is_product() && function_exists('rgps_active') && rgps_active());
     }
-    private static function context_content() {
+    // RG-116: shared by delivery guards as well as presentation trimming.
+    public static function context_content() {
         static $text = null;
         if ($text !== null) return $text;
         global $post;
