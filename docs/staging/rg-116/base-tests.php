@@ -8,7 +8,7 @@ function get_option($n){return $n==='yith_wcwl_wishlist_page_id'?286:0;}function
 class P{function get_image_id(){return 9;}}function wc_get_product($id){return new P;}
 class RG_Performance{static function frontend_safe(){global $own;return $own;}static function context_content(){global $contextText;return $contextText;}}class RGCK_Checkout{static function active(){return is_checkout();}}class RGCS_Studio{}class RGCS_Account{}
 function wp_dequeue_script($h){global $dequeued;$dequeued[]='js:'.$h;}function wp_dequeue_style($h){global $dequeued;$dequeued[]='css:'.$h;}
-function includes_url($s){return 'https://testarea.roungroun.com/wp-includes/'.ltrim($s,'/');}function content_url($s){return 'https://testarea.roungroun.com/wp-content/'.ltrim($s,'/');}function wp_parse_url($u,$part=-1){return $part===-1?parse_url($u):parse_url($u,$part);}
+function admin_url($p=''){return 'https://testarea.roungroun.com/wp-admin/'.ltrim($p,'/');}function includes_url($s){return 'https://testarea.roungroun.com/wp-includes/'.ltrim($s,'/');}function content_url($s){return 'https://testarea.roungroun.com/wp-content/'.ltrim($s,'/');}function wp_parse_url($u,$part=-1){return $part===-1?parse_url($u):parse_url($u,$part);}
 function add_query_arg($k,$v,$url){$p=parse_url($url);parse_str($p['query']??'',$q);$q[$k]=$v;return $p['scheme'].'://'.$p['host'].$p['path'].'?'.http_build_query($q);}
 function wp_sanitize_script_attributes($a){$s='';foreach($a as $k=>$v)$s.=' '.$k.'="'.htmlspecialchars($v,ENT_QUOTES).'"';return $s;}
 function wp_get_inline_script_tag($js,$a){return '<script'.wp_sanitize_script_attributes($a).'>'.$js.'</script>';}function wp_print_inline_script_tag($js,$a){echo wp_get_inline_script_tag($js,$a);}function esc_url($s){return $s;}
