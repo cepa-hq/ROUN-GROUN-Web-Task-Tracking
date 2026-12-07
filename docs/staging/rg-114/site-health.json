@@ -1,0 +1,225 @@
+{
+  "counts": {
+    "good": 20,
+    "recommended": 4,
+    "critical": 0
+  },
+  "tests": [
+    {
+      "test": "wordpress_version",
+      "label": "Your version of WordPress (7.1.5) is up to date",
+      "status": "good",
+      "description": "You are currently running the latest version of WordPress available, keep it up!"
+    },
+    {
+      "test": "plugin_version",
+      "label": "You should remove inactive plugins",
+      "status": "recommended",
+      "description": "Plugins extend your site’s functionality with things like contact forms, ecommerce and much more. That means they have deep access to your site, so it’s vital to keep them up to date.Your site has 33 plugins waiting to be updated.Your site has 15 inactive plugins. Inactive plugins are tempting targets for attackers. If you are not going to use a plugin, you should consider removing it."
+    },
+    {
+      "test": "theme_version",
+      "label": "You should remove inactive themes",
+      "status": "recommended",
+      "description": "Themes add your site’s look and feel. It’s important to keep them up to date, to stay consistent with your brand and keep your site secure.Your site has 1 theme waiting to be updated.Your site has 1 inactive theme, other than Twenty Twenty-Five, your active theme. You should consider removing any unused themes to enhance your site’s security."
+    },
+    {
+      "test": "php_version",
+      "label": "Your site is running on an older version of PHP (8.2.36), which should be updated",
+      "status": "recommended",
+      "description": "PHP is one of the programming languages used to build WordPress. Newer versions of PHP receive regular security updates and may increase your site’s performance.The minimum recommended version of PHP is 8.3."
+    },
+    {
+      "test": "php_extensions",
+      "label": "Required and recommended modules are installed",
+      "status": "good",
+      "description": "PHP modules perform most of the tasks on the server that make your site run. Any changes to these must be made by your server administrator.The WordPress Hosting Team maintains a list of those modules, both recommended and required, in the team handbook (opens in a new tab)."
+    },
+    {
+      "test": "php_default_timezone",
+      "label": "PHP default timezone is valid",
+      "status": "good",
+      "description": "PHP default timezone was configured by WordPress on loading. This is necessary for correct calculations of dates and times."
+    },
+    {
+      "test": "php_sessions",
+      "label": "No PHP sessions detected",
+      "status": "good",
+      "description": "PHP sessions created by a session_start() function call may interfere with REST API and loopback requests. An active session should be closed by session_write_close() before making any HTTP requests."
+    },
+    {
+      "test": "sql_server",
+      "label": "SQL server is up to date",
+      "status": "good",
+      "description": "The SQL server is a required piece of software for the database WordPress uses to store all your site’s content and settings."
+    },
+    {
+      "test": "ssl_support",
+      "label": "Your site can communicate securely with other services",
+      "status": "good",
+      "description": "Securely communicating between servers are needed for transactions such as fetching files, conducting sales on store sites, and much more."
+    },
+    {
+      "test": "scheduled_events",
+      "label": "A scheduled event is late",
+      "status": "recommended",
+      "description": "The scheduled event, action_scheduler_run_queue, is late to run. Your site still works, but this may indicate that scheduling posts or automated updates may not work as intended."
+    },
+    {
+      "test": "http_requests",
+      "label": "HTTP requests seem to be working as expected",
+      "status": "good",
+      "description": "It is possible for site maintainers to block all, or some, communication to other sites and services. If set up incorrectly, this may prevent plugins and themes from working as intended."
+    },
+    {
+      "test": "is_in_debug_mode",
+      "label": "Your site is not set to output debug information",
+      "status": "good",
+      "description": "Debug mode is often enabled to gather more details about an error or site failure, but may contain sensitive information which should not be available on a publicly available website."
+    },
+    {
+      "test": "file_uploads",
+      "label": "Files can be uploaded",
+      "status": "good",
+      "description": "The file_uploads directive in php.ini determines if uploading files is allowed on your site."
+    },
+    {
+      "test": "update_temp_backup_writable",
+      "label": "Plugin and theme temporary backup directory is writable",
+      "status": "good",
+      "description": "The wp-content/upgrade-temp-backup directory used to improve the stability of plugin and theme updates is writable."
+    },
+    {
+      "test": "available_updates_disk_space",
+      "label": "Disk space available to safely perform updates",
+      "status": "good",
+      "description": "8 TB available disk space was detected, update routines can be performed safely."
+    },
+    {
+      "test": "autoloaded_options",
+      "label": "Autoloaded options are acceptable",
+      "status": "good",
+      "description": "Autoloaded options are configuration settings for plugins and themes that are automatically loaded with every page load in WordPress. Having too many autoloaded options can slow down your site. Your site has 1302 autoloaded options (size: 215 KB) in the options table, which is acceptable."
+    },
+    {
+      "test": "insecure_registration",
+      "label": "Open Registration with privileged default role",
+      "status": "good",
+      "description": "The combination of open registration setting and the default user role may lead to security issues."
+    },
+    {
+      "test": "search_engine_visibility",
+      "label": "Search engine indexing is enabled.",
+      "status": "good",
+      "description": "Search engines can crawl and index your site. No action needed."
+    },
+    {
+      "test": "opcode_cache",
+      "label": "Opcode cache is enabled",
+      "status": "good",
+      "description": "Opcode cache improves PHP performance by storing precompiled script bytecode in memory, reducing the need for PHP to load and parse scripts on each request."
+    },
+    {
+      "test": "persistent_object_cache",
+      "label": "A persistent object cache is being used",
+      "status": "good",
+      "description": "A persistent object cache makes your site’s database more efficient, resulting in faster load times because WordPress can retrieve your site’s content and settings much more quickly."
+    },
+    {
+      "test": "hostinger_managed_updates",
+      "label": "Automatic updates managed by Hostinger",
+      "status": "good",
+      "description": "Automatic updates ensure your site is always running the latest and most secure versions of WordPress, plugins, and themes."
+    },
+    {
+      "test": "dotorg_communication",
+      "label": "Can communicate with WordPress.org",
+      "status": "good",
+      "description": "Communicating with the WordPress servers is used to check for new versions, and to both install and update WordPress core, themes or plugins."
+    },
+    {
+      "test": "https_status",
+      "label": "Your website is using an active HTTPS connection",
+      "status": "good",
+      "description": "An HTTPS connection is a more secure way of browsing the web. Many services now have HTTPS as a requirement. HTTPS allows you to take advantage of new features that can increase site speed, improve search rankings, and gain the trust of your visitors by helping to protect their online privacy."
+    },
+    {
+      "test": "page_cache",
+      "label": "Page cache is detected and the server response time is good",
+      "status": "good",
+      "description": "Page cache enhances the speed and performance of your site by saving and serving static pages instead of calling for a page every time a user visits.Page cache is detected by looking for an active page cache plugin as well as making three requests to the homepage and looking for one or more of the following HTTP client caching response headers:cache-control, expires, age, last-modified, etag, via, x-cache-enabled, x-cache-disabled, cf-cache-status, x-cache, x-litespeed-cache, x-srcache-store-status, x-srcache-fetch-status, x-cache-status, x-proxy-cache, x-varnish, x-lsadc-cache, x-qc-cache. Median server response time was 9 milliseconds. This is less than the recommended 600 milliseconds threshold. There were 2 client caching response headers detected: etag, x-litespeed-cache."
+    }
+  ],
+  "skipped": [
+    {
+      "test": "rest_availability",
+      "label": "REST API availability",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_secure_connection",
+      "label": "WooCommerce secure connection",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_template_overrides",
+      "label": "WooCommerce template overrides",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_maxmind_geolocation",
+      "label": "WooCommerce MaxMind geolocation",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_download_method",
+      "label": "WooCommerce download method",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_database_tables",
+      "label": "WooCommerce database tables",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_hpos_sync_on_read",
+      "label": "WooCommerce HPOS sync on read",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_legacy_shipping_methods",
+      "label": "WooCommerce legacy shipping methods",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_shipping_methods",
+      "label": "WooCommerce shipping methods",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_approved_download_directories_sync",
+      "label": "WooCommerce approved download directories",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_approved_download_directories_enforcement",
+      "label": "WooCommerce approved download directories",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_com_extension_updates",
+      "label": "WooCommerce.com plugin updates",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "authorization_header",
+      "label": "Authorization header",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    },
+    {
+      "test": "woocommerce_uploads_directory_protection",
+      "label": "WooCommerce uploads directory protection",
+      "reason": "Needs a logged-in browser session; core skips it outside the Site Health screen too."
+    }
+  ]
+}

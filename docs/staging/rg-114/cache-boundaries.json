@@ -1,0 +1,166 @@
+[
+  {
+    "url": "https://testarea.roungroun.com/cart/",
+    "private": true,
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/checkout/",
+    "private": true,
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/",
+    "private": true,
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/orders/",
+    "private": true,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/warranty-requests/",
+    "private": true,
+    "cache": {
+      "x-robots-tag": "noindex, nofollow",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/feedback/general-feedback-mk1/",
+    "private": true,
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/return-request/",
+    "private": true,
+    "cache": {
+      "x-robots-tag": "noindex, nofollow",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/cancellation-request/",
+    "private": true,
+    "cache": {
+      "x-robots-tag": "noindex, nofollow",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "private": true,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/wp-json/rgh/v1/catalogue?category=18&sort=newest&page=1",
+    "private": true,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/?rest_route=/rgh/v1/catalogue&category=20&sort=newest&page=1",
+    "private": true,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/wp-json/wc/store/v1/cart",
+    "private": true,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/edit-account/",
+    "private": true,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/edit-address/",
+    "private": true,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/wishlist/",
+    "private": true,
+    "cache": {
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-litespeed-cache-control": "no-cache",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/customer-logout/",
+    "private": true,
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/lost-password/",
+    "private": true,
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    }
+  }
+]

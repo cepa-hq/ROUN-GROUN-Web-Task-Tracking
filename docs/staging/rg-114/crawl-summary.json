@@ -1,0 +1,583 @@
+[
+  {
+    "url": "https://testarea.roungroun.com/",
+    "final": "https://testarea.roungroun.com/",
+    "status": 200,
+    "title": "Roun Groun | Fitness, Outdoor & Everyday Gear",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": true,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/shop/",
+    "final": "https://testarea.roungroun.com/shop/",
+    "status": 200,
+    "title": "Shop Fitness, Outdoor & Everyday Gear | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/about-roun-groun/",
+    "final": "https://testarea.roungroun.com/about-roun-groun/",
+    "status": 200,
+    "title": "About Roun Groun | Fitness, Outdoors & Everyday Life",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/contact/",
+    "final": "https://testarea.roungroun.com/contact/",
+    "status": 200,
+    "title": "Contact Roun Groun | Product Help & Order Support",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/shipping-policy/",
+    "final": "https://testarea.roungroun.com/shipping-policy/",
+    "status": 200,
+    "title": "Shipping & Delivery Policy | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/refund_returns/",
+    "final": "https://testarea.roungroun.com/refund-returns/",
+    "status": 200,
+    "title": "Returns & Refund Policy | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/privacy-policy/",
+    "final": "https://testarea.roungroun.com/privacy-policy/",
+    "status": 200,
+    "title": "Privacy Policy | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/terms-and-conditions/",
+    "final": "https://testarea.roungroun.com/terms-and-conditions/",
+    "status": 200,
+    "title": "Terms & Conditions | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/cart/",
+    "final": "https://testarea.roungroun.com/cart/",
+    "status": 200,
+    "title": "Cart \u00bb ROUN GROUN",
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/checkout/",
+    "final": "https://testarea.roungroun.com/checkout/",
+    "status": 200,
+    "title": "Checkout \u00bb ROUN GROUN",
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/",
+    "final": "https://testarea.roungroun.com/my-account/",
+    "status": 200,
+    "title": "My account \u00bb ROUN GROUN",
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/orders/",
+    "final": "https://testarea.roungroun.com/my-account/orders/",
+    "status": 200,
+    "title": "My account \u00bb ROUN GROUN",
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/warranty-requests/",
+    "final": "https://testarea.roungroun.com/my-account/warranty-requests/",
+    "status": 200,
+    "title": "My account \u00bb ROUN GROUN",
+    "cache": {
+      "x-robots-tag": "noindex, nofollow",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/feedback/general-feedback-mk1/",
+    "final": "https://testarea.roungroun.com/my-account/?rgfs_return=https%3A%2F%2Ftestarea.roungroun.com%2Ffeedback%2Fgeneral-feedback-mk1%2F",
+    "status": 200,
+    "title": "My account \u00bb ROUN GROUN",
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/return-request/",
+    "final": "https://testarea.roungroun.com/return-request/",
+    "status": 200,
+    "title": "Return request \u00bb ROUN GROUN",
+    "cache": {
+      "x-robots-tag": "noindex, nofollow",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/cancellation-request/",
+    "final": "https://testarea.roungroun.com/cancellation-request/",
+    "status": 200,
+    "title": "Cancellation request \u00bb ROUN GROUN",
+    "cache": {
+      "x-robots-tag": "noindex, nofollow",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/404/",
+    "final": "https://testarea.roungroun.com/404/",
+    "status": 404,
+    "title": "Page Not Found \u00bb ROUN GROUN",
+    "cache": {
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-litespeed-cache": "miss"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/rg-production-audit-missing-20261207/",
+    "final": "https://testarea.roungroun.com/rg-production-audit-missing-20261207/",
+    "status": 404,
+    "title": "Page Not Found \u00bb ROUN GROUN",
+    "cache": {
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-litespeed-cache": "miss"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "final": "https://testarea.roungroun.com/wp-json/rgh/v1/catalogue?category=20&sort=newest&page=1",
+    "status": 200,
+    "title": "",
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/wp-json/rgh/v1/catalogue?category=18&sort=newest&page=1",
+    "final": "https://testarea.roungroun.com/wp-json/rgh/v1/catalogue?category=18&sort=newest&page=1",
+    "status": 200,
+    "title": "",
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/?rest_route=/rgh/v1/catalogue&category=20&sort=newest&page=1",
+    "final": "https://testarea.roungroun.com/?rest_route=/rgh/v1/catalogue&category=20&sort=newest&page=1",
+    "status": 200,
+    "title": "",
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/wp-json/rgfs/v1/context",
+    "final": "https://testarea.roungroun.com/wp-json/rgfs/v1/context",
+    "status": 401,
+    "title": "",
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/wp-json/wc/store/v1/cart",
+    "final": "https://testarea.roungroun.com/wp-json/wc/store/v1/cart",
+    "status": 200,
+    "title": "",
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/wp-admin/admin-ajax.php?action=rgps_buy_token&product_id=77",
+    "final": "https://testarea.roungroun.com/wp-admin/admin-ajax.php?action=rgps_buy_token&product_id=77",
+    "status": 405,
+    "title": "",
+    "cache": {
+      "x-robots-tag": "noindex",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-litespeed-cache-control": "no-cache"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/about/",
+    "final": "https://testarea.roungroun.com/about-roun-groun/",
+    "status": 200,
+    "title": "About Roun Groun | Fitness, Outdoors & Everyday Life",
+    "cache": {
+      "x-litespeed-cache": "hit",
+      "age": "37",
+      "x-hcdn-cache-status": "HIT"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/wishlist/",
+    "final": "https://testarea.roungroun.com/wishlist/",
+    "status": 200,
+    "title": "Wishlist \u00bb ROUN GROUN",
+    "cache": {
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-litespeed-cache-control": "no-cache",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/?s=bands&post_type=product&rghc_results=1",
+    "final": "https://testarea.roungroun.com/?s=bands&post_type=product&rghc_results=1",
+    "status": 200,
+    "title": "bands \u00bb ROUN GROUN",
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/edit-account/",
+    "final": "https://testarea.roungroun.com/my-account/edit-account/",
+    "status": 200,
+    "title": "My account \u00bb ROUN GROUN",
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/edit-address/",
+    "final": "https://testarea.roungroun.com/my-account/edit-address/",
+    "status": 200,
+    "title": "My account \u00bb ROUN GROUN",
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/wishlist/",
+    "final": "https://testarea.roungroun.com/wishlist/",
+    "status": 200,
+    "title": "Wishlist \u00bb ROUN GROUN",
+    "cache": {
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-litespeed-cache-control": "no-cache",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/customer-logout/",
+    "final": "https://testarea.roungroun.com/my-account/",
+    "status": 200,
+    "title": "My account \u00bb ROUN GROUN",
+    "cache": {
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/my-account/lost-password/",
+    "final": "https://testarea.roungroun.com/my-account/lost-password/",
+    "status": 200,
+    "title": "My account \u00bb ROUN GROUN",
+    "cache": {
+      "x-robots-tag": "noindex",
+      "x-litespeed-cache-control": "no-cache",
+      "cache-control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "x-hcdn-cache-status": "DYNAMIC"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/refund-returns/",
+    "final": "https://testarea.roungroun.com/refund-returns/",
+    "status": 200,
+    "title": "Returns & Refund Policy | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "hit",
+      "age": "31",
+      "x-hcdn-cache-status": "HIT"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+    "final": "https://testarea.roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+    "status": 200,
+    "title": "Latex Resistance Bands Set of 5 for Home Gym | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": true,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+    "final": "https://testarea.roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+    "status": 200,
+    "title": "Titanium Safety Whistle for Hiking & Camping | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": true,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+    "final": "https://testarea.roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+    "status": 200,
+    "title": "Liquid Chalk for Gym & Weightlifting, 50 ml | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": true,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+    "final": "https://testarea.roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+    "status": 200,
+    "title": "Portable Butane Gas Camping Stove | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": true,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+    "final": "https://testarea.roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+    "status": 200,
+    "title": "Gym Drop-Set Pin for Weight-Stack Machines | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "hit",
+      "age": "34",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": true,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+    "final": "https://testarea.roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+    "status": 200,
+    "title": "White PVC Beach & Shopping Tote Bag | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": true,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/product-category/gym-tools-equipments/",
+    "final": "https://testarea.roungroun.com/product-category/gym-tools-equipments/",
+    "status": 200,
+    "title": "Gym Tools & Training Equipment | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+    "final": "https://testarea.roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+    "status": 200,
+    "title": "Camping & Outdoor Essentials | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  },
+  {
+    "url": "https://testarea.roungroun.com/product-category/home-gym-essentials/",
+    "final": "https://testarea.roungroun.com/product-category/home-gym-essentials/",
+    "status": 200,
+    "title": "Home Gym Essentials | Roun Groun",
+    "cache": {
+      "x-litespeed-cache": "miss",
+      "x-hcdn-cache-status": "MISS"
+    },
+    "fresh_buy_script": false,
+    "hero_faststart": false,
+    "font_bad_paths": false
+  }
+]
