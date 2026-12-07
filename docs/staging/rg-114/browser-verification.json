@@ -951,7 +951,61 @@
       "width": 305
     }
   ],
-  "hosted": [
+  "final_product_samples": [
+    {
+      "mobile": {
+        "score": 81,
+        "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=2010&LCP=3002&TBT=407&CLS=0.05&SI=4016&TTI=8182&device=mobile&version=13.6.0"
+      },
+      "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/9mcftuczpqfqo52ax8f0vh?form_factor=mobile",
+      "desktop": {
+        "score": 98,
+        "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=433&LCP=563&TBT=116&CLS=0.04&SI=1195&TTI=1759&device=desktop&version=13.6.0"
+      }
+    },
+    {
+      "mobile": {
+        "score": 88,
+        "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1966&LCP=3002&TBT=175&CLS=0.05&SI=4157&TTI=7911&device=mobile&version=13.6.0"
+      },
+      "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/mfwd3ytw3xwxs3i37602sv?form_factor=mobile",
+      "desktop": {
+        "score": 96,
+        "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=435&LCP=695&TBT=143&CLS=0.04&SI=1236&TTI=1811&device=desktop&version=13.6.0"
+      }
+    }
+  ],
+  "signed_in_order_status_checks": [
+    {
+      "status": "Pending payment",
+      "rendered": true,
+      "emptyNotice": true
+    },
+    {
+      "status": "Completed",
+      "rendered": true,
+      "emptyNotice": false
+    },
+    {
+      "status": "Processing",
+      "rendered": true,
+      "emptyNotice": false
+    }
+  ],
+  "checks": {
+    "quick_look_open_close": true,
+    "mobile_search_bands_one_correct_result": true,
+    "variation_green_image_changes": true,
+    "featured_hints_preserved_after_swiper_init": true,
+    "orders_all_seven_categories_rendered": true
+  },
+  "limits": [
+    "No transactions or account changes submitted.",
+    "Iframe measurements are authenticated, unthrottled desktop CPU with warm assets.",
+    "Physical Safari, Firefox, iOS and Android testing not performed.",
+    "Native image enlargement has no PhotoSwipe script/root in this installation; unchanged from baseline script inventory."
+  ],
+  "delivery_pass_samples_before_gallery_adapter": [
     {
       "page": "home",
       "mobile": {
@@ -1012,48 +1066,5 @@
         "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=401&LCP=461&TBT=64&CLS=0&SI=968&TTI=1615&device=desktop&version=13.6.0"
       }
     }
-  ],
-  "final_product_samples": [
-    {
-      "mobile": {
-        "score": 81,
-        "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=2010&LCP=3002&TBT=407&CLS=0.05&SI=4016&TTI=8182&device=mobile&version=13.6.0"
-      },
-      "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/9mcftuczpqfqo52ax8f0vh?form_factor=mobile",
-      "desktop": {
-        "score": 98,
-        "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=433&LCP=563&TBT=116&CLS=0.04&SI=1195&TTI=1759&device=desktop&version=13.6.0"
-      }
-    }
-  ],
-  "signed_in_order_status_checks": [
-    {
-      "status": "Pending payment",
-      "rendered": true,
-      "emptyNotice": true
-    },
-    {
-      "status": "Completed",
-      "rendered": true,
-      "emptyNotice": false
-    },
-    {
-      "status": "Processing",
-      "rendered": true,
-      "emptyNotice": false
-    }
-  ],
-  "checks": {
-    "quick_look_open_close": true,
-    "mobile_search_bands_one_correct_result": true,
-    "variation_green_image_changes": true,
-    "featured_hints_preserved_after_swiper_init": true,
-    "orders_all_seven_categories_rendered": true
-  },
-  "limits": [
-    "No transactions or account changes submitted.",
-    "Iframe measurements are authenticated, unthrottled desktop CPU with warm assets.",
-    "Physical Safari, Firefox, iOS and Android testing not performed.",
-    "Native image enlargement has no PhotoSwipe script/root in this installation; unchanged from baseline script inventory."
   ]
 }
