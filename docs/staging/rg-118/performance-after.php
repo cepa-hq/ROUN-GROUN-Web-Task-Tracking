@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Roun Groun Performance
  * Description: Reversible font repairs, context-aware asset loading and identical-byte footer asset delivery. RG-19 / RG-41. Lightweight, validated customer journey tracking (RG-45).
- * Version: 1.5.0
+ * Version: 1.5.4
  * Requires PHP: 7.4
  * Author: Roun Groun
  * License: GPL-2.0-or-later
@@ -10,13 +10,16 @@
 defined('ABSPATH') || exit;
 
 final class RG_Performance {
-    const VERSION = '1.5.0';
+    const VERSION = '1.5.4';
     const HERO_ATTACHMENT = 1523;
+    const GEIST_MEDIUM_HASH = 'e9902f087951c34c76324f70c454f86223f8426cbf3a540c16c930260b6742be';
 
     public static function boot() {
+        add_action('after_setup_theme', array(__CLASS__, 'product_image_size'));
         add_filter('option_rank-math-options-general', array(__CLASS__, 'production_robots'));
         add_filter('pre_update_option_rank-math-options-general', array(__CLASS__, 'production_robots'));
         add_filter('option_kirki_downloaded_font_files', array(__CLASS__, 'font_paths'));
+        add_action('wp', array(__CLASS__, 'staging_product_tags'), 5);
         add_action('wp_enqueue_scripts', array(__CLASS__, 'unused_search'), PHP_INT_MAX);
         add_action('admin_post_rgperf_checks', array(__CLASS__, 'checks'));
         add_filter('do_shortcode_tag', array(__CLASS__, 'faststart_hero'), 20, 2);
@@ -24,6 +27,28 @@ final class RG_Performance {
         add_action('wp_print_styles', array(__CLASS__, 'trim_presentations'), 2);
         add_action('wp_print_footer_scripts', array(__CLASS__, 'trim_presentations'), 2);
         add_filter('render_block_core/html', array(__CLASS__, 'footer_assets'), 50, 2);
+    }
+
+    /** RG-118: fill the mobile gallery gap between 300px and 750px.
+     * WordPress includes this un-cropped derivative only in matching srcsets.
+     */
+    public static function product_image_size() {
+        add_image_size('rg-product-600', 600, 600, false);
+    }
+
+    /** Staging carries the live Google container and Ads tag. Keep the staging
+     * data layer and Merchant Center features without sending product visits to
+     * the live destinations. The guard does not change saved settings.
+     */
+    public static function staging_product_tags() {
+        if (!function_exists('is_product') || !is_product() ||
+            wp_parse_url(home_url('/'), PHP_URL_HOST) !== 'testarea.roungroun.com' ||
+            !apply_filters('rgperf_isolate_staging_product_tags', true)) return;
+        $options = $GLOBALS['gtm4wp_options'] ?? array();
+        if (strtoupper(trim($options['gtm-code'] ?? '')) === 'GTM-KL2B7P56') {
+            $GLOBALS['gtm4wp_options']['gtm-code'] = '';
+            add_filter('woocommerce_gla_disable_gtag_tracking', '__return_true');
+        }
     }
 
     /**
@@ -221,6 +246,16 @@ final class RG_Performance {
      * File names are content-addressed, so replacing an asset cannot reuse a
      * stale URL. Deactivate or filter rgperf_footer_assets_enabled false to undo.
      */
+    public static function shared_product_medium_font() {
+        static $url;
+        if ($url !== null) return $url;
+        $relative = 'plugins/rg-customer-studio/assets/geist.woff';
+        $file = WP_CONTENT_DIR . '/' . $relative;
+        $url = is_readable($file) && hash_file('sha256', $file) === self::GEIST_MEDIUM_HASH
+            ? content_url($relative) : '';
+        return $url;
+    }
+
     public static function footer_assets($html, $block = array()) {
         if (is_admin() || (defined('REST_REQUEST') && REST_REQUEST) ||
             strpos($html, 'rgf-frame') === false || strpos($html, 'data-rgf') === false ||
@@ -238,6 +273,11 @@ final class RG_Performance {
                 !preg_match('~^assets/footer/[a-f0-9]{20}\.(?:woff|png)$~', (string)($a['file'] ?? ''))) return $m[0];
             $path=__DIR__.'/'.$a['file'];
             if (!is_readable($path) || filesize($path) !== $a['bytes'] || hash_file('sha256', $path) !== $hash) return $m[0];
+            if ($hash === self::GEIST_MEDIUM_HASH && function_exists('is_product') &&
+                is_product() && function_exists('rgps_active') && rgps_active()) {
+                $shared = self::shared_product_medium_font();
+                if ($shared) return esc_url($shared);
+            }
             return esc_url(plugins_url($a['file'], __FILE__));
         }, $html);
         // RG-116: the existing footer logo is below the page's primary content.
@@ -307,7 +347,7 @@ final class RG_Commerce_Cache {
         add_filter('rest_pre_dispatch', array(__CLASS__, 'rest'), PHP_INT_MAX, 3);
         add_filter('rest_post_dispatch', array(__CLASS__, 'rest_headers'), PHP_INT_MAX, 3);
         add_action('template_redirect', array(__CLASS__, 'private_page'), 0);
-        add_filter('litespeed_control_ttl', array(__CLASS__, 'public_product_ttl'), 1);
+        add_action('template_redirect', array(__CLASS__, 'public_product_ttl'), 99);
         foreach (array('woocommerce_product_get_price', 'woocommerce_product_variation_get_price',
             'woocommerce_product_get_stock_status', 'woocommerce_product_variation_get_stock_status') as $hook) {
             add_filter($hook, array(__CLASS__, 'product_tag'), 100, 2);
@@ -329,19 +369,21 @@ final class RG_Commerce_Cache {
      * ordinary guest product's one-hour base TTL. LiteSpeed/Woo may shorten
      * this further (for example at a scheduled sale boundary).
      */
-    public static function public_product_ttl($ttl) {
-        if ((int) $ttl !== 3600 || !function_exists('is_product') || !is_product() ||
+    public static function public_product_ttl() {
+        if (!has_action('litespeed_control_set_ttl') || !function_exists('is_product') || !is_product() ||
             is_user_logged_in() || is_preview() || post_password_required() ||
             ($_SERVER['REQUEST_METHOD'] ?? '') !== 'GET' || !empty($_GET) ||
             !empty($_COOKIE['woocommerce_items_in_cart'])) {
-            return $ttl;
+            return;
         }
         foreach (array_keys($_COOKIE) as $name) {
             if (strpos($name, 'wp_woocommerce_session_') === 0) {
-                return $ttl;
+                return;
             }
         }
-        return 12 * HOUR_IN_SECONDS;
+        if ((int) apply_filters('litespeed_control_ttl', 0) === HOUR_IN_SECONDS) {
+            do_action('litespeed_control_set_ttl', 8 * HOUR_IN_SECONDS, 'Roun Groun public product TTL');
+        }
     }
 
     public static function live_route($route) {
@@ -446,6 +488,7 @@ final class RG_Site_Delivery {
             'jquery', 'jquery-core', 'jquery-migrate', 'underscore', 'wp-util',
             'jquery-blockui', 'wc-jquery-blockui', 'wc-add-to-cart',
             'js-cookie', 'wc-js-cookie', 'woocommerce', 'wc-cart-fragments',
+            'wc-add-to-cart-variation', 'wc-single-product',
         );
         foreach ($handles as $handle) {
             if (isset($scripts->registered[$handle])) {
@@ -454,7 +497,15 @@ final class RG_Site_Delivery {
         }
     }
 
+    /** Galleries are attached to the Woo variation response. For products with
+     * many combinations, keep only the selected combination on the wire.
+     */
+    public static function variation_threshold($threshold) {
+        return min((int) $threshold, 6);
+    }
+
     private const GALLERY_SIZES = '(max-width: 740px) calc(100vw - 34px), (max-width: 980px) calc(50vw - 36px), (max-width: 1280px) calc(53vw - 57px), 615px';
+    private static $gallery_hero = 0;
 
     public static function product_image_sizes($props) {
         if (!empty($props['srcset'])) {
@@ -463,11 +514,26 @@ final class RG_Site_Delivery {
         return $props;
     }
 
+    public static function gallery_options($options) {
+        $options['preloadImages'] = false;
+        return $options;
+    }
+
+    public static function remember_gallery_hero($id, $attachments, $product) {
+        if ($product->get_id() === get_queried_object_id()) {
+            self::$gallery_hero = (int) $id;
+        }
+        return $id;
+    }
+
     public static function register() {
         if (!self::owned()) return;
         if (self::product_page()) {
-            add_action('wp_enqueue_scripts', array(__CLASS__, 'product_script_groups'), PHP_INT_MAX);
+            add_action('wp_print_scripts', array(__CLASS__, 'product_script_groups'), PHP_INT_MAX);
+            add_filter('woocommerce_ajax_variation_threshold', array(__CLASS__, 'variation_threshold'), 20);
             add_filter('rtwpvg_get_image_props', array(__CLASS__, 'product_image_sizes'), 30);
+            add_filter('rtwpvg_slider_js_options', array(__CLASS__, 'gallery_options'), 30);
+            add_filter('rtwpvg_post_thumbnail_id', array(__CLASS__, 'remember_gallery_hero'), PHP_INT_MAX, 3);
         }
         add_filter('style_loader_tag', array(__CLASS__, 'style'), 120, 2);
         add_filter('script_loader_tag', array(__CLASS__, 'password_loader'), 120, 3);
@@ -576,7 +642,7 @@ if((function(ctx,images){try{
  const frames=Array.from(wrapper.children).filter(el=>el.matches('.rtwpvg-gallery-image:not(.swiper-slide-duplicate)'));
  const thumbs=Array.from(rail.children).filter(el=>el.matches('.rtwpvg-thumbnail-image:not(.swiper-slide-duplicate)'));
  if(frames.length!==images.length||thumbs.length!==images.length)return false;
- const equal=(el,data,attrs)=>!!el&&attrs.every(pair=>String(el.getAttribute(pair[0])||'')===String(data[pair[1]]==null?'':data[pair[1]]));
+ const equal=(el,data,attrs)=>!!el&&attrs.every(pair=>String(el.getAttribute('data-rg-gallery-'+pair[0])??el.getAttribute(pair[0])??'')===String(data[pair[1]]==null?'':data[pair[1]]));
  const attrs=[['src','src'],['alt','alt'],['title','title'],['data-caption','caption'],['data-src','full_src'],['data-large_image','full_src'],['data-large_image_width','full_src_w'],['data-large_image_height','full_src_h'],['srcset','srcset'],['sizes','sizes'],['width','src_w'],['height','src_h']];
  const small=[['src','gallery_thumbnail_src'],['alt','alt'],['title','title'],['width','gallery_thumbnail_src_w'],['height','gallery_thumbnail_src_h']];
  return images.every((data,index)=>data&&data.src&&!data.rtwpvg_video_link&&!data.extra_params&&!frames[index].querySelector('video,iframe')&&equal(frames[index].querySelector('.rtwpvg-single-image-container img'),data,attrs)&&equal(thumbs[index].querySelector('img'),data,small));
@@ -604,6 +670,15 @@ JS;
         return rtrim($upload['baseurl'],'/').'/roun-groun-delivery/'.$output.($query?'?'.$query:'');
     }
     public static function trim() {
+        if (self::product_page()) {
+            $styles = wp_styles();
+            if (isset($styles->registered['rtwpvg'])) {
+                $style = $styles->registered['rtwpvg'];
+                // Radius uses only search and arrow icons. Existing Studio SVGs
+                // handle zoom and the CSS below supplies the gallery arrows.
+                $style->deps = array_diff($style->deps, array('dashicons'));
+            }
+        }
         // RG-116: these custom pages render their own catalogue, dialogs and
         // forms. Keep native Woo sheets for every native commerce/embedded UI.
         $native=(function_exists('is_account_page') && is_account_page()) ||
@@ -642,6 +717,36 @@ JS;
     }
     public static function activate() {
         wp_print_inline_script_tag("document.querySelectorAll('link[data-rg-parallel-style]').forEach(function(l){l.rel='stylesheet';l.removeAttribute('as');});", array('id'=>'rg114-activate-styles'));
+        if (self::product_page()) {
+            wp_print_inline_script_tag(<<<'JS'
+document.querySelectorAll('.rgps-gallery-shell .rtwpvg-slider').forEach(function(slider) {
+    function load(image) {
+        const src = image.getAttribute('data-rg-gallery-src');
+        if (!src) return;
+        const candidates = image.getAttribute('data-rg-gallery-srcset');
+        if (candidates) image.setAttribute('srcset', candidates);
+        image.setAttribute('src', src);
+        image.removeAttribute('data-rg-gallery-src');
+        image.removeAttribute('data-rg-gallery-srcset');
+    }
+    const images = slider.querySelectorAll('img[data-rg-gallery-src]');
+    if (!images.length) return;
+    if (!('IntersectionObserver' in window)) {
+        images.forEach(load);
+        return;
+    }
+    const observer = new IntersectionObserver(function(entries) {
+        entries.forEach(function(entry) {
+            if (!entry.isIntersecting || entry.intersectionRatio < 0.1) return;
+            observer.unobserve(entry.target);
+            load(entry.target);
+        });
+    }, {root:slider, threshold:0.1});
+    images.forEach(function(image) { observer.observe(image); });
+});
+JS
+            , array('id'=>'rg118-gallery-demand'));
+        }
     }
     public static function style($html, $handle) {
         $critical = array('rghc-header','rghc-shell','rghc-ui-vectors',
@@ -696,6 +801,14 @@ JS;
             return 'url("'.str_replace(array('\\','"',"\r","\n"),array('\\\\','\\"','',''),WP_Http::make_absolute_url($v,$href)).'")';
         },$css);
         if ($css===null) return $html;
+        if ($product && $handle === 'rgps-polish') {
+            $relative = 'plugins/roun-groun-product-studio/assets/fonts/geist-500.woff';
+            $font = WP_CONTENT_DIR . '/' . $relative;
+            $shared = RG_Performance::shared_product_medium_font();
+            if ($shared && is_readable($font) && hash_file('sha256', $font) === RG_Performance::GEIST_MEDIUM_HASH) {
+                $css = str_replace('url("' . content_url($relative) . '")', 'url("' . $shared . '")', $css);
+            }
+        }
         $css=preg_replace('/^\s*@charset\s+["\'][^"\']+["\'];\s*/i','',$css);
         self::$inline_bytes+=strlen($css);
         $attrs=array('id'=>$handle.'-css','media'=>$tag->get_attribute('media')?:'all','data-rg-initial-style'=>'1');
@@ -726,16 +839,31 @@ JS;
             // filter:blur(5px), or LCP still waits for gallery initialization.
             // Only the loading state changes; initialized/variation UI is native.
             echo '<style id="rg114-gallery-first-frame">.rgps-enabled .rgps-gallery-shell .rtwpvg-images .rtwpvg-wrapper.loading-rtwpvg .rtwpvg-container{opacity:1;visibility:visible;filter:none}.rgps-enabled .rgps-gallery-shell .rtwpvg-wrapper.loading-rtwpvg::after{display:none}.rtwpvg-wrapper.loading-rtwpvg .rtwpvg-slider .swiper-wrapper{display:flex}.rtwpvg-wrapper.loading-rtwpvg .rtwpvg-slider .swiper-slide{flex:0 0 100%;max-width:100%}.rtwpvg-wrapper.loading-rtwpvg .rtwpvg-slider{overflow:hidden}</style>';
+            echo '<style id="rg118-gallery-icons">.rgps-gallery-shell .dashicons-arrow-left-alt2::before,.rgps-gallery-shell .dashicons-arrow-right-alt2::before{content:"";display:inline-block;vertical-align:.12em;width:.48em;height:.48em;border:solid currentColor;border-width:0 .09em .09em 0;transform:rotate(135deg)}.rgps-gallery-shell .dashicons-arrow-right-alt2::before{transform:rotate(-45deg)}.rgps-gallery-shell .dashicons-search:empty::before,.rgps-gallery-shell .dashicons-search:has(.screen-reader-text)::before{content:"";display:inline-block;width:.65em;height:.65em;border:.11em solid currentColor;border-radius:50%}.rgps-gallery-shell .dashicons-search:empty::after,.rgps-gallery-shell .dashicons-search:has(.screen-reader-text)::after{content:"";display:inline-block;width:.35em;height:.11em;background:currentColor;transform:translate(-.02em,.05em) rotate(45deg);transform-origin:left}</style>';
         }
     }
     public static function gallery_image($html,$image,$template,$attachment_id,$options) {
         if (!function_exists('is_product') || !is_product() || !function_exists('rgps_active') || !rgps_active() || !class_exists('WP_HTML_Tag_Processor')) return $html;
         $p=wc_get_product(get_queried_object_id()); if (!$p) return $html;
-        $main=(int)$attachment_id===(int)$p->get_image_id();
+        $main=(int)$attachment_id===(self::$gallery_hero ?: (int)$p->get_image_id());
         $tag=new WP_HTML_Tag_Processor($html); if (!$tag->next_tag('IMG')) return $html;
         $tag->set_attribute('loading',$main?'eager':'lazy');
         $tag->set_attribute('decoding','async');
         $tag->set_attribute('fetchpriority',$main?'high':'low');
+        if (!$main && self::$gallery_hero && !empty($options['is_main_thumbnail']) &&
+            !empty($image['gallery_thumbnail_src']) && empty($image['rtwpvg_video_link']) &&
+            function_exists('rtwpvg') && rtwpvg()->get_option('upgrade_slider_scripts') &&
+            apply_filters('rtwpvg_thumbnail_position', 'bottom') !== 'grid') {
+            // Keep the native image node and zoom metadata. Native lazy loading
+            // and imagesLoaded may fetch near-offscreen slides even before a swipe.
+            $src = $tag->get_attribute('src');
+            if (is_string($src) && $src !== '') {
+                $tag->set_attribute('data-rg-gallery-src', $src);
+                $tag->set_attribute('data-rg-gallery-srcset', (string)$tag->get_attribute('srcset'));
+                $tag->set_attribute('src', $image['gallery_thumbnail_src']);
+                $tag->remove_attribute('srcset');
+            }
+        }
         // Full-resolution data-src/zoom, srcset and all vendor event hooks remain.
         return $tag->get_updated_html();
     }
