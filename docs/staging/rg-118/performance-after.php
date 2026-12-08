@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Roun Groun Performance
  * Description: Reversible font repairs, context-aware asset loading and identical-byte footer asset delivery. RG-19 / RG-41. Lightweight, validated customer journey tracking (RG-45).
- * Version: 1.5.5
+ * Version: 1.5.6
  * Requires PHP: 7.4
  * Author: Roun Groun
  * License: GPL-2.0-or-later
@@ -10,7 +10,7 @@
 defined('ABSPATH') || exit;
 
 final class RG_Performance {
-    const VERSION = '1.5.5';
+    const VERSION = '1.5.6';
     const HERO_ATTACHMENT = 1523;
     const GEIST_MEDIUM_HASH = 'e9902f087951c34c76324f70c454f86223f8426cbf3a540c16c930260b6742be';
 
@@ -866,6 +866,9 @@ JS
         }
         if (!is_front_page()) echo '<link rel="preload" as="font" type="font/woff" crossorigin href="'.esc_url(content_url('plugins/rg-customer-studio/assets/geist.woff')).'">'."\n";
         if (self::product_page()) {
+            // The Studio image carousel is square. Keep its outer geometry when
+            // Radius clears its inline wrapper height during a variation rebuild.
+            echo '<style id="rg118-gallery-space">.rgps-gallery-shell .rtwpvg-slider:has(.rtwpvg-single-image-container):not(:has(.rtwpvg-single-video-container)){aspect-ratio:1/1;overflow:hidden}.rgps-gallery-shell .rtwpvg-slider:has(.rtwpvg-single-image-container):not(:has(.rtwpvg-single-video-container))>.swiper-wrapper{min-height:100%}</style>';
             // Radius hides its entire gallery until JS/images initialize. Expose
             // only the first frame while loading; completed/variation states keep
             // the vendor's own slider. No duplicate image or second gallery.
