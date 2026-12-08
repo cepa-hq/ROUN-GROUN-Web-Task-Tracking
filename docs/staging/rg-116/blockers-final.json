@@ -1,0 +1,441 @@
+[
+  {
+    "page": "contact",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wp-hooks-js",
+      "wp-i18n-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "product-category_camping-outdoor-equipments-essentials",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "product_roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "underscore-js",
+      "wp-util-js",
+      "wc-jquery-blockui-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "about",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "rg-production-audit-missing-20261207",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "cart",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wp-hooks-js",
+      "wp-i18n-js",
+      "password-strength-meter-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "my-account_wishlist",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "refund-returns",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "my-account_lost-password",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wp-hooks-js",
+      "wp-i18n-js",
+      "password-strength-meter-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "my-account_edit-account",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wp-hooks-js",
+      "wp-i18n-js",
+      "password-strength-meter-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "privacy-policy",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "cancellation-request",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "404",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "product_roun-groun-drop-set-pin-steel-construction",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "underscore-js",
+      "wp-util-js",
+      "wc-jquery-blockui-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "checkout",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "wp-hooks-js",
+      "wp-i18n-js",
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wc-jquery-blockui-js",
+      "password-strength-meter-js",
+      "wc-js-cookie-js",
+      "woocommerce-js",
+      "wc-country-select-js",
+      "wc-address-i18n-js",
+      "wc-custom-place-order-button-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "product_roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-e",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "underscore-js",
+      "wp-util-js",
+      "wc-jquery-blockui-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "product-category_home-gym-essentials",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "return-request",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "refund_returns",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "product-category_gym-tools-equipments",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "my-account_orders",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wp-hooks-js",
+      "wp-i18n-js",
+      "password-strength-meter-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "home",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "rgcs-signin-js",
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "shipping-policy",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "terms-and-conditions",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "product_roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymn",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "underscore-js",
+      "wp-util-js",
+      "wc-jquery-blockui-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "about-roun-groun",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "my-account_warranty-requests",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wp-hooks-js",
+      "wp-i18n-js",
+      "password-strength-meter-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "product_roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "underscore-js",
+      "wp-util-js",
+      "wc-jquery-blockui-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "my-account",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wp-hooks-js",
+      "wp-i18n-js",
+      "password-strength-meter-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "my-account_customer-logout",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wp-hooks-js",
+      "wp-i18n-js",
+      "password-strength-meter-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "shop",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "wishlist",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "product_roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "underscore-js",
+      "wp-util-js",
+      "wc-jquery-blockui-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "feedback_general-feedback-mk1",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wp-hooks-js",
+      "wp-i18n-js",
+      "password-strength-meter-js",
+      "rgcs-signin-js"
+    ]
+  },
+  {
+    "page": "home-query-28f590d0",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "rgcs-signin-js",
+      "wp-hooks-js"
+    ]
+  },
+  {
+    "page": "my-account_edit-address",
+    "head_blocking_css": [],
+    "head_blocking_js": [],
+    "synchronous_inline_handles": [
+      "jquery-core-js",
+      "jquery-migrate-js",
+      "wp-hooks-js",
+      "wp-i18n-js",
+      "password-strength-meter-js",
+      "rgcs-signin-js"
+    ]
+  }
+]

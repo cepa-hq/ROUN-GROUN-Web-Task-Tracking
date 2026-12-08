@@ -1,0 +1,8 @@
+{
+  "page": "contact",
+  "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-contact/ae0pb3wcxhrpov2jsgybea?form_factor=mobile",
+  "score": "99",
+  "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1410&LCP=1410&TBT=75&CLS=0&SI=2502&TTI=6624&device=mobile&version=13.7.0",
+  "blocking": null,
+  "ready": true
+}

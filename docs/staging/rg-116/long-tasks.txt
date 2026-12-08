@@ -1,0 +1,142 @@
+Avoid long main-thread tasks —11 long tasks found" [active]:
+      - generic: Avoid long main-thread tasks
+      - text: —11 long tasks found
+    - text: Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay.
+    - link "Learn how to avoid long main-thread tasks":
+      - /url: https://web.dev/articles/optimize-long-tasks?utm_source=lighthouse&utm_medium=lr
+    - generic "Relevant to Total Blocking Time": TBT
+    - generic "This audit does not contribute to the overall category score.": Unscored
+    - checkbox "Show 3rd-party resources (7)" [checked]
+    - text: Show 3rd-party resources (7)
+    - table:
+      - rowgroup:
+        - row "URL Start Time Duration":
+          - columnheader "URL":
+            - generic: URL
+          - columnheader "Start Time":
+            - generic: Start Time
+          - columnheader "Duration":
+            - generic: Duration
+      - rowgroup:
+        - row "Google Tag Manager tag-manager 1,685 ms":
+          - cell "Google Tag Manager tag-manager":
+            - generic: Google Tag Manager
+            - generic: tag-manager
+          - cell
+          - cell "1,685 ms":
+            - generic: 1,685 ms
+        - row "/gtag/js?id=G-5N13BL88FK&cx=c&gtm=4e6c21(www.googletagmanager.com) 7,956 ms 580 ms":
+          - cell "/gtag/js?id=G-5N13BL88FK&cx=c&gtm=4e6c21(www.googletagmanager.com)":
+            - generic "https://www.googletagmanager.com/gtag/js?id=G-5N13BL88FK&cx=c&gtm=4e6c21":
+              - link "/gtag/js?id=G-5N13BL88FK&cx=c&gtm=4e6c21":
+                - /url: https://www.googletagmanager.com/gtag/js?id=G-5N13BL88FK&cx=c&gtm=4e6c21
+              - text: (www.googletagmanager.com)
+          - cell "7,956 ms":
+            - generic: 7,956 ms
+          - cell "580 ms":
+            - generic: 580 ms
+        - row "/gtag/js?id=AW-115…(www.googletagmanager.com) 4,100 ms 299 ms":
+          - cell "/gtag/js?id=AW-115…(www.googletagmanager.com)":
+            - generic "https://www.googletagmanager.com/gtag/js?id=AW-11510413241":
+              - link "/gtag/js?id=AW-115…":
+                - /url: https://www.googletagmanager.com/gtag/js?id=AW-11510413241
+              - text: (www.googletagmanager.com)
+          - cell "4,100 ms":
+            - generic: 4,100 ms
+          - cell "299 ms":
+            - generic: 299 ms
+        - row "/gtm.js?id=GTM-KL2B7P56(www.googletagmanager.com) 5,904 ms 252 ms":
+          - cell "/gtm.js?id=GTM-KL2B7P56(www.googletagmanager.com)":
+            - generic "https://www.googletagmanager.com/gtm.js?id=GTM-KL2B7P56":
+              - link "/gtm.js?id=GTM-KL2B7P56":
+                - /url: https://www.googletagmanager.com/gtm.js?id=GTM-KL2B7P56
+              - text: (www.googletagmanager.com)
+          - cell "5,904 ms":
+            - generic: 5,904 ms
+          - cell "252 ms":
+            - generic: 252 ms
+        - row "/gtag/js?id=AW-115…&cx=c&gtm=4e6c21(www.googletagmanager.com) 8,856 ms 167 ms":
+          - cell "/gtag/js?id=AW-115…&cx=c&gtm=4e6c21(www.googletagmanager.com)":
+            - generic "https://www.googletagmanager.com/gtag/js?id=AW-11510413241&cx=c&gtm=4e6c21":
+              - link "/gtag/js?id=AW-115…&cx=c&gtm=4e6c21":
+                - /url: https://www.googletagmanager.com/gtag/js?id=AW-11510413241&cx=c&gtm=4e6c21
+              - text: (www.googletagmanager.com)
+          - cell "8,856 ms":
+            - generic: 8,856 ms
+          - cell "167 ms":
+            - generic: 167 ms
+        - row "/gtm.js?id=GTM-KL2B7P56(www.googletagmanager.com) 5,750 ms 154 ms":
+          - cell "/gtm.js?id=GTM-KL2B7P56(www.googletagmanager.com)":
+            - generic "https://www.googletagmanager.com/gtm.js?id=GTM-KL2B7P56":
+              - link "/gtm.js?id=GTM-KL2B7P56":
+                - /url: https://www.googletagmanager.com/gtm.js?id=GTM-KL2B7P56
+              - text: (www.googletagmanager.com)
+          - cell "5,750 ms":
+            - generic: 5,750 ms
+          - cell "154 ms":
+            - generic: 154 ms
+        - row "/gtag/js?id=AW-115…(www.googletagmanager.com) 6,156 ms 129 ms":
+          - cell "/gtag/js?id=AW-115…(www.googletagmanager.com)":
+            - generic "https://www.googletagmanager.com/gtag/js?id=AW-11510413241":
+              - link "/gtag/js?id=AW-115…":
+                - /url: https://www.googletagmanager.com/gtag/js?id=AW-11510413241
+              - text: (www.googletagmanager.com)
+          - cell "6,156 ms":
+            - generic: 6,156 ms
+          - cell "129 ms":
+            - generic: 129 ms
+        - row "/gtm.js?id=GTM-KL2B7P56(www.googletagmanager.com) 6,285 ms 104 ms":
+          - cell "/gtm.js?id=GTM-KL2B7P56(www.googletagmanager.com)":
+            - generic "https://www.googletagmanager.com/gtm.js?id=GTM-KL2B7P56":
+              - link "/gtm.js?id=GTM-KL2B7P56":
+                - /url: https://www.googletagmanager.com/gtm.js?id=GTM-KL2B7P56
+              - text: (www.googletagmanager.com)
+          - cell "6,285 ms":
+            - generic: 6,285 ms
+          - cell "104 ms":
+            - generic: 104 ms
+        - row "roungroun.com 1st party 380 ms":
+          - cell "roungroun.com 1st party":
+            - generic: roungroun.com
+            - generic: 1st party
+          - cell
+          - cell "380 ms":
+            - generic: 380 ms
+        - row "https://testarea.roungroun.com 2,019 ms 122 ms":
+          - cell "https://testarea.roungroun.com":
+            - generic "https://testarea.roungroun.com/":
+              - link "https://testarea.roungroun.com":
+                - /url: https://testarea.roungroun.com/
+          - cell "2,019 ms":
+            - generic: 2,019 ms
+          - cell "122 ms":
+            - generic: 122 ms
+        - row "https://testarea.roungroun.com 1,901 ms 104 ms":
+          - cell "https://testarea.roungroun.com":
+            - generic "https://testarea.roungroun.com/":
+              - link "https://testarea.roungroun.com":
+                - /url: https://testarea.roungroun.com/
+          - cell "1,901 ms":
+            - generic: 1,901 ms
+          - cell "104 ms":
+            - generic: 104 ms
+        - row "https://testarea.roungroun.com 1,798 ms 89 ms":
+          - cell "https://testarea.roungroun.com":
+            - generic "https://testarea.roungroun.com/":
+              - link "https://testarea.roungroun.com":
+                - /url: https://testarea.roungroun.com/
+          - cell "1,798 ms":
+            - generic: 1,798 ms
+          - cell "89 ms":
+            - generic: 89 ms
+        - row "…assets/header.js?ver=1.3.4(testarea.roungroun.com) 3,536 ms 65 ms":
+          - cell "…assets/header.js?ver=1.3.4(testarea.roungroun.com)":
+            - generic "https://testarea.roungroun.com/wp-content/plugins/roun-groun-core-header/assets/header.js?ver=1.3.4":
+              - link "…assets/header.js?ver=1.3.4":
+                - /url: https://testarea.roungroun.com/wp-content/plugins/roun-groun-core-header/assets/header.js?ver=1.3.4
+              - text: (testarea.roungroun.com)
+          - cell "3,536 ms":
+            - generic: 3,536 ms
+          - cell "65 ms":
+            - generic: 65 ms
+    - generic "

@@ -1,0 +1,82 @@
+PASS performance-after.php syntax PHP 8.2.35
+PASS header-after.php syntax PHP 8.2.35
+PASS actual-class shared helper visibility
+PASS actual-class native embed collection
+
+PASS unknown stylesheet unchanged
+PASS external critical stylesheet unchanged
+PASS missing file preserves external fallback
+PASS critical CSS same cascade/media/CSP
+PASS CSS rules and relative URL base preserved
+PASS offscreen auth style nonblocking with no-JS fallback
+PASS native visible account Woo CSS remains blocking
+PASS native checkout Woo CSS remains unchanged
+PASS missing native sheet keeps external fallback
+PASS import stylesheet safety fallback
+PASS large critical inline budget bounded
+PASS featured gallery image eager/high
+PASS gallery zoom/srcset preserved
+PASS non-main gallery frame lazy/async
+PASS non-product gallery markup unchanged
+PASS gallery URL stable with unrelated query preserved
+PASS timestamp-only differences converge on same asset URL
+PASS other handles untouched
+PASS foreign/CDN URL not remapped
+PASS custom wishlist removes redundant native React UI root
+PASS custom wishlist handlers retained
+PASS custom information route keeps required UI scripts
+PASS checkout unused wishlist UI removed
+PASS password interaction bootstrap preserves CSP nonce
+PASS gateway script untouched
+25 delivery checks passed
+PASS core JS identical local bytes with nonce and no network dependency
+PASS native script identity retained
+PASS retains script with async
+PASS retains script with defer
+PASS retains script with nomodule
+PASS retains script with integrity="sha384-test"
+PASS retains script with onload="ready()"
+PASS retains script with type="module"
+PASS gateway script unchanged
+PASS foreign script source unchanged
+PASS HTML tag CDN rewrite respected
+PASS unowned route unchanged
+PASS closing script content stays external
+PASS missing core file keeps native loading
+PASS script inline budget enforced
+PASS asset path traversal rejected
+PASS wrong asset extension rejected
+PASS native account CSS remains present at original cascade
+PASS native cart CSS remains present at original cascade
+PASS native checkout CSS remains present at original cascade
+PASS native product CSS remains present at original cascade
+PASS custom information drops unused native Woo styles
+PASS commerce script registrations retained
+PASS native content embed keeps Woo styles: [woocommerce_checkout]
+PASS native content embed keeps Woo styles: [products]
+PASS native content embed keeps Woo styles: <!-- wp:woocommerce/cart -->
+PASS native account keeps Woo presentation
+PASS native cart keeps Woo presentation
+PASS native checkout keeps Woo presentation
+PASS native product keeps Woo presentation
+PASS final PSI blocker inlined: wc-jquery-blockui
+PASS final PSI blocker inlined: jquery-blockui
+PASS final PSI blocker inlined: password-strength-meter
+PASS admin asset traversal rejected
+PASS native checkout synchronous script preserved inline: wc-js-cookie
+PASS native checkout synchronous script preserved inline: woocommerce
+PASS native checkout synchronous script preserved inline: wc-country-select
+PASS native checkout synchronous script preserved inline: wc-address-i18n
+PASS native checkout synchronous script preserved inline: wc-custom-place-order-button
+PASS all-route required stylesheet preserved inline: contact-form-7
+PASS all-route required stylesheet preserved inline: rg-shipping-page
+66 total delivery and render-blocking checks passed
+
+PASS existing resized logo resolves to native responsive sizes
+PASS responsive sizes match header CSS widths
+PASS URL-specific public lookup cache reused
+PASS original configured attachment works
+PASS unknown external logo keeps configured fallback
+PASS unverified derivative name does not remap artwork
+6 header responsive image checks passed
+

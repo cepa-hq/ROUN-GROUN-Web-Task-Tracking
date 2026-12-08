@@ -1,0 +1,226 @@
+--- a/wp-content/plugins/roun-groun-performance/roun-groun-performance.php
++++ b/wp-content/plugins/roun-groun-performance/roun-groun-performance.php
+@@ -2,7 +2,7 @@
+ /**
+  * Plugin Name: Roun Groun Performance
+  * Description: Reversible font repairs, context-aware asset loading and identical-byte footer asset delivery. RG-19 / RG-41. Lightweight, validated customer journey tracking (RG-45).
+- * Version: 1.4.3
++ * Version: 1.3.2
+  * Requires PHP: 7.4
+  * Author: Roun Groun
+  * License: GPL-2.0-or-later
+@@ -10,7 +10,7 @@
+ defined('ABSPATH') || exit;
+ 
+ final class RG_Performance {
+-    const VERSION = '1.4.3';
++    const VERSION = '1.3.2';
+     const HERO_ATTACHMENT = 1523;
+ 
+     public static function boot() {
+@@ -147,8 +147,7 @@
+             (function_exists('is_product_taxonomy') && is_product_taxonomy()) ||
+             (function_exists('is_product') && is_product() && function_exists('rgps_active') && rgps_active());
+     }
+-    // RG-116: shared by delivery guards as well as presentation trimming.
+-    public static function context_content() {
++    private static function context_content() {
+         static $text = null;
+         if ($text !== null) return $text;
+         global $post;
+@@ -231,7 +230,7 @@
+             $manifest=is_readable($file) ? json_decode(file_get_contents($file), true) : array();
+             if (!is_array($manifest)) $manifest=array();
+         }
+-        $html = preg_replace_callback('~data:(font/woff|image/png);base64,([A-Za-z0-9+/=]+)~', function($m) use ($manifest) {
++        return preg_replace_callback('~data:(font/woff|image/png);base64,([A-Za-z0-9+/=]+)~', function($m) use ($manifest) {
+             $bytes=base64_decode($m[2], true); if ($bytes === false) return $m[0];
+             $hash=hash('sha256', $bytes); $a=$manifest[$hash] ?? null;
+             if (!$a || ($a['mime'] ?? '') !== $m[1] || strlen($bytes) !== ($a['bytes'] ?? -1) ||
+@@ -240,18 +239,6 @@
+             if (!is_readable($path) || filesize($path) !== $a['bytes'] || hash_file('sha256', $path) !== $hash) return $m[0];
+             return esc_url(plugins_url($a['file'], __FILE__));
+         }, $html);
+-        // RG-116: the existing footer logo is below the page's primary content.
+-        // Native lazy loading still discovers it when the footer nears view.
+-        if (class_exists('WP_HTML_Tag_Processor')) {
+-            $images=new WP_HTML_Tag_Processor($html);
+-            while ($images->next_tag('IMG')) {
+-                if (!preg_match('/(?:^|\s)rgf-hero-wordmark(?:\s|$)/',(string)$images->get_attribute('class'))) continue;
+-                if ($images->get_attribute('loading')===null) $images->set_attribute('loading','lazy');
+-                $images->set_attribute('decoding','async');
+-            }
+-            $html=$images->get_updated_html();
+-        }
+-        return $html;
+     }
+ 
+     /** Read-only admin diagnostics, deliberately no public debug endpoint. */
+@@ -406,7 +393,6 @@
+ /** RG-114: delivery only. No cache, transaction, identity or stored-content writes. */
+ final class RG_Site_Delivery {
+     private static $inline_bytes = 0;
+-    private static $script_bytes = 0;
+     public static function owned() {
+         if (is_admin() || is_preview() || is_feed() || is_embed() || wp_doing_ajax() ||
+             (defined('REST_REQUEST') && REST_REQUEST) || !apply_filters('rgperf_site_delivery_enabled', true)) return false;
+@@ -416,7 +402,6 @@
+         if (!self::owned()) return;
+         add_filter('style_loader_tag', array(__CLASS__, 'style'), 120, 2);
+         add_filter('script_loader_tag', array(__CLASS__, 'password_loader'), 120, 3);
+-        add_filter('script_loader_tag', array(__CLASS__, 'blocking_script'), 130, 3);
+         add_filter('rtwpvg_gallery_image_inner_html', array(__CLASS__, 'gallery_image'), 120, 5);
+         add_filter('script_loader_src', array(__CLASS__, 'asset_version'), 120, 2);
+         add_filter('style_loader_src', array(__CLASS__, 'asset_version'), 120, 2);
+@@ -430,57 +415,6 @@
+         remove_action('wp_print_styles', 'print_emoji_styles');
+         remove_action('wp_enqueue_scripts', 'wp_enqueue_emoji_styles');
+         wp_dequeue_style('wp-emoji-styles');
+-    }
+-    /** RG-116: identical trusted local bytes, at the same parser position.
+-     * Native inline callers keep their synchronous dependencies and ordering.
+-     * Deferred/async/module/SRI scripts and unknown sources stay untouched.
+-     */
+-    public static function blocking_script($html,$handle,$src) {
+-        if (!self::owned() || !class_exists('WP_HTML_Tag_Processor')) return $html;
+-        $core=array('jquery-core'=>'js/jquery/jquery.min.js','jquery-migrate'=>'js/jquery/jquery-migrate.min.js',
+-            'underscore'=>'js/underscore.min.js','wp-util'=>'js/wp-util.min.js',
+-            'wp-hooks'=>'js/dist/hooks.min.js','wp-i18n'=>'js/dist/i18n.min.js');
+-        $woo=array('wc-js-cookie'=>'js-cookie/js.cookie.min.js','woocommerce'=>'frontend/woocommerce.min.js',
+-            'wc-country-select'=>'frontend/country-select.min.js','wc-address-i18n'=>'frontend/address-i18n.min.js',
+-            'wc-custom-place-order-button'=>'frontend/utils/custom-place-order-button.min.js');
+-        if (isset($core[$handle])) $expected=includes_url($core[$handle]);
+-        elseif (isset($woo[$handle])) $expected=content_url('/plugins/woocommerce/assets/js/'.$woo[$handle]);
+-        elseif ($handle==='rgcs-signin') $expected=content_url('/plugins/rg-customer-studio/assets/signin.js');
+-        elseif (in_array($handle,array('jquery-blockui','wc-jquery-blockui'),true)) $expected=content_url('/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js');
+-        elseif ($handle==='password-strength-meter') $expected=admin_url('js/password-strength-meter.min.js');
+-        else return $html;
+-        $url=wp_parse_url($src);$allow=wp_parse_url($expected);
+-        if (!$url || ($url['host']??'')!==($allow['host']??'') || ($url['path']??'')!==($allow['path']??'')) return $html;
+-        $tag=new WP_HTML_Tag_Processor($html);if (!$tag->next_tag('SCRIPT')) return $html;
+-        $actual=wp_parse_url((string)$tag->get_attribute('src'));
+-        if (!$actual || ($actual['host']??'')!==($url['host']??'') || ($actual['path']??'')!==($url['path']??'')) return $html;
+-        foreach (array('async','defer','integrity','onload','nomodule') as $attr) if ($tag->get_attribute($attr)!==null) return $html;
+-        $type=$tag->get_attribute('type');if ($type && !in_array(strtolower($type),array('text/javascript','application/javascript'),true)) return $html;
+-        $file=self::local_asset($src,'js');
+-        if (!$file || self::$script_bytes+filesize($file)>262144) return $html;
+-        $js=file_get_contents($file);if ($js===false || stripos($js,'</script')!==false) return $html;
+-        self::$script_bytes+=strlen($js);
+-        $attrs=array('id'=>$tag->get_attribute('id')?:$handle.'-js','data-rg116-inline'=>'1');
+-        if ($type) $attrs['type']=$type;
+-        if ($tag->get_attribute('nonce')) $attrs['nonce']=$tag->get_attribute('nonce');
+-        return wp_get_inline_script_tag($js,$attrs);
+-    }
+-    /** Resolve only local content/includes/admin public assets, with realpath containment. */
+-    public static function local_asset($href,$extension) {
+-        $url=wp_parse_url($href);if (!$url || !isset($url['host'],$url['path'])) return false;
+-        $roots=array(array(content_url('/'),WP_CONTENT_DIR));
+-        if (defined('ABSPATH') && defined('WPINC')) {
+-            $roots[]=array(includes_url('/'),ABSPATH.WPINC);
+-            $roots[]=array(admin_url('/'),ABSPATH.'wp-admin');
+-        }
+-        foreach ($roots as $pair) {
+-            $base=wp_parse_url($pair[0]);
+-            if (($url['host']??'')!==($base['host']??'') || strpos($url['path'],$base['path'])!==0) continue;
+-            $root=realpath($pair[1]);$file=realpath($pair[1].'/'.substr($url['path'],strlen($base['path'])));
+-            if ($root && $file && strpos($file,$root.DIRECTORY_SEPARATOR)===0 &&
+-                pathinfo($file,PATHINFO_EXTENSION)===$extension && is_readable($file) && filesize($file)>0) return $file;
+-        }
+-        return false;
+     }
+     public static function asset_version($src, $handle) {
+         if ($handle === 'rgh-home') return add_query_arg('rg-delivery','114-1',$src);
+@@ -549,20 +483,6 @@
+         return rtrim($upload['baseurl'],'/').'/roun-groun-delivery/'.$output.($query?'?'.$query:'');
+     }
+     public static function trim() {
+-        // RG-116: these custom pages render their own catalogue, dialogs and
+-        // forms. Keep native Woo sheets for every native commerce/embedded UI.
+-        $native=(function_exists('is_account_page') && is_account_page()) ||
+-            (function_exists('is_cart') && is_cart()) || (function_exists('is_checkout') && is_checkout()) ||
+-            (function_exists('is_product') && is_product()) || is_page(array('return-request','cancellation-request'));
+-        $custom=(is_front_page() && wp_script_is('rgh-home','enqueued')) ||
+-            (((function_exists('is_shop') && is_shop()) || (function_exists('is_product_taxonomy') && is_product_taxonomy())) && wp_style_is('rgi-shop-gallery','enqueued')) ||
+-            (is_search() && class_exists('RGHC_Search') && RGHC_Search::results_request()) || is_404() ||
+-            is_page(array('contact','about','about-roun-groun','shipping-policy','privacy-policy','terms-and-conditions','refund_returns','refund-returns'));
+-        $content=RG_Performance::context_content();
+-        if ($custom && !$native && stripos($content,'wp:woocommerce/')===false &&
+-            !preg_match('/\[(?:(?:woocommerce|product|wc_)[\w-]*|add_to_cart(?:_url)?|shop_messages|recent_products|sale_products|best_selling_products|top_rated_products|featured_products)\b/i',$content)) {
+-            foreach (array('woocommerce-layout','woocommerce-smallscreen','woocommerce-general','brands-styles') as $h) wp_dequeue_style($h);
+-        }
+         // The dedicated wishlist route is rendered by RGCS_Account::wishlist,
+         // not the old stored YITH shortcode. Keep YITH's PHP manager/storage and
+         // custom RGH_Store_UI transport, remove only its unused React UI root.
+@@ -592,9 +512,7 @@
+         $critical = array('rghc-header','rghc-shell','rghc-ui-vectors',
+             'roun-groun-about','rgcb-contact-page','rgcb-page-symbols',
+             'rgps-store','rgps-polish','rgps-comfort','rtwpvg','swiper',
+-            'rgck','rgck-refinement','rgck-editor','rgcm-clarity',
+-            'woocommerce-layout','woocommerce-smallscreen','woocommerce-general','select2','brands-styles','dashicons','hurrytimer',
+-            'contact-form-7','rg-shipping-page');
++            'rgck','rgck-refinement','rgck-editor','rgcm-clarity');
+         $account = (function_exists('is_account_page') && is_account_page()) ||
+             is_page((int)get_option('yith_wcwl_wishlist_page_id')) ||
+             is_page(array('return-request','cancellation-request'));
+@@ -607,8 +525,12 @@
+         if ($catalogue) $critical = array_merge($critical, array('rgcs-catalogue','rgh-store-ui','rgi-shop-gallery'));
+         $parallel = array('rgh-store-ui','rgcs-cart','rgcs-integration','rgh-modal-controls',
+             'rgcs-catalogue','rgcs-account','rga-refinement','rgps-reviews','rgrv-reviews','rgh-product-reach');
+-        // Retained native Woo form styles stay critical. trim() alone decides
+-        // whether the current custom route has no native presentation consumer.
++        // Native Woo CSS may style visible account/cart/product/checkout forms.
++        // Only defer it on wholly custom information/collection/404 surfaces.
++        if (!$account && !(function_exists('is_cart') && is_cart()) &&
++            !(function_exists('is_checkout') && is_checkout()) && !(function_exists('is_product') && is_product())) {
++            $parallel = array_merge($parallel, array('woocommerce-layout','woocommerce-smallscreen','woocommerce-general'));
++        }
+         if (!in_array($handle, array_merge($critical,$parallel), true) || !class_exists('WP_HTML_Tag_Processor')) return $html;
+         $tag = new WP_HTML_Tag_Processor($html);
+         if (!$tag->next_tag('LINK') || $tag->get_attribute('rel') !== 'stylesheet') return $html;
+@@ -618,8 +540,14 @@
+             return $tag->get_updated_html().'<noscript>'.$html.'</noscript>';
+         }
+         $href = $tag->get_attribute('href');
+-        $file = self::local_asset($href,'css');
+-        if (!$file || self::$inline_bytes+filesize($file)>524288) return $html;
++        $base = wp_parse_url(content_url('/')); $url = wp_parse_url($href);
++        if (!$url || ($url['host'] ?? '') !== ($base['host'] ?? '') ||
++            strpos($url['path'] ?? '', $base['path']) !== 0) return $html;
++        $root = realpath(WP_CONTENT_DIR);
++        $file = realpath(WP_CONTENT_DIR.'/'.substr($url['path'],strlen($base['path'])));
++        if (!$root || !$file || strpos($file,$root.DIRECTORY_SEPARATOR)!==0 ||
++            pathinfo($file,PATHINFO_EXTENSION)!=='css' || !is_readable($file) ||
++            !filesize($file) || self::$inline_bytes+filesize($file)>327680) return $html;
+         $css = file_get_contents($file);
+         if ($css===false || stripos($css,'@import')!==false || stripos($css,'</style')!==false) return $html;
+         // Preserve exact rules, original cascade positions/media and original URL bases.
+--- a/wp-content/plugins/roun-groun-core-header/includes/header.php
++++ b/wp-content/plugins/roun-groun-core-header/includes/header.php
+@@ -5,26 +5,7 @@
+ <div class="rghc-side rghc-left"><button type="button" class="rghc-icon-btn rghc-menu-trigger" data-rghc-open="rghc-menu" aria-controls="rghc-menu" aria-expanded="false" aria-label="Open menu"><?php echo self::icon('menu'); ?></button>
+ <?php if($c['search']): ?><button type="button" class="rghc-utility rghc-search-trigger" data-rghc-open="rghc-search" aria-controls="rghc-search" aria-expanded="false" aria-label="Search products"><?php echo self::icon('search'); ?><span class="rghc-label">Search</span></button><?php endif; ?>
+ <nav class="rghc-primary" aria-label="Primary navigation"><?php self::render_links($links); ?></nav></div>
+-<?php
+-// RG-116: use the existing logo derivatives at its actual CSS display widths.
+-// The configured source and centered layout remain the fallback for any logo.
+-$logo_key='logo-image-'.md5((string)$c['logo']);
+-$logo_id=wp_cache_get($logo_key,'rghc-public-assets');
+-if ($logo_id===false) {
+-    $logo_id=attachment_url_to_postid($c['logo']);
+-    if (!$logo_id) {
+-        $logo_id=attachment_url_to_postid(preg_replace('/-\d+x\d+(?=\.[a-z0-9]+(?:\?|$))/i','',$c['logo']));
+-        $logo_meta=$logo_id?wp_get_attachment_metadata($logo_id):array();
+-        $logo_files=array(basename($logo_meta['file']??''));
+-        foreach (($logo_meta['sizes']??array()) as $logo_size) $logo_files[]=$logo_size['file']??'';
+-        if (!in_array(basename((string)wp_parse_url($c['logo'],PHP_URL_PATH)),$logo_files,true)) $logo_id=0;
+-    }
+-    wp_cache_set($logo_key,(int)$logo_id,'rghc-public-assets',HOUR_IN_SECONDS);
+-}
+-$logo_srcset=$logo_id?wp_get_attachment_image_srcset((int)$logo_id,'full'):false;
+-$logo_sizes='(max-width:340px) 140px, (max-width:500px) '.(int)$c['mobile_logo_width'].'px, (max-width:1024px) 190px, '.(int)$c['logo_width'].'px';
+-?>
+-<a class="rghc-brand" href="<?php echo esc_url(home_url('/')); ?>" aria-label="Roun Groun home"><img src="<?php echo esc_url($c['logo']); ?>"<?php if($logo_srcset): ?> srcset="<?php echo esc_attr($logo_srcset); ?>" sizes="<?php echo esc_attr($logo_sizes); ?>"<?php endif; ?> width="1024" height="204" alt="roun groun" fetchpriority="high" decoding="async"></a>
++<a class="rghc-brand" href="<?php echo esc_url(home_url('/')); ?>" aria-label="Roun Groun home"><img src="<?php echo esc_url($c['logo']); ?>" width="1024" height="204" alt="roun groun" fetchpriority="high" decoding="async"></a>
+ <div class="rghc-side rghc-right">
+ <?php if($c['account']): ?><details class="rghc-account rghc-native-detail rghc-hover"><summary class="rghc-utility" aria-label="Account menu"><?php echo self::icon('account'); ?><span class="rghc-label rghc-customer-name"><?php echo esc_html($c['account_label']); ?></span></summary><nav class="rghc-dropdown rghc-account-content" aria-label="Your account"><?php self::render_links($accounts); ?></nav></details><?php endif; ?>
+ <?php if($c['cart']&&function_exists('wc_get_cart_url')): ?><details class="rghc-cart-control rghc-native-detail rghc-hover"><summary class="rghc-utility rghc-cart-trigger" data-rgcs-bag aria-label="Open cart"><span class="rghc-cart-icon"><?php echo self::icon('cart'); ?><span class="rghc-cart-count count" <?php if(!$count)echo 'hidden'; ?>><?php echo (int)$count; ?></span></span><span class="rghc-label"><?php echo esc_html($c['cart_label']); ?></span></summary><div class="rghc-dropdown rghc-cart-popover"><div class="rghc-popover-heading"><h2>Your cart</h2><button class="rghc-icon-btn" type="button" data-rghc-shut aria-label="Close cart"><?php echo self::icon('close'); ?></button></div><div class="rghc-cart-content"><p role="status">Loading cart…</p><a href="<?php echo esc_url(self::cart_url()); ?>">View cart</a></div></div></details><?php endif; ?>

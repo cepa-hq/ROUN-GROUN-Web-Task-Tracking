@@ -1,0 +1,10 @@
+{
+  "wp-content/plugins/roun-groun-performance/roun-groun-performance.php": {
+    "before_sha256": "78ba6045b9ff035e096fd8e19b1a7013ba3ffe64fc2250dc03862a9a6264bbb0",
+    "after_sha256": "7c95ed13345698fc840b0e4e67109f05a89203ec7bb4993542a847b7e4fff736"
+  },
+  "wp-content/plugins/roun-groun-core-header/includes/header.php": {
+    "before_sha256": "df79433568578f8f0a607891f3af0e680e143bb9bf3dca80f2aea475dd46c453",
+    "after_sha256": "49f35af1573f71b2ec773c27061749c40bf716b793d7c7fbe4c54f68ccd98a49"
+  }
+}

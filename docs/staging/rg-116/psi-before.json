@@ -1,0 +1,36 @@
+[
+  {
+    "page": "home",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com/m848mczsr6fcd36h2unfsl?form_factor=mobile",
+    "score": "90",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1397&LCP=3569&TBT=38&CLS=0&SI=2136&TTI=7045&device=mobile&version=13.6.0"
+  },
+  {
+    "page": "shop",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-shop/o4reqfio33mr6sm54htsyn?form_factor=mobile",
+    "score": "91",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1554&LCP=1554&TBT=231&CLS=0&SI=5295&TTI=8529&device=mobile&version=13.6.0",
+    "blocking": "Render-blocking requests —Est savings of 540 ms\":"
+  },
+  {
+    "page": "product",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/aulstaw8l73kg8dwpgzpzt?form_factor=mobile",
+    "score": "58",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=5590&LCP=10531&TBT=104&CLS=0&SI=7231&TTI=10558&device=mobile&version=13.6.0",
+    "blocking": "Render-blocking requests —Est savings of 2,870 ms\":"
+  },
+  {
+    "page": "policy",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-privacy-policy/y8gvceledz61o2d6xl3v5f?form_factor=mobile",
+    "score": "93",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1389&LCP=1389&TBT=299&CLS=0&SI=2669&TTI=6278&device=mobile&version=13.6.0",
+    "blocking": "Render-blocking requests —Est savings of 730 ms\":"
+  },
+  {
+    "page": "account",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-my-account/mhm96q59hhzby3cx0on2zv?form_factor=mobile",
+    "score": "97",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1688&LCP=1688&TBT=140&CLS=0&SI=3103&TTI=6608&device=mobile&version=13.6.0",
+    "blocking": "Render-blocking requests —Est savings of 480 ms\":"
+  }
+]

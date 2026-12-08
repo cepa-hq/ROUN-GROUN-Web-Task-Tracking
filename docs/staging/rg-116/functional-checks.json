@@ -1,0 +1,21 @@
+{
+  "version": "1.4.3",
+  "browser_checks": {
+    "mobile_search": "Query bands returned the resistance-band result; dialog closed.",
+    "cart": "Empty cart panel opened and closed. No cart contents changed.",
+    "signed_in_orders": "Loaded seven status categories without horizontal overflow at phone width. No order record changed.",
+    "gallery": "Photo 2 and GREEN colour selection settled correctly; images completed; loading state cleared.",
+    "checkout": "Empty-cart view only; no order or payment submitted."
+  },
+  "source_readback": "Both final live files matched snapshots ignoring terminal newlines.",
+  "php_checks": {
+    "syntax": 2,
+    "behavior": 74,
+    "passed": true
+  },
+  "site_health_last_measured": {
+    "good": 20,
+    "recommended": 4,
+    "critical": 0
+  }
+}
