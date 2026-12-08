@@ -1,0 +1,997 @@
+{
+  "date_ist": "2026-12-08",
+  "staging_performance_release": "1.5.6",
+  "source_sha256": {
+    "before": "7c95ed13345698fc840b0e4e67109f05a89203ec7bb4993542a847b7e4fff736",
+    "after": "37ae457cb160376f6fac12169f7808e84d2ef01d3ce394f7288895cfab76263a"
+  },
+  "baseline_mobile_drop_set_pin": {
+    "production": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/tpqhel9d7ufvrl3nxtz014?form_factor=mobile",
+      "performance_score": 75,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 2146,
+      "lcp_ms": 2476,
+      "speed_index_ms": 7936,
+      "tbt_ms": 501,
+      "cls": 0.05,
+      "document_latency_flag": true,
+      "render_blocking_flag": true,
+      "audit_opportunities": [
+        "- generic \"Document request latency \u2014Est savings of 570 ms\":",
+        "- generic \"Render-blocking requests \u2014Est savings of 1,210 ms\":",
+        "- generic \"Improve image delivery \u2014Est savings of 215 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 44 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 238 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": []
+    },
+    "staging": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/akk1azsm4njihaxi6z1to9?form_factor=mobile",
+      "performance_score": 80,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 2225,
+      "lcp_ms": 2852,
+      "speed_index_ms": 4126,
+      "tbt_ms": 413,
+      "cls": 0.05,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Improve image delivery \u2014Est savings of 340 KiB\":",
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 47 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 42 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 350 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": []
+    }
+  },
+  "comparison_before_staging_tracking_isolation": {
+    "Drop-Set Pin": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/rtb50x87fub6w74558e5vp?form_factor=mobile",
+      "performance_score": 89,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 1429,
+      "lcp_ms": 1727,
+      "speed_index_ms": 4122,
+      "tbt_ms": 348,
+      "cls": 0.05,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Improve image delivery \u2014Est savings of 340 KiB\":",
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 98 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 44 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 237 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        1539,
+        26403,
+        28675,
+        28675,
+        28675,
+        28703,
+        28703,
+        28679
+      ]
+    },
+    "Resistance Bands": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/idvzcb1encoyzwbzcc074k?form_factor=mobile",
+      "performance_score": 92,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 1420,
+      "lcp_ms": 1801,
+      "speed_index_ms": 3737,
+      "tbt_ms": 249,
+      "cls": 0.05,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 75 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 259 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 44 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 351 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        1667,
+        24491,
+        24491,
+        24543,
+        24543,
+        24491,
+        24491,
+        24491
+      ]
+    },
+    "Liquid Chalk": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/dstmvsx706baf09cqqjhgz?form_factor=mobile",
+      "performance_score": 90,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 1764,
+      "lcp_ms": 1822,
+      "speed_index_ms": 6495,
+      "tbt_ms": 185,
+      "cls": 0.0,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 61 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 180 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 238 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 44 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        1659,
+        1659,
+        1659,
+        1659,
+        23491,
+        23435,
+        23419,
+        23383
+      ]
+    }
+  },
+  "staging_mobile": {
+    "Drop-Set Pin": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/b1nxzbry9gpcsxtl2cf3fh?form_factor=mobile",
+      "performance_score": 94,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 1415,
+      "lcp_ms": 2701,
+      "speed_index_ms": 3536,
+      "tbt_ms": 0,
+      "cls": 0.05,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 56 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 14 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 10 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        25855,
+        26579,
+        28499,
+        28695,
+        28663,
+        28663,
+        28643,
+        28695
+      ]
+    },
+    "Resistance Bands": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/j2t03h62g0srmva2qmqb0x?form_factor=mobile",
+      "performance_score": 98,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 1405,
+      "lcp_ms": 2028,
+      "speed_index_ms": 2822,
+      "tbt_ms": 0,
+      "cls": 0.05,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 99 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 10 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        19451,
+        21803,
+        24503,
+        24519,
+        24515,
+        24479,
+        24479,
+        24507
+      ]
+    },
+    "Liquid Chalk": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/f5rbauo0o4dwxgippmw3a3?form_factor=mobile",
+      "performance_score": 99,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 1282,
+      "lcp_ms": 1652,
+      "speed_index_ms": 2907,
+      "tbt_ms": 8,
+      "cls": 0.05,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 21 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 11 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        20663,
+        23207,
+        23467,
+        23435,
+        23435,
+        23435,
+        23403,
+        23439
+      ]
+    },
+    "Safety Whistle": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/dhmoe9ks63w648094yiksk?form_factor=mobile",
+      "performance_score": 98,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 1245,
+      "lcp_ms": 2326,
+      "speed_index_ms": 1903,
+      "tbt_ms": 0,
+      "cls": 0.05,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 56 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 11 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        12163,
+        23571,
+        23571,
+        23523,
+        23459,
+        23459,
+        23459,
+        23495
+      ]
+    },
+    "Camping Stove": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/sr886pqoh6ifoxfd5wacz1?form_factor=mobile",
+      "performance_score": 98,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 1417,
+      "lcp_ms": 1876,
+      "speed_index_ms": 2569,
+      "tbt_ms": 2,
+      "cls": 0.05,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Improve image delivery \u2014Est savings of 40 KiB\":",
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 64 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 10 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        1659,
+        25843,
+        25767,
+        25767,
+        25715,
+        25715,
+        25715,
+        25707
+      ]
+    },
+    "Beach Tote": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/2ct72rf5xlbhoc5nagkqpm?form_factor=mobile",
+      "performance_score": 94,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 1267,
+      "lcp_ms": 2946,
+      "speed_index_ms": 2401,
+      "tbt_ms": 0,
+      "cls": 0.05,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 54 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 10 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        1667,
+        21295,
+        21295,
+        21247,
+        21199,
+        21199,
+        21199,
+        21195
+      ]
+    }
+  },
+  "staging_desktop": {
+    "Drop-Set Pin": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/b1nxzbry9gpcsxtl2cf3fh?form_factor=desktop",
+      "performance_score": 100,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 365,
+      "lcp_ms": 582,
+      "speed_index_ms": 942,
+      "tbt_ms": 0,
+      "cls": 0.04,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Improve image delivery \u2014Est savings of 19 KiB\":",
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 58 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 10 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        34539,
+        35599,
+        35995,
+        35975,
+        35975,
+        35967,
+        35967,
+        35999
+      ]
+    },
+    "Resistance Bands": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/j2t03h62g0srmva2qmqb0x?form_factor=desktop",
+      "performance_score": 100,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 372,
+      "lcp_ms": 409,
+      "speed_index_ms": 981,
+      "tbt_ms": 0,
+      "cls": 0.04,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 98 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 10 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        30179,
+        29719,
+        30623,
+        30603,
+        30615,
+        30615,
+        30591,
+        30623
+      ]
+    },
+    "Liquid Chalk": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/f5rbauo0o4dwxgippmw3a3?form_factor=desktop",
+      "performance_score": 99,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 389,
+      "lcp_ms": 415,
+      "speed_index_ms": 756,
+      "tbt_ms": 0,
+      "cls": 0.07,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 21 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 11 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        29651,
+        29815,
+        30347,
+        30307,
+        30327,
+        30291,
+        30291,
+        30311
+      ]
+    },
+    "Safety Whistle": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/dhmoe9ks63w648094yiksk?form_factor=desktop",
+      "performance_score": 100,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 344,
+      "lcp_ms": 520,
+      "speed_index_ms": 723,
+      "tbt_ms": 0,
+      "cls": 0.04,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 57 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 11 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        1811,
+        29955,
+        29955,
+        30023,
+        30023,
+        29967,
+        29967,
+        29991
+      ]
+    },
+    "Camping Stove": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/sr886pqoh6ifoxfd5wacz1?form_factor=desktop",
+      "performance_score": 100,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 390,
+      "lcp_ms": 441,
+      "speed_index_ms": 787,
+      "tbt_ms": 0,
+      "cls": 0.04,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 21 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 18 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 10 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        1811,
+        32691,
+        32655,
+        32651,
+        32611,
+        32611,
+        32611,
+        32611
+      ]
+    },
+    "Beach Tote": {
+      "report_url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/2ct72rf5xlbhoc5nagkqpm?form_factor=desktop",
+      "performance_score": 100,
+      "lighthouse_version": "13.7.0",
+      "fcp_ms": 368,
+      "lcp_ms": 644,
+      "speed_index_ms": 712,
+      "tbt_ms": 0,
+      "cls": 0.04,
+      "document_latency_flag": false,
+      "render_blocking_flag": false,
+      "audit_opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 57 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 10 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ],
+      "filmstrip_data_url_lengths": [
+        20711,
+        28475,
+        28491,
+        28483,
+        28483,
+        28467,
+        28467,
+        28455
+      ]
+    }
+  },
+  "baseline_http": [
+    {
+      "host": "roungroun.com",
+      "page": "Drop-Set Pin",
+      "sample": 0,
+      "compressed_bytes": 86520,
+      "head_bytes": 38537
+    },
+    {
+      "host": "roungroun.com",
+      "page": "Drop-Set Pin",
+      "sample": 1,
+      "compressed_bytes": 86520,
+      "head_bytes": 38537
+    },
+    {
+      "host": "roungroun.com",
+      "page": "Drop-Set Pin",
+      "sample": 2,
+      "compressed_bytes": 86520,
+      "head_bytes": 38537
+    },
+    {
+      "host": "testarea.roungroun.com",
+      "page": "Drop-Set Pin",
+      "sample": 0,
+      "compressed_bytes": 263149,
+      "head_bytes": 495699
+    },
+    {
+      "host": "testarea.roungroun.com",
+      "page": "Drop-Set Pin",
+      "sample": 1,
+      "compressed_bytes": 263149,
+      "head_bytes": 495699
+    },
+    {
+      "host": "testarea.roungroun.com",
+      "page": "Drop-Set Pin",
+      "sample": 2,
+      "compressed_bytes": 263149,
+      "head_bytes": 495699
+    },
+    {
+      "host": "roungroun.com",
+      "page": "Resistance Bands",
+      "sample": 0,
+      "compressed_bytes": 71922,
+      "head_bytes": 39714
+    },
+    {
+      "host": "roungroun.com",
+      "page": "Resistance Bands",
+      "sample": 1,
+      "compressed_bytes": 71922,
+      "head_bytes": 39714
+    },
+    {
+      "host": "roungroun.com",
+      "page": "Resistance Bands",
+      "sample": 2,
+      "compressed_bytes": 71922,
+      "head_bytes": 39714
+    },
+    {
+      "host": "testarea.roungroun.com",
+      "page": "Resistance Bands",
+      "sample": 0,
+      "compressed_bytes": 242166,
+      "head_bytes": 496876
+    },
+    {
+      "host": "testarea.roungroun.com",
+      "page": "Resistance Bands",
+      "sample": 1,
+      "compressed_bytes": 242166,
+      "head_bytes": 496876
+    },
+    {
+      "host": "testarea.roungroun.com",
+      "page": "Resistance Bands",
+      "sample": 2,
+      "compressed_bytes": 242166,
+      "head_bytes": 496876
+    },
+    {
+      "host": "roungroun.com",
+      "page": "Liquid Chalk",
+      "sample": 0,
+      "compressed_bytes": 62061,
+      "head_bytes": 40362
+    },
+    {
+      "host": "roungroun.com",
+      "page": "Liquid Chalk",
+      "sample": 1,
+      "compressed_bytes": 62061,
+      "head_bytes": 40362
+    },
+    {
+      "host": "roungroun.com",
+      "page": "Liquid Chalk",
+      "sample": 2,
+      "compressed_bytes": 62061,
+      "head_bytes": 40362
+    },
+    {
+      "host": "testarea.roungroun.com",
+      "page": "Liquid Chalk",
+      "sample": 0,
+      "compressed_bytes": 229833,
+      "head_bytes": 497533
+    },
+    {
+      "host": "testarea.roungroun.com",
+      "page": "Liquid Chalk",
+      "sample": 1,
+      "compressed_bytes": 229833,
+      "head_bytes": 497533
+    },
+    {
+      "host": "testarea.roungroun.com",
+      "page": "Liquid Chalk",
+      "sample": 2,
+      "compressed_bytes": 229833,
+      "head_bytes": 497533
+    }
+  ],
+  "staging_http": [
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+      "run": 0,
+      "encoding": "br",
+      "ls_cache": "miss",
+      "edge_cache": "MISS",
+      "edge_origin_seconds": "0.980",
+      "ttl_header": null,
+      "head_bytes": 180739,
+      "html_bytes": 466366,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 14,
+      "frames_with_600": 14,
+      "uses_native_variation_ajax": false,
+      "deferred_frames": 12,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 107082,
+      "redirects": 0
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+      "run": 1,
+      "encoding": "br",
+      "ls_cache": "hit",
+      "edge_cache": "HIT",
+      "edge_origin_seconds": null,
+      "ttl_header": null,
+      "head_bytes": 180739,
+      "html_bytes": 466366,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 14,
+      "frames_with_600": 14,
+      "uses_native_variation_ajax": false,
+      "deferred_frames": 12,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 107082,
+      "redirects": 0
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+      "run": 0,
+      "encoding": "br",
+      "ls_cache": "miss",
+      "edge_cache": "MISS",
+      "edge_origin_seconds": "0.527",
+      "ttl_header": null,
+      "head_bytes": 180457,
+      "html_bytes": 357459,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 6,
+      "frames_with_600": 6,
+      "uses_native_variation_ajax": false,
+      "deferred_frames": 5,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 93248,
+      "redirects": 0
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+      "run": 1,
+      "encoding": "br",
+      "ls_cache": "hit",
+      "edge_cache": "HIT",
+      "edge_origin_seconds": null,
+      "ttl_header": null,
+      "head_bytes": 180457,
+      "html_bytes": 357459,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 6,
+      "frames_with_600": 6,
+      "uses_native_variation_ajax": false,
+      "deferred_frames": 5,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 93248,
+      "redirects": 0
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+      "run": 0,
+      "encoding": "br",
+      "ls_cache": "miss",
+      "edge_cache": "MISS",
+      "edge_origin_seconds": "0.822",
+      "ttl_header": null,
+      "head_bytes": 181156,
+      "html_bytes": 363574,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 8,
+      "frames_with_600": 8,
+      "uses_native_variation_ajax": false,
+      "deferred_frames": 7,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 95347,
+      "redirects": 0
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+      "run": 1,
+      "encoding": "br",
+      "ls_cache": "hit",
+      "edge_cache": "MISS",
+      "edge_origin_seconds": "0.076",
+      "ttl_header": null,
+      "head_bytes": 181156,
+      "html_bytes": 363574,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 8,
+      "frames_with_600": 8,
+      "uses_native_variation_ajax": false,
+      "deferred_frames": 7,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 95347,
+      "redirects": 0
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+      "run": 0,
+      "encoding": "br",
+      "ls_cache": "miss",
+      "edge_cache": "MISS",
+      "edge_origin_seconds": "0.795",
+      "ttl_header": null,
+      "head_bytes": 180685,
+      "html_bytes": 496574,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 14,
+      "frames_with_600": 14,
+      "uses_native_variation_ajax": false,
+      "deferred_frames": 12,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 108782,
+      "redirects": 0
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+      "run": 1,
+      "encoding": "br",
+      "ls_cache": "miss",
+      "edge_cache": "MISS",
+      "edge_origin_seconds": "0.229",
+      "ttl_header": null,
+      "head_bytes": 180685,
+      "html_bytes": 496574,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 14,
+      "frames_with_600": 14,
+      "uses_native_variation_ajax": false,
+      "deferred_frames": 12,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 108782,
+      "redirects": 0
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+      "run": 0,
+      "encoding": "br",
+      "ls_cache": "hit",
+      "edge_cache": "MISS",
+      "edge_origin_seconds": "0.074",
+      "ttl_header": null,
+      "head_bytes": 179232,
+      "html_bytes": 403274,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 14,
+      "frames_with_600": 14,
+      "uses_native_variation_ajax": true,
+      "deferred_frames": 12,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 110530,
+      "redirects": 0
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+      "run": 1,
+      "encoding": "br",
+      "ls_cache": "hit",
+      "edge_cache": "HIT",
+      "edge_origin_seconds": null,
+      "ttl_header": null,
+      "head_bytes": 179232,
+      "html_bytes": 403274,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 14,
+      "frames_with_600": 14,
+      "uses_native_variation_ajax": true,
+      "deferred_frames": 12,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 110530,
+      "redirects": 0
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+      "run": 0,
+      "encoding": "br",
+      "ls_cache": "miss",
+      "edge_cache": "MISS",
+      "edge_origin_seconds": "4.120",
+      "ttl_header": null,
+      "head_bytes": 180900,
+      "html_bytes": 363102,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 8,
+      "frames_with_600": 8,
+      "uses_native_variation_ajax": false,
+      "deferred_frames": 7,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 95705,
+      "redirects": 0
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+      "run": 1,
+      "encoding": "br",
+      "ls_cache": "hit",
+      "edge_cache": "HIT",
+      "edge_origin_seconds": null,
+      "ttl_header": null,
+      "head_bytes": 180900,
+      "html_bytes": 363102,
+      "blocking_external_scripts": [],
+      "image_preload_matches_first": true,
+      "gallery_frames": 8,
+      "frames_with_600": 8,
+      "uses_native_variation_ajax": false,
+      "deferred_frames": 7,
+      "dashicons_css": false,
+      "google_ads_embed": false,
+      "google_live_container": false,
+      "duplicate_product_font_url": false,
+      "status": 200,
+      "compressed_bytes": 95705,
+      "redirects": 0
+    }
+  ],
+  "staging_followup_cache": [
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+      "encoding": "br",
+      "edge": "HIT",
+      "litespeed": "hit",
+      "upstream_seconds": null
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+      "encoding": "br",
+      "edge": "MISS",
+      "litespeed": "hit",
+      "upstream_seconds": "0.217"
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+      "encoding": "br",
+      "edge": "MISS",
+      "litespeed": "miss",
+      "upstream_seconds": "0.203"
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+      "encoding": "br",
+      "edge": "HIT",
+      "litespeed": "hit",
+      "upstream_seconds": null
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+      "encoding": "br",
+      "edge": "MISS",
+      "litespeed": "hit",
+      "upstream_seconds": "0.209"
+    },
+    {
+      "url": "https://testarea.roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+      "encoding": "br",
+      "edge": "MISS",
+      "litespeed": "hit",
+      "upstream_seconds": "0.230"
+    }
+  ],
+  "layout_earlier_1_5_1": {
+    "checks": 54,
+    "http_200": 54,
+    "without_horizontal_overflow": 54,
+    "widths_px": [
+      390,
+      1280
+    ]
+  },
+  "live_gallery_on_final_release": {
+    "initialSquare": {
+      "gallerySpace": true,
+      "height": 606.59375,
+      "ratio": "1 / 1",
+      "shopTitle": "Roun Groun Drop-Set Pin for Weight-Stack Machines",
+      "width": 606.59375
+    },
+    "colorChange": {
+      "active": "ROUNGROUN_DROP-SET-PIN_GREEN-COLOUR_TP-750x750.webp",
+      "activeDeferred": false,
+      "activeLoaded": true,
+      "adsEmbeds": 0,
+      "dashicons": true,
+      "deferred": 6,
+      "frameCount": 7,
+      "galleryPatch": true,
+      "variantReady": true,
+      "width": 1348,
+      "zoom": true
+    },
+    "keyboardSlide": {
+      "active": "ROUNGROUN_DROP-SET-PIN_GREEN-COLOUR_3-750x750.webp",
+      "activeDeferred": false,
+      "activeLoaded": true,
+      "adsEmbeds": 0,
+      "dashicons": true,
+      "deferred": 5,
+      "frameCount": 7,
+      "galleryPatch": true,
+      "variantReady": true,
+      "width": 1348,
+      "zoom": true
+    }
+  },
+  "signed_in_orders_on_final_release": {
+    "route_seen": true,
+    "signed_in": true,
+    "custom_orders_template": true,
+    "horizontal_overflow": false
+  },
+  "local_regression_assertions": 92
+}
