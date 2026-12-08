@@ -1,0 +1,2220 @@
+[
+  {
+    "label": "Home #17",
+    "url": "https://testarea.roungroun.com/",
+    "effective_url": "https://testarea.roungroun.com/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 983,
+    "domcontentloaded_ms": 1556,
+    "load_ms": 1559,
+    "fcp_ms": 1772,
+    "requests": 107,
+    "transfer_bytes": 83017,
+    "decoded_resource_bytes": 3352201,
+    "overflow": false,
+    "html_bytes": 655954,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Shop #6",
+    "url": "https://testarea.roungroun.com/shop/",
+    "effective_url": "https://testarea.roungroun.com/shop/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 687,
+    "domcontentloaded_ms": 972,
+    "load_ms": 976,
+    "fcp_ms": 0,
+    "requests": 110,
+    "transfer_bytes": 18003,
+    "decoded_resource_bytes": 3302494,
+    "overflow": false,
+    "html_bytes": 591688,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Search",
+    "url": "https://testarea.roungroun.com/?s=bands&post_type=product&rghc_results=1",
+    "effective_url": "https://testarea.roungroun.com/?s=bands&post_type=product&rghc_results=1",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 639,
+    "domcontentloaded_ms": 1053,
+    "load_ms": 1055,
+    "fcp_ms": 0,
+    "requests": 105,
+    "transfer_bytes": 3958,
+    "decoded_resource_bytes": 3286462,
+    "overflow": false,
+    "html_bytes": 540969,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Natural Latex Resistance Bands, Set of 5 #1099",
+    "url": "https://testarea.roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 798,
+    "domcontentloaded_ms": 1173,
+    "load_ms": 1223,
+    "fcp_ms": 0,
+    "requests": 137,
+    "transfer_bytes": 57709,
+    "decoded_resource_bytes": 3894223,
+    "overflow": false,
+    "html_bytes": 873502,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "About #20",
+    "url": "https://testarea.roungroun.com/about-roun-groun/",
+    "effective_url": "https://testarea.roungroun.com/about-roun-groun/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 688,
+    "domcontentloaded_ms": 1096,
+    "load_ms": 1140,
+    "fcp_ms": 0,
+    "requests": 108,
+    "transfer_bytes": 308361,
+    "decoded_resource_bytes": 3661948,
+    "overflow": false,
+    "html_bytes": 504772,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "About New #1445",
+    "url": "https://testarea.roungroun.com/about/",
+    "effective_url": "https://testarea.roungroun.com/about-roun-groun/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 685,
+    "domcontentloaded_ms": 930,
+    "load_ms": 936,
+    "fcp_ms": 0,
+    "requests": 109,
+    "transfer_bytes": 3698,
+    "decoded_resource_bytes": 3689143,
+    "overflow": false,
+    "html_bytes": 504812,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Cancellation request #1517",
+    "url": "https://testarea.roungroun.com/cancellation-request/",
+    "effective_url": "https://testarea.roungroun.com/cancellation-request/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 658,
+    "domcontentloaded_ms": 1028,
+    "load_ms": 1030,
+    "fcp_ms": 0,
+    "requests": 104,
+    "transfer_bytes": 5148,
+    "decoded_resource_bytes": 3293245,
+    "overflow": false,
+    "html_bytes": 687149,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Cart #7",
+    "url": "https://testarea.roungroun.com/cart/",
+    "effective_url": "https://testarea.roungroun.com/cart/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 572,
+    "domcontentloaded_ms": 1018,
+    "load_ms": 1020,
+    "fcp_ms": 0,
+    "requests": 107,
+    "transfer_bytes": 31849,
+    "decoded_resource_bytes": 3399604,
+    "overflow": false,
+    "html_bytes": 653047,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Checkout #8",
+    "url": "https://testarea.roungroun.com/checkout/",
+    "effective_url": "https://testarea.roungroun.com/checkout/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 613,
+    "domcontentloaded_ms": 1083,
+    "load_ms": 2239,
+    "fcp_ms": 0,
+    "requests": 96,
+    "transfer_bytes": 76396,
+    "decoded_resource_bytes": 3211636,
+    "overflow": false,
+    "html_bytes": 562536,
+    "footer_fonts": []
+  },
+  {
+    "label": "Contact #22",
+    "url": "https://testarea.roungroun.com/contact/",
+    "effective_url": "https://testarea.roungroun.com/contact/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 695,
+    "domcontentloaded_ms": 1084,
+    "load_ms": 1155,
+    "fcp_ms": 0,
+    "requests": 110,
+    "transfer_bytes": 105916,
+    "decoded_resource_bytes": 3490171,
+    "overflow": false,
+    "html_bytes": 506224,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "My account #9",
+    "url": "https://testarea.roungroun.com/my-account/",
+    "effective_url": "https://testarea.roungroun.com/my-account/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 659,
+    "domcontentloaded_ms": 994,
+    "load_ms": 996,
+    "fcp_ms": 0,
+    "requests": 111,
+    "transfer_bytes": 10922,
+    "decoded_resource_bytes": 3421989,
+    "overflow": false,
+    "html_bytes": 839566,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Privacy Policy #509",
+    "url": "https://testarea.roungroun.com/privacy-policy/",
+    "effective_url": "https://testarea.roungroun.com/privacy-policy/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 679,
+    "domcontentloaded_ms": 890,
+    "load_ms": 892,
+    "fcp_ms": 0,
+    "requests": 104,
+    "transfer_bytes": 3674,
+    "decoded_resource_bytes": 3350850,
+    "overflow": false,
+    "html_bytes": 484451,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Refund and Returns Policy #10",
+    "url": "https://testarea.roungroun.com/refund-returns/",
+    "effective_url": "https://testarea.roungroun.com/refund-returns/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 611,
+    "domcontentloaded_ms": 851,
+    "load_ms": 853,
+    "fcp_ms": 0,
+    "requests": 104,
+    "transfer_bytes": 3675,
+    "decoded_resource_bytes": 3350844,
+    "overflow": false,
+    "html_bytes": 484555,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Return request #1518",
+    "url": "https://testarea.roungroun.com/return-request/",
+    "effective_url": "https://testarea.roungroun.com/return-request/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 718,
+    "domcontentloaded_ms": 962,
+    "load_ms": 964,
+    "fcp_ms": 0,
+    "requests": 104,
+    "transfer_bytes": 3689,
+    "decoded_resource_bytes": 3293248,
+    "overflow": false,
+    "html_bytes": 687214,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Drop-Set Pin for Weight-Stack Machines #77",
+    "url": "https://testarea.roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 283,
+    "domcontentloaded_ms": 593,
+    "load_ms": 597,
+    "fcp_ms": 0,
+    "requests": 142,
+    "transfer_bytes": 7564,
+    "decoded_resource_bytes": 4315522,
+    "overflow": false,
+    "html_bytes": 1026011,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Liquid Chalk, 50 ml #938",
+    "url": "https://testarea.roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 1128,
+    "domcontentloaded_ms": 1443,
+    "load_ms": 1520,
+    "fcp_ms": 0,
+    "requests": 144,
+    "transfer_bytes": 341334,
+    "decoded_resource_bytes": 4255712,
+    "overflow": false,
+    "html_bytes": 779219,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Portable Butane Camping Stove #1197",
+    "url": "https://testarea.roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 3466,
+    "domcontentloaded_ms": 3880,
+    "load_ms": 4733,
+    "fcp_ms": 0,
+    "requests": 143,
+    "transfer_bytes": 520218,
+    "decoded_resource_bytes": 4388360,
+    "overflow": false,
+    "html_bytes": 905021,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Semi-Transparent PVC Tote Bag, White #1063",
+    "url": "https://testarea.roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 1166,
+    "domcontentloaded_ms": 1490,
+    "load_ms": 1566,
+    "fcp_ms": 0,
+    "requests": 145,
+    "transfer_bytes": 509847,
+    "decoded_resource_bytes": 4392162,
+    "overflow": false,
+    "html_bytes": 779048,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Titanium Safety Whistle with Reflective Lanyard #1044",
+    "url": "https://testarea.roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 1094,
+    "domcontentloaded_ms": 1469,
+    "load_ms": 1504,
+    "fcp_ms": 0,
+    "requests": 142,
+    "transfer_bytes": 411341,
+    "decoded_resource_bytes": 4322453,
+    "overflow": false,
+    "html_bytes": 772415,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Shipping policy #520",
+    "url": "https://testarea.roungroun.com/shipping-policy/",
+    "effective_url": "https://testarea.roungroun.com/shipping-policy/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 675,
+    "domcontentloaded_ms": 972,
+    "load_ms": 974,
+    "fcp_ms": 0,
+    "requests": 105,
+    "transfer_bytes": 4651,
+    "decoded_resource_bytes": 3352430,
+    "overflow": false,
+    "html_bytes": 484140,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Terms and Conditions #212",
+    "url": "https://testarea.roungroun.com/terms-and-conditions/",
+    "effective_url": "https://testarea.roungroun.com/terms-and-conditions/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 755,
+    "domcontentloaded_ms": 1006,
+    "load_ms": 1008,
+    "fcp_ms": 0,
+    "requests": 104,
+    "transfer_bytes": 3673,
+    "decoded_resource_bytes": 3350838,
+    "overflow": false,
+    "html_bytes": 497500,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Wishlist #286",
+    "url": "https://testarea.roungroun.com/wishlist/",
+    "effective_url": "https://testarea.roungroun.com/wishlist/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 761,
+    "domcontentloaded_ms": 994,
+    "load_ms": 996,
+    "fcp_ms": 0,
+    "requests": 110,
+    "transfer_bytes": 3971,
+    "decoded_resource_bytes": 3503254,
+    "overflow": false,
+    "html_bytes": 785752,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Category: Uncategorized",
+    "url": "https://testarea.roungroun.com/product-category/uncategorized/",
+    "effective_url": "https://testarea.roungroun.com/product-category/uncategorized/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 723,
+    "domcontentloaded_ms": 944,
+    "load_ms": 948,
+    "fcp_ms": 0,
+    "requests": 103,
+    "transfer_bytes": 3670,
+    "decoded_resource_bytes": 3286470,
+    "overflow": false,
+    "html_bytes": 538780,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Category: Camping and outdoor essentials",
+    "url": "https://testarea.roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+    "effective_url": "https://testarea.roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 691,
+    "domcontentloaded_ms": 909,
+    "load_ms": 912,
+    "fcp_ms": 0,
+    "requests": 107,
+    "transfer_bytes": 3980,
+    "decoded_resource_bytes": 3394532,
+    "overflow": false,
+    "html_bytes": 568354,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Category: Gym Tools & Equipments",
+    "url": "https://testarea.roungroun.com/product-category/gym-tools-equipments/",
+    "effective_url": "https://testarea.roungroun.com/product-category/gym-tools-equipments/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 859,
+    "domcontentloaded_ms": 1095,
+    "load_ms": 1098,
+    "fcp_ms": 0,
+    "requests": 107,
+    "transfer_bytes": 4016,
+    "decoded_resource_bytes": 3401247,
+    "overflow": false,
+    "html_bytes": 565508,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Category: Home Gym Essentials",
+    "url": "https://testarea.roungroun.com/product-category/home-gym-essentials/",
+    "effective_url": "https://testarea.roungroun.com/product-category/home-gym-essentials/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 641,
+    "domcontentloaded_ms": 864,
+    "load_ms": 868,
+    "fcp_ms": 0,
+    "requests": 105,
+    "transfer_bytes": 3989,
+    "decoded_resource_bytes": 3315754,
+    "overflow": false,
+    "html_bytes": 549576,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Category: Sportswear",
+    "url": "https://testarea.roungroun.com/product-category/sportswear-sportsgear-activewear/",
+    "effective_url": "https://testarea.roungroun.com/product-category/sportswear-sportsgear-activewear/",
+    "width": 390,
+    "status": 200,
+    "ttfb_ms": 270,
+    "domcontentloaded_ms": 461,
+    "load_ms": 467,
+    "fcp_ms": 0,
+    "requests": 103,
+    "transfer_bytes": 3673,
+    "decoded_resource_bytes": 3286486,
+    "overflow": false,
+    "html_bytes": 539530,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "38px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "11px",
+        "weight": "400",
+        "lineHeight": "16.5px"
+      }
+    ]
+  },
+  {
+    "label": "Home #17",
+    "url": "https://testarea.roungroun.com/",
+    "effective_url": "https://testarea.roungroun.com/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 268,
+    "domcontentloaded_ms": 612,
+    "load_ms": 626,
+    "fcp_ms": 0,
+    "requests": 117,
+    "transfer_bytes": 27015,
+    "decoded_resource_bytes": 3610223,
+    "overflow": false,
+    "html_bytes": 655982,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Shop #6",
+    "url": "https://testarea.roungroun.com/shop/",
+    "effective_url": "https://testarea.roungroun.com/shop/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 268,
+    "domcontentloaded_ms": 466,
+    "load_ms": 470,
+    "fcp_ms": 0,
+    "requests": 110,
+    "transfer_bytes": 3999,
+    "decoded_resource_bytes": 3509262,
+    "overflow": false,
+    "html_bytes": 591698,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Search",
+    "url": "https://testarea.roungroun.com/?s=bands&post_type=product&rghc_results=1",
+    "effective_url": "https://testarea.roungroun.com/?s=bands&post_type=product&rghc_results=1",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 637,
+    "domcontentloaded_ms": 853,
+    "load_ms": 855,
+    "fcp_ms": 0,
+    "requests": 105,
+    "transfer_bytes": 3982,
+    "decoded_resource_bytes": 3286492,
+    "overflow": false,
+    "html_bytes": 540998,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Natural Latex Resistance Bands, Set of 5 #1099",
+    "url": "https://testarea.roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 274,
+    "domcontentloaded_ms": 570,
+    "load_ms": 577,
+    "fcp_ms": 0,
+    "requests": 143,
+    "transfer_bytes": 7567,
+    "decoded_resource_bytes": 4264739,
+    "overflow": false,
+    "html_bytes": 873600,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "About #20",
+    "url": "https://testarea.roungroun.com/about-roun-groun/",
+    "effective_url": "https://testarea.roungroun.com/about-roun-groun/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 265,
+    "domcontentloaded_ms": 452,
+    "load_ms": 475,
+    "fcp_ms": 0,
+    "requests": 109,
+    "transfer_bytes": 3787,
+    "decoded_resource_bytes": 3689318,
+    "overflow": false,
+    "html_bytes": 504973,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "About New #1445",
+    "url": "https://testarea.roungroun.com/about/",
+    "effective_url": "https://testarea.roungroun.com/about-roun-groun/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 686,
+    "domcontentloaded_ms": 938,
+    "load_ms": 955,
+    "fcp_ms": 0,
+    "requests": 110,
+    "transfer_bytes": 3780,
+    "decoded_resource_bytes": 3749159,
+    "overflow": false,
+    "html_bytes": 504953,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Cancellation request #1517",
+    "url": "https://testarea.roungroun.com/cancellation-request/",
+    "effective_url": "https://testarea.roungroun.com/cancellation-request/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 634,
+    "domcontentloaded_ms": 852,
+    "load_ms": 855,
+    "fcp_ms": 0,
+    "requests": 104,
+    "transfer_bytes": 3671,
+    "decoded_resource_bytes": 3293244,
+    "overflow": false,
+    "html_bytes": 687130,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Cart #7",
+    "url": "https://testarea.roungroun.com/cart/",
+    "effective_url": "https://testarea.roungroun.com/cart/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 618,
+    "domcontentloaded_ms": 873,
+    "load_ms": 875,
+    "fcp_ms": 0,
+    "requests": 112,
+    "transfer_bytes": 3681,
+    "decoded_resource_bytes": 3399594,
+    "overflow": false,
+    "html_bytes": 653037,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Checkout #8",
+    "url": "https://testarea.roungroun.com/checkout/",
+    "effective_url": "https://testarea.roungroun.com/checkout/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 747,
+    "domcontentloaded_ms": 994,
+    "load_ms": 1366,
+    "fcp_ms": 1228,
+    "requests": 97,
+    "transfer_bytes": 3666,
+    "decoded_resource_bytes": 3211588,
+    "overflow": false,
+    "html_bytes": 562487,
+    "footer_fonts": []
+  },
+  {
+    "label": "Contact #22",
+    "url": "https://testarea.roungroun.com/contact/",
+    "effective_url": "https://testarea.roungroun.com/contact/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 274,
+    "domcontentloaded_ms": 531,
+    "load_ms": 538,
+    "fcp_ms": 0,
+    "requests": 110,
+    "transfer_bytes": 3690,
+    "decoded_resource_bytes": 3490161,
+    "overflow": false,
+    "html_bytes": 506234,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "My account #9",
+    "url": "https://testarea.roungroun.com/my-account/",
+    "effective_url": "https://testarea.roungroun.com/my-account/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 737,
+    "domcontentloaded_ms": 967,
+    "load_ms": 976,
+    "fcp_ms": 0,
+    "requests": 108,
+    "transfer_bytes": 3963,
+    "decoded_resource_bytes": 3386591,
+    "overflow": false,
+    "html_bytes": 839490,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Privacy Policy #509",
+    "url": "https://testarea.roungroun.com/privacy-policy/",
+    "effective_url": "https://testarea.roungroun.com/privacy-policy/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 268,
+    "domcontentloaded_ms": 468,
+    "load_ms": 501,
+    "fcp_ms": 0,
+    "requests": 104,
+    "transfer_bytes": 3748,
+    "decoded_resource_bytes": 3350987,
+    "overflow": false,
+    "html_bytes": 484562,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Refund and Returns Policy #10",
+    "url": "https://testarea.roungroun.com/refund-returns/",
+    "effective_url": "https://testarea.roungroun.com/refund-returns/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 287,
+    "domcontentloaded_ms": 552,
+    "load_ms": 560,
+    "fcp_ms": 0,
+    "requests": 104,
+    "transfer_bytes": 3758,
+    "decoded_resource_bytes": 3351002,
+    "overflow": false,
+    "html_bytes": 484717,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Return request #1518",
+    "url": "https://testarea.roungroun.com/return-request/",
+    "effective_url": "https://testarea.roungroun.com/return-request/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 802,
+    "domcontentloaded_ms": 996,
+    "load_ms": 1006,
+    "fcp_ms": 0,
+    "requests": 104,
+    "transfer_bytes": 3669,
+    "decoded_resource_bytes": 3293249,
+    "overflow": false,
+    "html_bytes": 687216,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Drop-Set Pin for Weight-Stack Machines #77",
+    "url": "https://testarea.roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-drop-set-pin-steel-construction/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 288,
+    "domcontentloaded_ms": 584,
+    "load_ms": 618,
+    "fcp_ms": 0,
+    "requests": 145,
+    "transfer_bytes": 7537,
+    "decoded_resource_bytes": 4286232,
+    "overflow": false,
+    "html_bytes": 1026572,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Liquid Chalk, 50 ml #938",
+    "url": "https://testarea.roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 272,
+    "domcontentloaded_ms": 614,
+    "load_ms": 619,
+    "fcp_ms": 0,
+    "requests": 148,
+    "transfer_bytes": 7550,
+    "decoded_resource_bytes": 4245095,
+    "overflow": false,
+    "html_bytes": 779263,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Portable Butane Camping Stove #1197",
+    "url": "https://testarea.roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 283,
+    "domcontentloaded_ms": 624,
+    "load_ms": 628,
+    "fcp_ms": 0,
+    "requests": 141,
+    "transfer_bytes": 7524,
+    "decoded_resource_bytes": 4322354,
+    "overflow": false,
+    "html_bytes": 903623,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Semi-Transparent PVC Tote Bag, White #1063",
+    "url": "https://testarea.roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 275,
+    "domcontentloaded_ms": 566,
+    "load_ms": 570,
+    "fcp_ms": 0,
+    "requests": 144,
+    "transfer_bytes": 7529,
+    "decoded_resource_bytes": 4337194,
+    "overflow": false,
+    "html_bytes": 779067,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Roun Groun Titanium Safety Whistle with Reflective Lanyard #1044",
+    "url": "https://testarea.roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+    "effective_url": "https://testarea.roungroun.com/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 282,
+    "domcontentloaded_ms": 604,
+    "load_ms": 609,
+    "fcp_ms": 0,
+    "requests": 139,
+    "transfer_bytes": 7555,
+    "decoded_resource_bytes": 4240690,
+    "overflow": false,
+    "html_bytes": 772361,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Shipping policy #520",
+    "url": "https://testarea.roungroun.com/shipping-policy/",
+    "effective_url": "https://testarea.roungroun.com/shipping-policy/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 271,
+    "domcontentloaded_ms": 485,
+    "load_ms": 496,
+    "fcp_ms": 0,
+    "requests": 105,
+    "transfer_bytes": 3694,
+    "decoded_resource_bytes": 3352452,
+    "overflow": false,
+    "html_bytes": 484181,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Terms and Conditions #212",
+    "url": "https://testarea.roungroun.com/terms-and-conditions/",
+    "effective_url": "https://testarea.roungroun.com/terms-and-conditions/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 279,
+    "domcontentloaded_ms": 489,
+    "load_ms": 517,
+    "fcp_ms": 0,
+    "requests": 105,
+    "transfer_bytes": 3749,
+    "decoded_resource_bytes": 3350995,
+    "overflow": false,
+    "html_bytes": 497631,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Wishlist #286",
+    "url": "https://testarea.roungroun.com/wishlist/",
+    "effective_url": "https://testarea.roungroun.com/wishlist/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 725,
+    "domcontentloaded_ms": 968,
+    "load_ms": 971,
+    "fcp_ms": 0,
+    "requests": 106,
+    "transfer_bytes": 3971,
+    "decoded_resource_bytes": 3333563,
+    "overflow": false,
+    "html_bytes": 785752,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Category: Uncategorized",
+    "url": "https://testarea.roungroun.com/product-category/uncategorized/",
+    "effective_url": "https://testarea.roungroun.com/product-category/uncategorized/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 275,
+    "domcontentloaded_ms": 515,
+    "load_ms": 519,
+    "fcp_ms": 0,
+    "requests": 103,
+    "transfer_bytes": 3673,
+    "decoded_resource_bytes": 3286479,
+    "overflow": false,
+    "html_bytes": 538798,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Category: Camping and outdoor essentials",
+    "url": "https://testarea.roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+    "effective_url": "https://testarea.roungroun.com/product-category/camping-outdoor-equipments-essentials/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 276,
+    "domcontentloaded_ms": 503,
+    "load_ms": 507,
+    "fcp_ms": 0,
+    "requests": 107,
+    "transfer_bytes": 26088,
+    "decoded_resource_bytes": 3334337,
+    "overflow": false,
+    "html_bytes": 568401,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Category: Gym Tools & Equipments",
+    "url": "https://testarea.roungroun.com/product-category/gym-tools-equipments/",
+    "effective_url": "https://testarea.roungroun.com/product-category/gym-tools-equipments/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 546,
+    "domcontentloaded_ms": 829,
+    "load_ms": 834,
+    "fcp_ms": 0,
+    "requests": 104,
+    "transfer_bytes": 3990,
+    "decoded_resource_bytes": 3286503,
+    "overflow": false,
+    "html_bytes": 565480,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Category: Home Gym Essentials",
+    "url": "https://testarea.roungroun.com/product-category/home-gym-essentials/",
+    "effective_url": "https://testarea.roungroun.com/product-category/home-gym-essentials/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 273,
+    "domcontentloaded_ms": 516,
+    "load_ms": 522,
+    "fcp_ms": 0,
+    "requests": 106,
+    "transfer_bytes": 13659,
+    "decoded_resource_bytes": 3295874,
+    "overflow": false,
+    "html_bytes": 549597,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  },
+  {
+    "label": "Category: Sportswear",
+    "url": "https://testarea.roungroun.com/product-category/sportswear-sportsgear-activewear/",
+    "effective_url": "https://testarea.roungroun.com/product-category/sportswear-sportsgear-activewear/",
+    "width": 1280,
+    "status": 200,
+    "ttfb_ms": 287,
+    "domcontentloaded_ms": 516,
+    "load_ms": 522,
+    "fcp_ms": 0,
+    "requests": 103,
+    "transfer_bytes": 3688,
+    "decoded_resource_bytes": 3286507,
+    "overflow": false,
+    "html_bytes": 539577,
+    "footer_fonts": [
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "50.6px",
+        "weight": "500",
+        "lineHeight": "0px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "13px",
+        "weight": "400",
+        "lineHeight": "21.45px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "19.8px"
+      },
+      {
+        "font": "RGFFooterGeist, Arial, sans-serif",
+        "size": "12px",
+        "weight": "400",
+        "lineHeight": "20.4px"
+      }
+    ]
+  }
+]
