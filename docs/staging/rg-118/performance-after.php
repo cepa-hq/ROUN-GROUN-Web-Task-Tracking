@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Roun Groun Performance
  * Description: Reversible font repairs, context-aware asset loading and identical-byte footer asset delivery. RG-19 / RG-41. Lightweight, validated customer journey tracking (RG-45).
- * Version: 1.5.4
+ * Version: 1.5.5
  * Requires PHP: 7.4
  * Author: Roun Groun
  * License: GPL-2.0-or-later
@@ -10,7 +10,7 @@
 defined('ABSPATH') || exit;
 
 final class RG_Performance {
-    const VERSION = '1.5.4';
+    const VERSION = '1.5.5';
     const HERO_ATTACHMENT = 1523;
     const GEIST_MEDIUM_HASH = 'e9902f087951c34c76324f70c454f86223f8426cbf3a540c16c930260b6742be';
 
@@ -20,6 +20,7 @@ final class RG_Performance {
         add_filter('pre_update_option_rank-math-options-general', array(__CLASS__, 'production_robots'));
         add_filter('option_kirki_downloaded_font_files', array(__CLASS__, 'font_paths'));
         add_action('wp', array(__CLASS__, 'staging_product_tags'), 5);
+        add_filter('woocommerce_gla_disable_gtag_tracking', array(__CLASS__, 'staging_ads'), 20);
         add_action('wp_enqueue_scripts', array(__CLASS__, 'unused_search'), PHP_INT_MAX);
         add_action('admin_post_rgperf_checks', array(__CLASS__, 'checks'));
         add_filter('do_shortcode_tag', array(__CLASS__, 'faststart_hero'), 20, 2);
@@ -36,10 +37,15 @@ final class RG_Performance {
         add_image_size('rg-product-600', 600, 600, false);
     }
 
-    /** Staging carries the live Google container and Ads tag. Keep the staging
-     * data layer and Merchant Center features without sending product visits to
-     * the live destinations. The guard does not change saved settings.
+    /** The staging clone still uses the production Ads destination. Google's
+     * integration checks this filter before WordPress resolves the route.
      */
+    public static function staging_ads($disabled) {
+        return $disabled || (wp_parse_url(home_url('/'), PHP_URL_HOST) === 'testarea.roungroun.com' &&
+            apply_filters('rgperf_isolate_staging_google_ads', true));
+    }
+
+    /** Keep GTM's data layer while suppressing the live container on staging products. */
     public static function staging_product_tags() {
         if (!function_exists('is_product') || !is_product() ||
             wp_parse_url(home_url('/'), PHP_URL_HOST) !== 'testarea.roungroun.com' ||
@@ -47,7 +53,6 @@ final class RG_Performance {
         $options = $GLOBALS['gtm4wp_options'] ?? array();
         if (strtoupper(trim($options['gtm-code'] ?? '')) === 'GTM-KL2B7P56') {
             $GLOBALS['gtm4wp_options']['gtm-code'] = '';
-            add_filter('woocommerce_gla_disable_gtag_tracking', '__return_true');
         }
     }
 
@@ -653,6 +658,31 @@ if((function(ctx,images){try{
 JS;
         $guard=str_replace('__RG_IMAGES__',$min?'i':'images',$guard);
         $js=str_replace($anchor,$anchor.$guard,$js);
+        $template_anchor = $min ? 'i.map((function(i){return wp.template("rtwpvg-slider-template")(i)}))' : "images.map(function (image) {\n          var template = wp.template('rtwpvg-slider-template');\n          return template(image);\n        })";
+        if (substr_count($js, $template_anchor) !== 1) return $src;
+        $template = <<<'JS'
+(function(ctx, images) {
+ const render = wp.template('rtwpvg-slider-template');
+ const ownedSlider = ctx.slider_enabled && !ctx.is_grid_layout && ctx._item[0].closest('.rgps-gallery-shell');
+ return images.map(function(image, index) {
+  const markup = render(image);
+  if (!ownedSlider || !index || !image.src || !image.gallery_thumbnail_src || image.rtwpvg_video_link || image.extra_params) return markup;
+  const fragment = document.createElement('template');
+  fragment.innerHTML = markup;
+  const node = fragment.content.querySelector('.rtwpvg-single-image-container img');
+  if (!node) return markup;
+  node.setAttribute('data-rg-gallery-src', node.getAttribute('src'));
+  node.setAttribute('data-rg-gallery-srcset', node.getAttribute('srcset') || '');
+  node.removeAttribute('srcset');
+  node.setAttribute('src', image.gallery_thumbnail_src);
+  node.setAttribute('loading', 'lazy');
+  node.setAttribute('decoding', 'async');
+  node.setAttribute('fetchpriority', 'low');
+  return fragment.innerHTML;
+ });
+})(this,__RG_IMAGES__)
+JS;
+        $js = str_replace($template_anchor, str_replace('__RG_IMAGES__', $min ? 'i' : 'images', $template), $js);
         $hash=hash('sha256',$js); $upload=wp_upload_dir(null,false);
         if (!empty($upload['error']) || empty($upload['basedir']) || empty($upload['baseurl'])) return $src;
         $dir=rtrim($upload['basedir'],'/').'/roun-groun-delivery';
@@ -729,20 +759,25 @@ document.querySelectorAll('.rgps-gallery-shell .rtwpvg-slider').forEach(function
         image.removeAttribute('data-rg-gallery-src');
         image.removeAttribute('data-rg-gallery-srcset');
     }
-    const images = slider.querySelectorAll('img[data-rg-gallery-src]');
-    if (!images.length) return;
-    if (!('IntersectionObserver' in window)) {
-        images.forEach(load);
-        return;
-    }
-    const observer = new IntersectionObserver(function(entries) {
+    const observer = 'IntersectionObserver' in window ? new IntersectionObserver(function(entries) {
         entries.forEach(function(entry) {
             if (!entry.isIntersecting || entry.intersectionRatio < 0.1) return;
             observer.unobserve(entry.target);
             load(entry.target);
         });
-    }, {root:slider, threshold:0.1});
-    images.forEach(function(image) { observer.observe(image); });
+    }, {root:slider, threshold:0.1}) : null;
+    function watch() {
+        if (observer) observer.disconnect();
+        slider.querySelectorAll('img[data-rg-gallery-src]').forEach(function(image) {
+            if (observer) observer.observe(image);
+            else load(image);
+        });
+    }
+    watch();
+    const wrapper = slider.querySelector('.swiper-wrapper');
+    if (wrapper && 'MutationObserver' in window) {
+        new MutationObserver(watch).observe(wrapper, {childList:true});
+    }
 });
 JS
             , array('id'=>'rg118-gallery-demand'));
