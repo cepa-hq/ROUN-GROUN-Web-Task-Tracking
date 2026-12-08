@@ -1,0 +1,26 @@
+[
+  {
+    "page": "contact",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-contact/ztjqsyiiis2m1lxl5k17po?form_factor=mobile",
+    "score": "55",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=5354&LCP=5354&TBT=407&CLS=0&SI=6477&TTI=8435&device=mobile&version=13.7.0",
+    "blocking": null,
+    "ready": true
+  },
+  {
+    "page": "shipping",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-shipping-policy/855b0zwhza3dd1b6cn9saz?form_factor=mobile",
+    "score": "89",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1436&LCP=1436&TBT=419&CLS=0&SI=2395&TTI=8387&device=mobile&version=13.7.0",
+    "blocking": null,
+    "ready": true
+  },
+  {
+    "page": "checkout",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-checkout/7jz3zikuzai0wrtv7f5zot?form_factor=mobile",
+    "score": "98",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1410&LCP=1410&TBT=163&CLS=0&SI=2216&TTI=8360&device=mobile&version=13.7.0",
+    "blocking": null,
+    "ready": true
+  }
+]
