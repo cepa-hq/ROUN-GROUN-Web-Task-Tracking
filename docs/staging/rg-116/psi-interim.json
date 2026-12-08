@@ -1,0 +1,114 @@
+[
+  {
+    "page": "home",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com/ld4giofpxh8a4z2urfyh33?form_factor=mobile",
+    "score": "96",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1692&LCP=2553&TBT=34&CLS=0&SI=2058&TTI=7199&device=mobile&version=13.6.0",
+    "opportunities": [
+      "    - generic \"Use efficient cache lifetimes —Est savings of 105 KiB\":",
+      "      - text: —Est savings of 105 KiB",
+      "    - generic \"Network dependency tree\":",
+      "      - generic: Network dependency tree",
+      "    - generic \"Improve image delivery —Est savings of 34 KiB\":",
+      "      - text: —Est savings of 34 KiB",
+      "    - generic \"LCP breakdown\":",
+      "      - generic: LCP breakdown",
+      "    - generic \"Minify JavaScript —Est savings of 2 KiB\":",
+      "      - text: —Est savings of 2 KiB",
+      "    - generic \"Reduce unused CSS —Est savings of 21 KiB\":",
+      "      - text: —Est savings of 21 KiB",
+      "    - generic \"Reduce unused JavaScript —Est savings of 327 KiB\":",
+      "      - text: —Est savings of 327 KiB"
+    ]
+  },
+  {
+    "page": "shop",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-shop/jdog65423xbnarh8bg0k44?form_factor=mobile",
+    "score": "98",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1591&LCP=1591&TBT=96&CLS=0.02&SI=2585&TTI=7320&device=mobile&version=13.6.0",
+    "opportunities": [
+      "    - generic \"Network dependency tree\":",
+      "      - generic: Network dependency tree",
+      "    - generic \"Use efficient cache lifetimes —Est savings of 161 KiB\":",
+      "      - text: —Est savings of 161 KiB",
+      "    - generic \"Improve image delivery —Est savings of 6 KiB\":",
+      "      - text: —Est savings of 6 KiB",
+      "    - generic \"LCP breakdown\":",
+      "      - generic: LCP breakdown",
+      "    - generic \"Minify JavaScript —Est savings of 2 KiB\":",
+      "      - text: —Est savings of 2 KiB",
+      "    - generic \"Reduce unused CSS —Est savings of 12 KiB\":",
+      "      - text: —Est savings of 12 KiB",
+      "    - generic \"Reduce unused JavaScript —Est savings of 329 KiB\":",
+      "      - text: —Est savings of 329 KiB"
+    ]
+  },
+  {
+    "page": "product",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/a775op0b232ge1s8kugs06?form_factor=mobile",
+    "score": "74",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=2246&LCP=4819&TBT=230&CLS=0.05&SI=3942&TTI=8545&device=mobile&version=13.6.0",
+    "opportunities": [
+      "    - generic \"Improve image delivery —Est savings of 340 KiB\":",
+      "      - text: —Est savings of 340 KiB",
+      "    - generic \"Use efficient cache lifetimes —Est savings of 15 KiB\":",
+      "      - text: —Est savings of 15 KiB",
+      "    - generic \"Render-blocking requests —Est savings of 40 ms\":",
+      "      - generic: Render-blocking requests",
+      "      - text: —Est savings of 40 ms",
+      "    - generic \"Network dependency tree\":",
+      "      - generic: Network dependency tree",
+      "    - generic \"LCP breakdown\":",
+      "      - generic: LCP breakdown",
+      "    - generic \"Minify JavaScript —Est savings of 2 KiB\":",
+      "      - text: —Est savings of 2 KiB",
+      "    - generic \"Reduce unused CSS —Est savings of 41 KiB\":",
+      "      - text: —Est savings of 41 KiB",
+      "    - generic \"Reduce unused JavaScript —Est savings of 236 KiB\":",
+      "      - text: —Est savings of 236 KiB"
+    ]
+  },
+  {
+    "page": "policy",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-privacy-policy/2hh4gy2z3ddi9ie0m2z2du?form_factor=mobile",
+    "score": "89",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1581&LCP=1581&TBT=323&CLS=0&SI=4871&TTI=7972&device=mobile&version=13.6.0",
+    "opportunities": [
+      "    - generic \"Use efficient cache lifetimes —Est savings of 47 KiB\":",
+      "      - text: —Est savings of 47 KiB",
+      "    - generic \"LCP breakdown\":",
+      "      - generic: LCP breakdown",
+      "    - generic \"Network dependency tree\":",
+      "      - generic: Network dependency tree",
+      "    - generic \"Minify JavaScript —Est savings of 2 KiB\":",
+      "      - text: —Est savings of 2 KiB",
+      "    - generic \"Reduce unused JavaScript —Est savings of 327 KiB\":",
+      "      - text: —Est savings of 327 KiB"
+    ]
+  },
+  {
+    "page": "account",
+    "url": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-my-account/u8mznx4qx7pl7jk5jrbmcf?form_factor=mobile",
+    "score": "98",
+    "calculator": "https://googlechrome.github.io/lighthouse/scorecalc/#FCP=1737&LCP=1737&TBT=84&CLS=0&SI=3147&TTI=7219&device=mobile&version=13.6.0",
+    "opportunities": [
+      "    - generic \"Render-blocking requests —Est savings of 90 ms\":",
+      "      - generic: Render-blocking requests",
+      "      - text: —Est savings of 90 ms",
+      "    - generic \"Network dependency tree\":",
+      "      - generic: Network dependency tree",
+      "    - generic \"Use efficient cache lifetimes —Est savings of 46 KiB\":",
+      "      - text: —Est savings of 46 KiB",
+      "    - generic \"Improve image delivery —Est savings of 6 KiB\":",
+      "      - text: —Est savings of 6 KiB",
+      "    - generic \"LCP breakdown\":",
+      "      - generic: LCP breakdown",
+      "    - generic \"Minify JavaScript —Est savings of 2 KiB\":",
+      "      - text: —Est savings of 2 KiB",
+      "    - generic \"Reduce unused CSS —Est savings of 63 KiB\":",
+      "      - text: —Est savings of 63 KiB",
+      "    - generic \"Reduce unused JavaScript —Est savings of 330 KiB\":",
+      "      - text: —Est savings of 330 KiB"
+    ]
+  }
+]
