@@ -63,7 +63,14 @@ PASS final PSI blocker inlined: wc-jquery-blockui
 PASS final PSI blocker inlined: jquery-blockui
 PASS final PSI blocker inlined: password-strength-meter
 PASS admin asset traversal rejected
-59 total delivery and render-blocking checks passed
+PASS native checkout synchronous script preserved inline: wc-js-cookie
+PASS native checkout synchronous script preserved inline: woocommerce
+PASS native checkout synchronous script preserved inline: wc-country-select
+PASS native checkout synchronous script preserved inline: wc-address-i18n
+PASS native checkout synchronous script preserved inline: wc-custom-place-order-button
+PASS all-route required stylesheet preserved inline: contact-form-7
+PASS all-route required stylesheet preserved inline: rg-shipping-page
+66 total delivery and render-blocking checks passed
 
 PASS existing resized logo resolves to native responsive sizes
 PASS responsive sizes match header CSS widths
