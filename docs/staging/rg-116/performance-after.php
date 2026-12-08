@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Roun Groun Performance
  * Description: Reversible font repairs, context-aware asset loading and identical-byte footer asset delivery. RG-19 / RG-41. Lightweight, validated customer journey tracking (RG-45).
- * Version: 1.4.2
+ * Version: 1.4.3
  * Requires PHP: 7.4
  * Author: Roun Groun
  * License: GPL-2.0-or-later
@@ -10,7 +10,7 @@
 defined('ABSPATH') || exit;
 
 final class RG_Performance {
-    const VERSION = '1.4.2';
+    const VERSION = '1.4.3';
     const HERO_ATTACHMENT = 1523;
 
     public static function boot() {
@@ -440,7 +440,11 @@ final class RG_Site_Delivery {
         $core=array('jquery-core'=>'js/jquery/jquery.min.js','jquery-migrate'=>'js/jquery/jquery-migrate.min.js',
             'underscore'=>'js/underscore.min.js','wp-util'=>'js/wp-util.min.js',
             'wp-hooks'=>'js/dist/hooks.min.js','wp-i18n'=>'js/dist/i18n.min.js');
+        $woo=array('wc-js-cookie'=>'js-cookie/js.cookie.min.js','woocommerce'=>'frontend/woocommerce.min.js',
+            'wc-country-select'=>'frontend/country-select.min.js','wc-address-i18n'=>'frontend/address-i18n.min.js',
+            'wc-custom-place-order-button'=>'frontend/utils/custom-place-order-button.min.js');
         if (isset($core[$handle])) $expected=includes_url($core[$handle]);
+        elseif (isset($woo[$handle])) $expected=content_url('/plugins/woocommerce/assets/js/'.$woo[$handle]);
         elseif ($handle==='rgcs-signin') $expected=content_url('/plugins/rg-customer-studio/assets/signin.js');
         elseif (in_array($handle,array('jquery-blockui','wc-jquery-blockui'),true)) $expected=content_url('/plugins/woocommerce/assets/js/jquery-blockui/jquery.blockUI.min.js');
         elseif ($handle==='password-strength-meter') $expected=admin_url('js/password-strength-meter.min.js');
@@ -589,7 +593,8 @@ JS;
             'roun-groun-about','rgcb-contact-page','rgcb-page-symbols',
             'rgps-store','rgps-polish','rgps-comfort','rtwpvg','swiper',
             'rgck','rgck-refinement','rgck-editor','rgcm-clarity',
-            'woocommerce-layout','woocommerce-smallscreen','woocommerce-general','select2','brands-styles','dashicons','hurrytimer');
+            'woocommerce-layout','woocommerce-smallscreen','woocommerce-general','select2','brands-styles','dashicons','hurrytimer',
+            'contact-form-7','rg-shipping-page');
         $account = (function_exists('is_account_page') && is_account_page()) ||
             is_page((int)get_option('yith_wcwl_wishlist_page_id')) ||
             is_page(array('return-request','cancellation-request'));
