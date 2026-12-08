@@ -1,0 +1,226 @@
+--- a/wp-content/plugins/roun-groun-performance/roun-groun-performance.php
++++ b/wp-content/plugins/roun-groun-performance/roun-groun-performance.php
+@@ -2,7 +2,7 @@
+ /**
+  * Plugin Name: Roun Groun Performance
+  * Description: Reversible font repairs, context-aware asset loading and identical-byte footer asset delivery. RG-19 / RG-41. Lightweight, validated customer journey tracking (RG-45).
+- * Version: 1.5.6
++ * Version: 1.5.8
+  * Requires PHP: 7.4
+  * Author: Roun Groun
+  * License: GPL-2.0-or-later
+@@ -10,7 +10,8 @@
+ defined('ABSPATH') || exit;
+ 
+ final class RG_Performance {
+-    const VERSION = '1.5.6';
++    const VERSION = '1.5.8';
++    const GEIST_REGULAR_HASH = 'e67b4349a085f7fb1fda7f93aa78813a9237b4c4655056bb37c51c68708a3c9b';
+     const HERO_ATTACHMENT = 1523;
+     const GEIST_MEDIUM_HASH = 'e9902f087951c34c76324f70c454f86223f8426cbf3a540c16c930260b6742be';
+ 
+@@ -251,14 +252,36 @@
+      * File names are content-addressed, so replacing an asset cannot reuse a
+      * stale URL. Deactivate or filter rgperf_footer_assets_enabled false to undo.
+      */
+-    public static function shared_product_medium_font() {
+-        static $url;
+-        if ($url !== null) return $url;
+-        $relative = 'plugins/rg-customer-studio/assets/geist.woff';
++    /** Use one content-addressed URL for each byte-identical Geist asset. */
++    public static function shared_font($relative, $hash) {
++        static $urls = array();
++        if (!in_array($hash, array(self::GEIST_REGULAR_HASH, self::GEIST_MEDIUM_HASH), true)) return '';
++        if (isset($urls[$relative])) return $urls[$relative];
++        $shared = 'assets/footer/' . substr($hash, 0, 20) . '.woff';
+         $file = WP_CONTENT_DIR . '/' . $relative;
+-        $url = is_readable($file) && hash_file('sha256', $file) === self::GEIST_MEDIUM_HASH
+-            ? content_url($relative) : '';
+-        return $url;
++        $copy = __DIR__ . '/' . $shared;
++        $urls[$relative] = is_readable($file) && is_readable($copy) &&
++            hash_file('sha256', $file) === $hash && hash_file('sha256', $copy) === $hash
++            ? plugins_url($shared, __FILE__) : '';
++        return $urls[$relative];
++    }
++
++    public static function shared_font_css($css) {
++        $sources = array(
++            'roun-groun-home-studio/assets/geist-0.woff' => self::GEIST_REGULAR_HASH,
++            'roun-groun-home-studio/assets/geist-1.woff' => self::GEIST_MEDIUM_HASH,
++            'rg-customer-studio/assets/geist.woff' => self::GEIST_MEDIUM_HASH,
++            'roun-groun-product-studio/assets/fonts/geist-400.woff' => self::GEIST_REGULAR_HASH,
++            'roun-groun-product-studio/assets/fonts/geist-500.woff' => self::GEIST_MEDIUM_HASH,
++        );
++        foreach ($sources as $source => $hash) {
++            $relative = 'plugins/' . $source;
++            $url = content_url($relative);
++            if (strpos($css, $url) === false) continue;
++            $shared = self::shared_font($relative, $hash);
++            if ($shared) $css = str_replace($url, $shared, $css);
++        }
++        return $css;
+     }
+ 
+     public static function footer_assets($html, $block = array()) {
+@@ -278,11 +301,6 @@
+                 !preg_match('~^assets/footer/[a-f0-9]{20}\.(?:woff|png)$~', (string)($a['file'] ?? ''))) return $m[0];
+             $path=__DIR__.'/'.$a['file'];
+             if (!is_readable($path) || filesize($path) !== $a['bytes'] || hash_file('sha256', $path) !== $hash) return $m[0];
+-            if ($hash === self::GEIST_MEDIUM_HASH && function_exists('is_product') &&
+-                is_product() && function_exists('rgps_active') && rgps_active()) {
+-                $shared = self::shared_product_medium_font();
+-                if ($shared) return esc_url($shared);
+-            }
+             return esc_url(plugins_url($a['file'], __FILE__));
+         }, $html);
+         // RG-116: the existing footer logo is below the page's primary content.
+@@ -484,10 +502,14 @@
+             function_exists('rgps_active') && rgps_active() && self::owned();
+     }
+ 
++    private static function catalogue_page() {
++        return class_exists('RGI_Shop_Gallery') && !is_search() && RGI_Shop_Gallery::active();
++    }
++
+     /** Keep shared assets cacheable. WordPress retains head placement when a
+      * remaining head consumer needs one of these registrations.
+      */
+-    public static function product_script_groups() {
++    public static function commerce_script_groups() {
+         $scripts = wp_scripts();
+         $handles = array(
+             'jquery', 'jquery-core', 'jquery-migrate', 'underscore', 'wp-util',
+@@ -511,6 +533,7 @@
+ 
+     private const GALLERY_SIZES = '(max-width: 740px) calc(100vw - 34px), (max-width: 980px) calc(50vw - 36px), (max-width: 1280px) calc(53vw - 57px), 615px';
+     private static $gallery_hero = 0;
++    private static $woo_snapshot_level = 0;
+ 
+     public static function product_image_sizes($props) {
+         if (!empty($props['srcset'])) {
+@@ -531,14 +554,43 @@
+         return $id;
+     }
+ 
++    /** Woo's reset script only accepts .woocommerce-product-gallery. Radius
++     * provides its own reset and never consumes these duplicate snapshots.
++     * Inspect the output so a classic gallery or custom override passes through.
++     */
++    public static function start_woo_snapshot($name, $path, $file) {
++        global $product;
++        if ($name !== 'single-product/product-image.php' || self::$woo_snapshot_level ||
++            !self::$gallery_hero || !doing_action('woocommerce_single_product_summary') ||
++            !($product instanceof WC_Product) || (int)$product->get_id() !== get_queried_object_id() ||
++            !$product->is_type('variable') || wp_normalize_path($file) !==
++            wp_normalize_path(WP_PLUGIN_DIR . '/woo-product-variation-gallery/templates/swiper-product-images.php')) return;
++        ob_start();
++        self::$woo_snapshot_level = ob_get_level();
++    }
++
++    public static function finish_woo_snapshot($name) {
++        if ($name !== 'single-product/product-image.php' || !self::$woo_snapshot_level ||
++            ob_get_level() !== self::$woo_snapshot_level) return;
++        $html = ob_get_clean();
++        self::$woo_snapshot_level = 0;
++        if (strpos($html, 'rtwpvg-images') === false || strpos($html, 'woocommerce-product-gallery') !== false) {
++            echo $html;
++        }
++    }
++
+     public static function register() {
+         if (!self::owned()) return;
++        if (self::product_page() || self::catalogue_page()) {
++            add_action('wp_print_scripts', array(__CLASS__, 'commerce_script_groups'), PHP_INT_MAX);
++        }
+         if (self::product_page()) {
+-            add_action('wp_print_scripts', array(__CLASS__, 'product_script_groups'), PHP_INT_MAX);
+             add_filter('woocommerce_ajax_variation_threshold', array(__CLASS__, 'variation_threshold'), 20);
+             add_filter('rtwpvg_get_image_props', array(__CLASS__, 'product_image_sizes'), 30);
+             add_filter('rtwpvg_slider_js_options', array(__CLASS__, 'gallery_options'), 30);
+             add_filter('rtwpvg_post_thumbnail_id', array(__CLASS__, 'remember_gallery_hero'), PHP_INT_MAX, 3);
++            add_action('woocommerce_before_template_part', array(__CLASS__, 'start_woo_snapshot'), PHP_INT_MAX, 3);
++            add_action('woocommerce_after_template_part', array(__CLASS__, 'finish_woo_snapshot'), -PHP_INT_MAX);
+         }
+         add_filter('style_loader_tag', array(__CLASS__, 'style'), 120, 2);
+         add_filter('script_loader_tag', array(__CLASS__, 'password_loader'), 120, 3);
+@@ -562,7 +614,8 @@
+      * Deferred/async/module/SRI scripts and unknown sources stay untouched.
+      */
+     public static function blocking_script($html,$handle,$src) {
+-        if (!self::owned() || self::product_page() || !class_exists('WP_HTML_Tag_Processor')) return $html;
++        if (!self::owned() || self::product_page() || self::catalogue_page() || !class_exists('WP_HTML_Tag_Processor')) return $html;
++        if (is_front_page() && wp_script_is('rgh-home', 'enqueued')) return $html;
+         $core=array('jquery-core'=>'js/jquery/jquery.min.js','jquery-migrate'=>'js/jquery/jquery-migrate.min.js',
+             'underscore'=>'js/underscore.min.js','wp-util'=>'js/wp-util.min.js',
+             'wp-hooks'=>'js/dist/hooks.min.js','wp-i18n'=>'js/dist/i18n.min.js');
+@@ -836,14 +889,7 @@
+             return 'url("'.str_replace(array('\\','"',"\r","\n"),array('\\\\','\\"','',''),WP_Http::make_absolute_url($v,$href)).'")';
+         },$css);
+         if ($css===null) return $html;
+-        if ($product && $handle === 'rgps-polish') {
+-            $relative = 'plugins/roun-groun-product-studio/assets/fonts/geist-500.woff';
+-            $font = WP_CONTENT_DIR . '/' . $relative;
+-            $shared = RG_Performance::shared_product_medium_font();
+-            if ($shared && is_readable($font) && hash_file('sha256', $font) === RG_Performance::GEIST_MEDIUM_HASH) {
+-                $css = str_replace('url("' . content_url($relative) . '")', 'url("' . $shared . '")', $css);
+-            }
+-        }
++        $css = RG_Performance::shared_font_css($css);
+         $css=preg_replace('/^\s*@charset\s+["\'][^"\']+["\'];\s*/i','',$css);
+         self::$inline_bytes+=strlen($css);
+         $attrs=array('id'=>$handle.'-css','media'=>$tag->get_attribute('media')?:'all','data-rg-initial-style'=>'1');
+@@ -864,7 +910,11 @@
+                     esc_attr($srcset) . '" imagesizes="' . esc_attr(self::GALLERY_SIZES) . '">';
+             }
+         }
+-        if (!is_front_page()) echo '<link rel="preload" as="font" type="font/woff" crossorigin href="'.esc_url(content_url('plugins/rg-customer-studio/assets/geist.woff')).'">'."\n";
++        if (!is_front_page()) {
++            $relative = 'plugins/rg-customer-studio/assets/geist.woff';
++            $font = RG_Performance::shared_font($relative, RG_Performance::GEIST_MEDIUM_HASH) ?: content_url($relative);
++            echo '<link rel="preload" as="font" type="font/woff" crossorigin href="' . esc_url($font) . '">' . "\n";
++        }
+         if (self::product_page()) {
+             // The Studio image carousel is square. Keep its outer geometry when
+             // Radius clears its inline wrapper height during a variation rebuild.
+--- a/wp-content/plugins/roun-groun-home-studio/includes/home-performance.php
++++ b/wp-content/plugins/roun-groun-home-studio/includes/home-performance.php
+@@ -132,11 +132,13 @@
+         }
+         // These hashed footer copies contain the same Geist files used above the fold.
+         $base = plugins_url('roun-groun-performance/assets/footer/');
+-        $html = str_replace(
+-            array($base . 'e67b4349a085f7fb1fda.woff', $base . 'e9902f087951c34c7632.woff'),
+-            array(self::asset('geist-0.woff'), self::asset('geist-1.woff')),
+-            $html
+-        );
++        if (!is_callable(array('RG_Performance', 'shared_font_css'))) {
++            $html = str_replace(
++                array($base . 'e67b4349a085f7fb1fda.woff', $base . 'e9902f087951c34c7632.woff'),
++                array(self::asset('geist-0.woff'), self::asset('geist-1.woff')),
++                $html
++            );
++        }
+         $logo = self::media(1693, 'rg-home-header-logo.webp');
+         if ($logo) {
+             $html = str_replace('src="' . $base . '46ee5a2b784aa6f44a7a.png"',
+@@ -177,6 +179,9 @@
+         $home_file = dirname(__DIR__) . '/assets/geist-1.woff';
+         if (is_readable($customer_file) && is_readable($home_file)
+             && hash_file('sha256', $customer_file) === hash_file('sha256', $home_file)) {
++            if (is_callable(array('RG_Performance', 'shared_font_css'))) {
++                $source = RG_Performance::shared_font_css($source);
++            }
+             foreach (array('rghc-header' => 'RGHCGeist', 'rghc-shell' => 'RGNativeGeist',
+                 'rgcs-account' => 'RGCSGeist') as $handle => $family) {
+                 wp_add_inline_style($handle, "@font-face{font-family:$family;src:url('" . esc_url_raw($source)
+@@ -279,6 +284,9 @@
+         if ($css === null) {
+             return $html;
+         }
++        if (is_callable(array('RG_Performance', 'shared_font_css'))) {
++            $css = RG_Performance::shared_font_css($css);
++        }
+         $bytes += strlen($css);
+         $css = preg_replace('/^\s*@charset\s+["\'][^"\']+["\'];\s*/i', '', $css);
+         $attributes = array(
