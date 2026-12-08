@@ -1,0 +1,1027 @@
+{
+  "release": "1.5.8",
+  "host": "testarea.roungroun.com",
+  "source_sha256": {
+    "wp-content/plugins/roun-groun-performance/roun-groun-performance.php": {
+      "before": "37ae457cb160376f6fac12169f7808e84d2ef01d3ce394f7288895cfab76263a",
+      "after": "dec8b5a0063aa666775d44d836d406cf7aca02808b82919c591abced5a7f72ca"
+    },
+    "wp-content/plugins/roun-groun-home-studio/includes/home-performance.php": {
+      "before": "a06c0fb4695827ac9b1b79461451e2c2fa3a2f058692c78df7cfe986af3a0e14",
+      "after": "6a5ca96a5cf769e2ae75179741e9ee68abf019f057ed60b43f528c3375976ef2"
+    }
+  },
+  "before_mobile": {
+    "Home": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com/0n7dsrelovt0qwxldhtmzw?form_factor=mobile",
+      "score": 97,
+      "version": "13.7.0",
+      "fcp_ms": 1528,
+      "lcp_ms": 1877,
+      "speed_index_ms": 1998,
+      "tbt_ms": 169,
+      "cls": 0.0,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 104 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 34 KiB\":",
+        "- generic \"Minimize main-thread work \u20142.3 s\":",
+        "- generic: Minimize main-thread work",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 19 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 147 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20145 long tasks found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    },
+    "Shop": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-shop/k3tthu91vndshdt339jxql?form_factor=mobile",
+      "score": 99,
+      "version": "13.7.0",
+      "fcp_ms": 1564,
+      "lcp_ms": 1564,
+      "speed_index_ms": 2792,
+      "tbt_ms": 22,
+      "cls": 0.02,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 124 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 6 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 12 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 147 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20142 long tasks found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    },
+    "Drop-Set Pin": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/std0ztjghkkguq6g9s9j0m?form_factor=mobile",
+      "score": 99,
+      "version": "13.7.0",
+      "fcp_ms": 1268,
+      "lcp_ms": 1876,
+      "speed_index_ms": 2620,
+      "tbt_ms": 0,
+      "cls": 0.05,
+      "opportunities": [
+        "- generic \"Improve image delivery \u2014Est savings of 42 KiB\":",
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 51 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 10 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20141 long task found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    },
+    "Account": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-my-account/96m5idanv1kz2snputzixs?form_factor=mobile",
+      "score": 100,
+      "version": "13.7.0",
+      "fcp_ms": 789,
+      "lcp_ms": 789,
+      "speed_index_ms": 939,
+      "tbt_ms": 0,
+      "cls": 0.0,
+      "opportunities": []
+    }
+  },
+  "after_mobile": {
+    "Home": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com/f95r28ojekddbr9yg686y8?form_factor=mobile",
+      "score": 96,
+      "version": "13.7.0",
+      "fcp_ms": 1436,
+      "lcp_ms": 2111,
+      "speed_index_ms": 2373,
+      "tbt_ms": 187,
+      "cls": 0.0,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 29 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 34 KiB\":",
+        "- generic \"Minimize main-thread work \u20142.3 s\":",
+        "- generic: Minimize main-thread work",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 17 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 147 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20146 long tasks found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    },
+    "Shop": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-shop/5w08gy2zkvnk695m5vsfao?form_factor=mobile",
+      "score": 99,
+      "version": "13.7.0",
+      "fcp_ms": 1414,
+      "lcp_ms": 1414,
+      "speed_index_ms": 2885,
+      "tbt_ms": 95,
+      "cls": 0.0,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 20 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 6 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 11 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 148 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20143 long tasks found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    },
+    "Drop-Set Pin": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/5nu0dq71bbned3i0l5ik6d?form_factor=mobile",
+      "score": 99,
+      "version": "13.7.0",
+      "fcp_ms": 1259,
+      "lcp_ms": 1512,
+      "speed_index_ms": 2602,
+      "tbt_ms": 0,
+      "cls": 0.06,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 18 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 14 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 10 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":"
+      ]
+    },
+    "Account": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-my-account/4mn6rgr2iwk104oz3rhzjw?form_factor=mobile",
+      "score": 98,
+      "version": "13.7.0",
+      "fcp_ms": 1709,
+      "lcp_ms": 1709,
+      "speed_index_ms": 3367,
+      "tbt_ms": 37,
+      "cls": 0.0,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 49 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 6 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 63 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 148 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20142 long tasks found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    }
+  },
+  "after_desktop": {
+    "Home": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com/f95r28ojekddbr9yg686y8?form_factor=desktop",
+      "score": 98,
+      "version": "13.7.0",
+      "fcp_ms": 337,
+      "lcp_ms": 454,
+      "speed_index_ms": 817,
+      "tbt_ms": 123,
+      "cls": 0.0,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 29 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 62 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 22 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 146 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20142 long tasks found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    },
+    "Shop": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-shop/5w08gy2zkvnk695m5vsfao?form_factor=desktop",
+      "score": 100,
+      "version": "13.7.0",
+      "fcp_ms": 350,
+      "lcp_ms": 350,
+      "speed_index_ms": 889,
+      "tbt_ms": 3,
+      "cls": 0.01,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 16 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 10 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 14 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 148 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20141 long task found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    },
+    "Drop-Set Pin": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-product-roun-groun-drop-set-pin-steel-construction/5nu0dq71bbned3i0l5ik6d?form_factor=desktop",
+      "score": 100,
+      "version": "13.7.0",
+      "fcp_ms": 399,
+      "lcp_ms": 441,
+      "speed_index_ms": 909,
+      "tbt_ms": 4,
+      "cls": 0.03,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 21 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 19 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 10 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 23 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20141 long task found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    },
+    "Account": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-my-account/4mn6rgr2iwk104oz3rhzjw?form_factor=desktop",
+      "score": 98,
+      "version": "13.7.0",
+      "fcp_ms": 444,
+      "lcp_ms": 943,
+      "speed_index_ms": 1082,
+      "tbt_ms": 89,
+      "cls": 0.0,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 83 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 10 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 63 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 148 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20144 long tasks found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    }
+  },
+  "mobile_repeats": {
+    "Home": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com/w85ka1h69juukj7d8w2fb6?form_factor=mobile",
+      "score": 94,
+      "version": "13.7.0",
+      "fcp_ms": 1394,
+      "lcp_ms": 3025,
+      "speed_index_ms": 1955,
+      "tbt_ms": 39,
+      "cls": 0.0,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 102 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 34 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 17 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 147 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20142 long tasks found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    },
+    "Account": {
+      "report": "https://pagespeed.web.dev/analysis/https-testarea-roungroun-com-my-account/8wtoejjrnd3ob9thmcqh12?form_factor=mobile",
+      "score": 96,
+      "version": "13.7.0",
+      "fcp_ms": 1765,
+      "lcp_ms": 1765,
+      "speed_index_ms": 3630,
+      "tbt_ms": 142,
+      "cls": 0.0,
+      "opportunities": [
+        "- generic \"Use efficient cache lifetimes \u2014Est savings of 47 KiB\":",
+        "- generic \"Improve image delivery \u2014Est savings of 6 KiB\":",
+        "- generic \"Minify JavaScript \u2014Est savings of 2 KiB\":",
+        "- generic \"Reduce unused CSS \u2014Est savings of 63 KiB\":",
+        "- generic \"Reduce unused JavaScript \u2014Est savings of 149 KiB\":",
+        "- generic \"Avoid long main-thread tasks \u20144 long tasks found\":",
+        "- generic: Avoid long main-thread tasks"
+      ]
+    }
+  },
+  "html_snapshots": {
+    "Home": {
+      "before": {
+        "decoded_html_bytes": 480559,
+        "decoded_head_bytes": 196289,
+        "known_inline_script_bytes": {
+          "jquery-core-js": 87560,
+          "jquery-migrate-js": 13578,
+          "wc-add-to-cart-variation-js-before": 0
+        },
+        "distinct_geist_woff_paths": 3
+      },
+      "after": {
+        "decoded_html_bytes": 377801,
+        "decoded_head_bytes": 196441,
+        "known_inline_script_bytes": {
+          "jquery-core-js": 0,
+          "jquery-migrate-js": 0,
+          "wc-add-to-cart-variation-js-before": 0
+        },
+        "distinct_geist_woff_paths": 2
+      }
+    },
+    "Shop": {
+      "before": {
+        "decoded_html_bytes": 417079,
+        "decoded_head_bytes": 254154,
+        "known_inline_script_bytes": {
+          "jquery-core-js": 87560,
+          "jquery-migrate-js": 13578,
+          "wc-add-to-cart-variation-js-before": 0
+        },
+        "distinct_geist_woff_paths": 5
+      },
+      "after": {
+        "decoded_html_bytes": 314247,
+        "decoded_head_bytes": 151104,
+        "known_inline_script_bytes": {
+          "jquery-core-js": 0,
+          "jquery-migrate-js": 0,
+          "wc-add-to-cart-variation-js-before": 0
+        },
+        "distinct_geist_woff_paths": 2
+      }
+    },
+    "Drop-Set Pin": {
+      "before": {
+        "decoded_html_bytes": 403273,
+        "decoded_head_bytes": 179232,
+        "known_inline_script_bytes": {
+          "jquery-core-js": 0,
+          "jquery-migrate-js": 0,
+          "wc-add-to-cart-variation-js-before": 22190
+        },
+        "distinct_geist_woff_paths": 5
+      },
+      "after": {
+        "decoded_html_bytes": 360624,
+        "decoded_head_bytes": 179345,
+        "known_inline_script_bytes": {
+          "jquery-core-js": 0,
+          "jquery-migrate-js": 0,
+          "wc-add-to-cart-variation-js-before": 144
+        },
+        "distinct_geist_woff_paths": 4
+      }
+    }
+  },
+  "http_checks": [
+    {
+      "path": "/",
+      "status": 200,
+      "decoded": 377801,
+      "br_bytes": 109295,
+      "effective_path": "/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 196441,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "decoded": 363713,
+      "br_bytes": 96055,
+      "effective_path": "/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 181269,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 1,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-600.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-700.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/about-roun-groun/",
+      "status": 200,
+      "decoded": 328685,
+      "br_bytes": 114471,
+      "effective_path": "/about-roun-groun/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 210404,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/about/",
+      "status": 200,
+      "decoded": 328685,
+      "br_bytes": 114471,
+      "effective_path": "/about-roun-groun/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 210404,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/cancellation-request/",
+      "status": 200,
+      "decoded": 586106,
+      "br_bytes": 173343,
+      "effective_path": "/cancellation-request/",
+      "cache": null,
+      "edge": "DYNAMIC",
+      "control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "head_bytes": 483688,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, noindex",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/cart/",
+      "status": 200,
+      "decoded": 568587,
+      "br_bytes": 171426,
+      "effective_path": "/cart/",
+      "cache": null,
+      "edge": "DYNAMIC",
+      "control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "head_bytes": 466924,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "noindex, follow",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/checkout/",
+      "status": 200,
+      "decoded": 389492,
+      "br_bytes": 121390,
+      "effective_path": "/checkout/",
+      "cache": null,
+      "edge": "DYNAMIC",
+      "control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "head_bytes": 357415,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "noindex, follow",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-checkout-studio/assets/geist.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/contact/",
+      "status": 200,
+      "decoded": 338529,
+      "br_bytes": 119949,
+      "effective_path": "/contact/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 206112,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/my-account/",
+      "status": 200,
+      "decoded": 645325,
+      "br_bytes": 190114,
+      "effective_path": "/my-account/",
+      "cache": null,
+      "edge": "DYNAMIC",
+      "control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "head_bytes": 538380,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "noindex, follow",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/page-sitemap.xml",
+      "status": 200,
+      "decoded": 1248,
+      "br_bytes": 527,
+      "effective_path": "/page-sitemap.xml",
+      "cache": null,
+      "edge": "DYNAMIC",
+      "control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "policies_in_sitemap": 0
+    },
+    {
+      "path": "/privacy-policy/",
+      "status": 200,
+      "decoded": 307764,
+      "br_bytes": 109538,
+      "effective_path": "/privacy-policy/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 172362,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, noindex",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/product-category/camping-outdoor-equipments-essentials/",
+      "status": 200,
+      "decoded": 290088,
+      "br_bytes": 83503,
+      "effective_path": "/product-category/camping-outdoor-equipments-essentials/",
+      "cache": "miss",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 151672,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/product-category/gym-tools-equipments/",
+      "status": 200,
+      "decoded": 287331,
+      "br_bytes": 82082,
+      "effective_path": "/product-category/gym-tools-equipments/",
+      "cache": "miss",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 151241,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/product-category/home-gym-essentials/",
+      "status": 200,
+      "decoded": 271406,
+      "br_bytes": 79596,
+      "effective_path": "/product-category/home-gym-essentials/",
+      "cache": "miss",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 151077,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/product/roun-groun-drop-set-pin-steel-construction/",
+      "status": 200,
+      "decoded": 360624,
+      "br_bytes": 103984,
+      "effective_path": "/product/roun-groun-drop-set-pin-steel-construction/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 179345,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 1,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-600.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-700.woff"
+      ],
+      "woo_snapshot_bytes": 144,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+      "status": 200,
+      "decoded": 421481,
+      "br_bytes": 100173,
+      "effective_path": "/product/roun-groun-latex-resistance-bands-set-of-5-5-levels-of-resistance-colour-coded-exercise-bands-thera-bands-strength-training-and-rehabilitation/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 180852,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 1,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-600.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-700.woff"
+      ],
+      "woo_snapshot_bytes": 146,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+      "status": 200,
+      "decoded": 363713,
+      "br_bytes": 96055,
+      "effective_path": "/product/roun-groun-liquid-chalk-instant-grip-strength-for-hiit-calisthenics-strength-training-more-fast-drying-pure-magnesium-carbonate-for-pull-up-bars-wall-pilates-gymnastics-exercise-ma/",
+      "cache": "hit",
+      "edge": "HIT",
+      "control": null,
+      "head_bytes": 181269,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 1,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-600.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-700.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+      "status": 200,
+      "decoded": 451769,
+      "br_bytes": 103403,
+      "effective_path": "/product/roun-groun-portable-camping-stove-butane-gas-military-grade-adjustable-flame-safest-design-emergency-prep-built-in-piezo-ignition-all-weather-with-travel-bag/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 180798,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 1,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-600.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-700.woff"
+      ],
+      "woo_snapshot_bytes": 146,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+      "status": 200,
+      "decoded": 357598,
+      "br_bytes": 93566,
+      "effective_path": "/product/roun-groun-safety-whistle-titanium-100-db-pea-less-design-red-reflective-lanyard-light-weight-uni-tone-100-waterproof-dust-proof-rust-corrosion-proof/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 180570,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 1,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-600.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-700.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+      "status": 200,
+      "decoded": 363241,
+      "br_bytes": 95755,
+      "effective_path": "/product/roun-groun-semi-transparent-pvc-tote-beach-bag-unisex-waterproof-sand-proof-washable-stylish-shopping-movie-theatre-stadium-approved-stylish-canvas-bag-reusable-eco-friendly/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 181013,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 1,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-600.woff",
+        "/wp-content/plugins/roun-groun-product-studio/assets/fonts/geist-700.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/refund-returns/",
+      "status": 200,
+      "decoded": 308500,
+      "br_bytes": 109459,
+      "effective_path": "/refund-returns/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 172432,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, noindex",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/rg-customer-studio/assets/geist.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/return-request/",
+      "status": 200,
+      "decoded": 586051,
+      "br_bytes": 173441,
+      "effective_path": "/return-request/",
+      "cache": null,
+      "edge": "DYNAMIC",
+      "control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "head_bytes": 483652,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, noindex",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/rg-121-nonexistent-page/",
+      "status": 404,
+      "decoded": 280695,
+      "br_bytes": 100398,
+      "effective_path": "/rg-121-nonexistent-page/",
+      "cache": "hit",
+      "edge": null,
+      "control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "head_bytes": 168368,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, noindex",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "decoded": 25,
+      "br_bytes": 30,
+      "effective_path": "/robots.txt",
+      "cache": null,
+      "edge": "REVALIDATED",
+      "control": null,
+      "staging_robots": "User-agent: *\nDisallow: /"
+    },
+    {
+      "path": "/shipping-policy/",
+      "status": 200,
+      "decoded": 307781,
+      "br_bytes": 108176,
+      "effective_path": "/shipping-policy/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 197655,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, noindex",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/shop/",
+      "status": 200,
+      "decoded": 314247,
+      "br_bytes": 97124,
+      "effective_path": "/shop/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 151104,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 0
+    },
+    {
+      "path": "/terms-and-conditions/",
+      "status": 200,
+      "decoded": 321139,
+      "br_bytes": 115410,
+      "effective_path": "/terms-and-conditions/",
+      "cache": "hit",
+      "edge": "MISS",
+      "control": null,
+      "head_bytes": 172460,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, noindex",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    },
+    {
+      "path": "/wishlist/",
+      "status": 200,
+      "decoded": 563526,
+      "br_bytes": 169552,
+      "effective_path": "/wishlist/",
+      "cache": null,
+      "edge": "DYNAMIC",
+      "control": "no-cache, must-revalidate, max-age=0, no-store, private",
+      "head_bytes": 454478,
+      "head_sync_scripts": [],
+      "blocking_css": [],
+      "robot": "follow, noindex",
+      "normal_gallery": 0,
+      "inert_gallery": 0,
+      "fonts": [
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e67b4349a085f7fb1fda.woff",
+        "/wp-content/plugins/roun-groun-performance/assets/footer/e9902f087951c34c7632.woff",
+        "/wp-content/plugins/woocommerce/assets/fonts/WooCommerce.woff"
+      ],
+      "woo_snapshot_bytes": 0,
+      "inline_jquery": 101138
+    }
+  ],
+  "functional": {
+    "green": {
+      "active": "ROUNGROUN_DROP-SET-PIN_GREEN-COLOUR_TP-750x750.webp",
+      "deferred": 6,
+      "loaded": true,
+      "main": 7,
+      "snapshot": 0,
+      "stockEnabled": true
+    },
+    "keyboard": {
+      "active": "ROUNGROUN_DROP-SET-PIN_GREEN-COLOUR_3-750x750.webp",
+      "deferred": 5,
+      "loaded": true,
+      "main": 7,
+      "snapshot": 0,
+      "stockEnabled": true
+    },
+    "reset": {
+      "active": "ROUNGROUN_DROP-SET-PIN_RED-COLOUR_TP-750x750.webp",
+      "deferred": 6,
+      "loaded": true,
+      "main": 7,
+      "snapshot": 0,
+      "stockEnabled": false
+    },
+    "film": {
+      "fullFilm": "roun-groun-hero-faststart.mp4",
+      "open": true,
+      "preview": "rg-home-preview-light.mp4?v=a2949e9f"
+    },
+    "quickLook": {
+      "dialog": [
+        "rgcs-dialog"
+      ],
+      "homeJquery": true,
+      "overflow": false
+    },
+    "shop": {
+      "jqueryInFooter": true,
+      "jqueryInHead": false,
+      "overflow": false,
+      "quickDialog": true
+    },
+    "category": {
+      "cardCount": 3,
+      "jqueryInFooter": true,
+      "jqueryInHead": false,
+      "overflow": false,
+      "url": "/product-category/camping-outdoor-equipments-essentials/"
+    }
+  },
+  "guest_cart_checkout": {
+    "initial_cart_empty": true,
+    "simple_product_added": true,
+    "checkout_form": true,
+    "checkout_nonce": true,
+    "checkout_private_no_store": true,
+    "cart_restored_empty": true
+  },
+  "php_and_regression_pass_lines": 93
+}
