@@ -1,9 +1,9 @@
 [
   {
     "file": "pt-sir-camp.blend",
-    "sha256": "c353cc6309f5ac4b9593c3fff4cb61df726b2a92c30639f674754f8baaacff2c",
-    "mesh_objects": 129,
-    "faces": 26012,
+    "sha256": "e497df0d80362124ede17845a8a3b1ddd2f5447c5fd99e069ee075da37729ca5",
+    "mesh_objects": 113,
+    "faces": 55452,
     "bones": 20,
     "bare_crown_metres": 0.4,
     "wave_frames": [
@@ -15,7 +15,7 @@
       48
     ],
     "max_non_wrist_displacement_metres": 0.0,
-    "max_palm_displacement_mm": 7.3,
+    "max_palm_displacement_mm": 9.53,
     "arm_knee_head_blink_and_scale": "passed",
     "azimuths_degrees": [
       0,
@@ -31,9 +31,9 @@
   },
   {
     "file": "pt-sir-cricket.blend",
-    "sha256": "99ffbabbdc6326c718cd4b1eac0d7304703a2a546193d1fa2d11ee5f34b6452d",
-    "mesh_objects": 55,
-    "faces": 23346,
+    "sha256": "986e35abf31b12cc3cb0d70969def98e909c5e649b7fd4b7db7be01e35dd5862",
+    "mesh_objects": 39,
+    "faces": 53362,
     "bones": 20,
     "bare_crown_metres": 0.4,
     "wave_frames": [
@@ -45,7 +45,7 @@
       48
     ],
     "max_non_wrist_displacement_metres": 0.0,
-    "max_palm_displacement_mm": 7.3,
+    "max_palm_displacement_mm": 9.53,
     "arm_knee_head_blink_and_scale": "passed",
     "azimuths_degrees": [
       0,
@@ -61,9 +61,9 @@
   },
   {
     "file": "pt-sir-monsoon.blend",
-    "sha256": "c37e160874e810780599130df68ef7df2cbffe5b1ada8ab2572519c5f8d42681",
-    "mesh_objects": 59,
-    "faces": 23992,
+    "sha256": "8b60045833f15cb67d76d4148755b57cf6e79d30ac8f77a20dced2d3a107f63f",
+    "mesh_objects": 43,
+    "faces": 52712,
     "bones": 20,
     "bare_crown_metres": 0.4,
     "wave_frames": [
@@ -75,7 +75,7 @@
       48
     ],
     "max_non_wrist_displacement_metres": 0.0,
-    "max_palm_displacement_mm": 7.3,
+    "max_palm_displacement_mm": 9.53,
     "arm_knee_head_blink_and_scale": "passed",
     "azimuths_degrees": [
       0,
@@ -91,9 +91,9 @@
   },
   {
     "file": "pt-sir-presenter.blend",
-    "sha256": "cae47c84baaac1e6076de87dd9b29282d791dada4213ee93f47b0323be141e9d",
-    "mesh_objects": 134,
-    "faces": 26962,
+    "sha256": "8bf978846f772d71429f0b322bcc1b1c6264b594409d476a38465ba89808896e",
+    "mesh_objects": 118,
+    "faces": 57026,
     "bones": 20,
     "bare_crown_metres": 0.4,
     "wave_frames": [
@@ -105,7 +105,7 @@
       48
     ],
     "max_non_wrist_displacement_metres": 0.0,
-    "max_palm_displacement_mm": 7.3,
+    "max_palm_displacement_mm": 9.53,
     "arm_knee_head_blink_and_scale": "passed",
     "azimuths_degrees": [
       0,
@@ -121,9 +121,9 @@
   },
   {
     "file": "pt-sir-sports-day.blend",
-    "sha256": "f2ac11fed1e20e740054b49c28cc0bdbcd8f10497c2e0cd84f21e2505aa60548",
-    "mesh_objects": 160,
-    "faces": 34308,
+    "sha256": "61fedd162a4477d05c9ef1c2b2eee13e74974055ea290602669a229c7db881ae",
+    "mesh_objects": 146,
+    "faces": 55171,
     "bones": 20,
     "bare_crown_metres": 0.4,
     "wave_frames": [
@@ -135,7 +135,7 @@
       48
     ],
     "max_non_wrist_displacement_metres": 0.0,
-    "max_palm_displacement_mm": 7.3,
+    "max_palm_displacement_mm": 9.53,
     "arm_knee_head_blink_and_scale": "passed",
     "azimuths_degrees": [
       0,
@@ -151,9 +151,9 @@
   },
   {
     "file": "pt-sir-tracksuit.blend",
-    "sha256": "b971d7afc5500da42ee599a18c7caa1c5a7cd6482600c83349f347c976cfe7e8",
-    "mesh_objects": 144,
-    "faces": 29810,
+    "sha256": "3c8da69a57d946bdc512477b95b1efc6d65f8a3646dfa5b9b1b64ba29074d54d",
+    "mesh_objects": 130,
+    "faces": 54983,
     "bones": 20,
     "bare_crown_metres": 0.4,
     "wave_frames": [
@@ -165,7 +165,7 @@
       48
     ],
     "max_non_wrist_displacement_metres": 0.0,
-    "max_palm_displacement_mm": 7.3,
+    "max_palm_displacement_mm": 9.53,
     "arm_knee_head_blink_and_scale": "passed",
     "azimuths_degrees": [
       0,

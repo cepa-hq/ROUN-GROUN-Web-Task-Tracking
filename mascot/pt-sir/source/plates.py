@@ -33,7 +33,7 @@ for i,(angle,label) in enumerate([(0,'Front'),(90,'Profile'),(180,'Back')]):
     rendered=rendered.resize((465,527),Image.Resampling.LANCZOS);im.paste(rendered,(12+i*490,185),rendered)
     p.text((176+i*490,730),label,font=font(24,True),fill=wine)
 p.line((30,804,1470,804),fill='#d9cbbc',width=2)
-for x,title,st in [(45,'Body','0 soles · 7 ankle · 22 knee · 36 hip'),(550,'Upper body','60 shoulder · 62 chin · 84.6 eyes'),(1060,'Head','100 crown · 102.8 beret top')]:
+for x,title,st in [(45,'Body','0 soles · 6.3 ankle · 19.3 knee · 31.7 hip'),(550,'Upper body','55.4 shoulder · 57.5 chin · 82.8 eyes'),(1060,'Head','100 crown · 102.8 beret top')]:
     p.text((x,844),title,font=font(23,True),fill=wine);p.text((x,890),st,font=font(20),fill=ink)
 p.text((45,965),'Scale every measurement by desired bare-crown height ÷ 100. See BRAND.md for horizontal and depth measurements.',font=font(20),fill=ink)
 im.save(D/'proportions.jpg',quality=91,optimize=True)

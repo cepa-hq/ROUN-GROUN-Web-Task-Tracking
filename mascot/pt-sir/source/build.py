@@ -6,6 +6,8 @@ import bpy, bmesh, json, math, sys
 from math import sin, cos, pi, sqrt, exp
 from mathutils import Vector, Quaternion
 BASE=Path(__file__).resolve().parents[1]
+sys.path.insert(0,str(BASE/'source'))
+import sculpt
 LOOKS=('tracksuit','presenter','sports-day','cricket','monsoon','camp')
 # Pattern coordinates are one percent of bare crown height, +Z up, -Y forward.
 S=.004
@@ -21,11 +23,9 @@ def material(name,colour,kind='matte',rough=.58):
     bs=nodes.get('Principled BSDF');bs.inputs['Base Color'].default_value=m.diffuse_color;bs.inputs['Roughness'].default_value=rough
     if kind=='metal':bs.inputs['Metallic'].default_value=.82
     if kind in ('cloth','felt','skin','plaid'):
-        bs.inputs['Sheen Weight'].default_value=.14 if kind!='skin' else .10
+        bs.inputs['Sheen Weight'].default_value=.14 if kind!='skin' else .025
+        bs.inputs['Specular IOR Level'].default_value=.32
         coord=nodes.new('ShaderNodeTexCoord')
-        noise=nodes.new('ShaderNodeTexNoise');noise.inputs['Scale'].default_value=2.8 if kind=='felt' else 4.5;noise.inputs['Detail'].default_value=2
-        links.new(coord.outputs['Object'],noise.inputs['Vector']);bump=nodes.new('ShaderNodeBump');bump.inputs['Strength'].default_value=.13;bump.inputs['Distance'].default_value=.044
-        links.new(noise.outputs['Fac'],bump.inputs['Height']);links.new(bump.outputs[0],bs.inputs['Normal'])
         if kind=='plaid':
             prev=None
             for direction in ('X','Z'):
@@ -37,7 +37,7 @@ def material(name,colour,kind='matte',rough=.58):
             links.new(prev,bs.inputs['Base Color'])
     return m
 def palette():
-    specs={'Skin':('F2DCC0','skin',.74),'Wine':('733840','cloth',.68),'Rib':('602E39','felt',.76),'Cream':('EEE1C4','cloth',.67),'Gold':('D6AA58','metal',.27),'Shade':('49382B','matte',.67),'Forest':('273D32','felt',.81),'Crimson':('AD2734','felt',.74),'Mocha':('472C25','felt',.66),'Eye':('33251F','matte',.21),'Mouth':('512827','matte',.8),'Tongue':('CF827B','matte',.64),'Sole':('BCA78D','matte',.7),'Ivory':('F6EEDA','cloth',.64),'Blue':('A7BCC3','cloth',.7),'Coal':('493F40','cloth',.71),'Leather':('643736','matte',.37),'Ochre':('D6A03E','cloth',.55),'Rain':('DEA934','matte',.42),'Olive':('5C6346','cloth',.78),'Plaid':('985D49','plaid',.78),'Warm':('EFBD67','matte',.32),'Field':('EBDFCE','matte',.81),'Ball':('9F4149','matte',.39)}
+    specs={'Skin':('F7DFC2','skin',.45),'Wine':('873F49','cloth',.48),'Rib':('713440','felt',.76),'Cream':('EEE1C4','cloth',.67),'Gold':('D6AA58','metal',.27),'Shade':('49382B','matte',.67),'Forest':('304C3B','felt',.81),'Crimson':('BE3342','felt',.74),'Mocha':('472C25','felt',.66),'Eye':('33251F','matte',.21),'Mouth':('512827','matte',.8),'Tongue':('CF827B','matte',.64),'Sole':('BCA78D','matte',.7),'Ivory':('F6EEDA','cloth',.64),'Blue':('A7BCC3','cloth',.7),'Coal':('493F40','cloth',.71),'Leather':('643736','matte',.37),'Ochre':('D6A03E','cloth',.55),'Rain':('DEA934','matte',.42),'Olive':('5C6346','cloth',.78),'Plaid':('985D49','plaid',.78),'Warm':('EFBD67','matte',.32),'Field':('EBDFCE','matte',.81),'Ball':('9F4149','matte',.39)}
     return {k:material(k,*v) for k,v in specs.items()}
 def group(name):
     global coll
@@ -80,6 +80,12 @@ def oval(name,center,radii,mat,bone,rot=None,n=28,steps=16):
         rows.append(row)
     return rings(name,rows,mat,bone)
 def lathe(name,profile,mat,bone,n=48):
+    if len(profile)>=4:
+        for _ in range(2):
+            out=[profile[0]]
+            for a,b in zip(profile,profile[1:]):
+                out.extend(tuple((1-u)*x+u*y for x,y in zip(a,b)) for u in (.25,.75))
+            profile=out+[profile[-1]]
     return rings(name,[[V((cx+rx*cos(i*2*pi/n),cy+ry*sin(i*2*pi/n),z)) for i in range(n)] for z,rx,ry,cx,cy in profile],mat,bone)
 def interp(keys,t):
     t=min(len(keys)-1.000001,max(0,t));i=int(t);u=t-i
@@ -121,12 +127,21 @@ def limb(name,a,bend,c,rad,mat,upper,lower,t0=0,t1=1):
     a,b,c=map(V,(a,bend,c));rows=[];ws=[]
     for j in range(25):
         t=t0+(t1-t0)*j/24
-        if t<.5:p=a.lerp(b,t*2);tangent=(b-a).normalized()
-        else:p=b.lerp(c,(t-.5)*2);tangent=(c-b).normalized()
-        joint=max(0,1-abs(t-.5)*8)
-        if joint:tangent=tangent.lerp(((b-a).normalized()+(c-b).normalized()).normalized(),joint).normalized()
+        # Round the joint with a tangent-continuous arc.
+        if t < .30:
+            p=a.lerp(b,t*2);tangent=(b-a).normalized()
+        elif t > .70:
+            p=b.lerp(c,(t-.5)*2);tangent=(c-b).normalized()
+        else:
+            f=(t-.30)/.40;p0=b.lerp(a,.40);p2=b.lerp(c,.40)
+            p=(1-f)**2*p0+2*f*(1-f)*b+f*f*p2
+            tangent=((1-f)*(b-p0)+f*(p2-b)).normalized()
         u=tangent.cross(V((0,1,0))).normalized();v=tangent.cross(u)
         k=min(3.999,t*4);i=int(k);radius=rad[i]+(rad[i+1]-rad[i])*(k-i)
+        if upper.startswith('UpperArm'):
+            radius*=1.04+.19*sin(pi*t)**2
+        else:
+            radius*=1.04+.15*exp(-((t-.23)/.23)**2)+.20*exp(-((t-.69)/.15)**2)
         rows.append([p+radius*(u*cos(2*pi*l/24)+v*sin(2*pi*l/24)) for l in range(24)])
         weight=max(0,min(1,(t-.39)/.22));ws.append({upper:1-weight,lower:weight})
     return rings(name,rows,mat,upper,ws)
@@ -150,7 +165,7 @@ def face():
     for s,k in [(-1,'R'),(1,'L')]:
         x=s*6.35;z=84.6;center=facept(x,z,.18)
         rot=Quaternion((0,0,1),s*.33)
-        ob=oval('Eye.'+k,center,(1.98,1.08,2.60),'Eye','Head',rot)
+        ob=oval('Eye.'+k,center,(2.16,1.17,2.77),'Eye','Head',rot)
         ob.shape_key_add(name='Open');key=ob.shape_key_add(name='Blink')
         for point in key.data:point.co.z=z+(point.co.z-z)*.055
         relief('Brow.'+k,[(s*2.8,89.1,.28),(s*5.3,90.7,.6),(s*7.6,90.75,.6),(s*9.4,89.9,.28)],[.05,.73,.57,.06],'Mocha')
@@ -349,7 +364,7 @@ def garment(look):
                     points.append((x,y,z))
                 tube('Cable-knit strand',points,.14,'Cream','Spine')
     label('RG',(6.38,-7.88,55.4),2.45,'Chest','Wine' if look in ('cricket','sports-day','monsoon') else 'Cream')
-    lathe('Seat • full trouser yoke',[(32.5,9.8,7.2,0,.7),(34.2,11.25,8.,0,.65),(38.5,11.6,8.35,0,.5),(40.0,10.3,7.8,0,.4)],pants,'Hips')
+    lathe('Seat • full trouser yoke',[(29.4,3.6,3.4,0,1.15),(30.5,7.4,6.85,0,1.28),(32.5,10.8,8.45,0,1.25),(34.2,12.1,9.3,0,1.15),(36.4,12.5,9.25,0,.9),(38.5,11.6,8.35,0,.5),(40.0,10.3,7.8,0,.4)],pants,'Hips')
     for s,k in [(-1,'R'),(1,'L')]:
         upper='UpperArm.'+k;fore='Forearm.'+k;hand='Hand.'+k
         shoulder,elbow,_=B[upper];wrist=B[fore][1];palm=B[hand][1]
@@ -364,14 +379,14 @@ def garment(look):
                 tube('Sleeve piping.'+k,pts,.24,'Cream',bone)
         # Soft rounded mitt with separate thumb and four rounded finger lobes.
         direction=(V(palm)-V(wrist)).normalized();hc=V(wrist)+direction*3.15
-        oval('Palm.'+k,hc,(3.55,2.55,3.85),'Skin',hand)
+        oval('Palm.'+k,hc,(3.85,2.87,4.12),'Skin',hand)
         for f in range(4):
             px=hc+V(((f-1.5)*1.4,-.20,0))+direction*(2.35+(.7 if f in (1,2) else .10))
             oval('Finger %d.'%f+k,px,(1.07,1.70,2.18),'Skin',hand,n=18,steps=12)
         oval('Thumb.'+k,hc+V((-s*2.8,-1.01,.05)),(1.62,1.65,2.16),'Skin',hand,Quaternion((0,1,0),s*.45),20,12)
         thigh='Thigh.'+k;shin='Shin.'+k;foot='Foot.'+k
         hip,knee,_=B[thigh];ankle=B[shin][1];cx=ankle[0]
-        limb('Leg.'+k,hip,knee,ankle,[5.35,4.93,4.05,3.6,2.65],pants if long else 'Skin',thigh,shin)
+        if not long:limb('Leg.'+k,hip,knee,ankle,[5.35,4.93,4.05,3.6,2.65],pants if long else 'Skin',thigh,shin)
         if long:limb('Trouser leg.'+k,hip,knee,ankle,[5.9,5.4,4.75,4.6,3.72],pants,thigh,shin,0,.96)
         else:
             limb('Shorts.'+k,hip,knee,ankle,[6.3,6.02,5.45,4.6,3.5],pants,thigh,shin,0,.40)
@@ -436,7 +451,7 @@ def studio():
     for name,pos,energy,size in [('Softbox • key',(-.59,-.68,.90),17,.57),('Bounce • fill',(.58,-.37,.58),7,.65),('Edge • overhead',(.25,.52,.74),12,.45)]:
         light=bpy.data.lights.new(name,'AREA');light.energy=energy;light.shape='DISK';light.size=size
         ob=sceneob(name,light,pos);ob.rotation_euler=(target-ob.location).to_track_quat('-Z','Y').to_euler()
-    scene=bpy.context.scene;scene.render.engine='CYCLES';scene.cycles.samples=64;scene.cycles.use_denoising=False;scene.world.color=(.16,.16,.16);scene.render.film_transparent=True
+    scene=bpy.context.scene;scene.render.engine='CYCLES';scene.cycles.samples=128;scene.cycles.max_bounces=4;scene.cycles.sample_clamp_indirect=2;scene.cycles.use_denoising=False;scene.world.color=(.16,.16,.16);scene.render.film_transparent=True
     scene.render.resolution_x=720;scene.render.resolution_y=840;scene.render.resolution_percentage=100;scene.render.fps=24;scene.frame_end=48
     scene.view_settings.view_transform='AgX'
     for screen in bpy.data.screens:
@@ -455,7 +470,7 @@ def build(look):
     global M
     bpy.ops.wm.read_factory_settings(use_empty=True);bpy.context.scene.world=bpy.data.worlds.new('Soft neutral ambient')
     bpy.context.preferences.filepaths.save_version=0
-    M=palette();group('01 • Skeleton');skeleton();face();garment(look);bind_garment_trim();hat(look);props(look);animation();studio()
+    M=palette();group('01 • Skeleton');skeleton();face();garment(look);bind_garment_trim();hat(look);props(look);sculpt.finish(look,rig);animation();studio()
     bpy.context.scene.unit_settings.system='METRIC';bpy.context.scene.unit_settings.length_unit='CENTIMETERS'
     notes=bpy.data.texts.new('START HERE');notes.write('PT Sir / '+look+'\n40 cm bare crown. Camera faces +Y. Press Space to preview the wrist wave.\nChoose PT Sir | FK controls in collection 01. In Pose Mode, use local rotation on the named joints. Use mesh shape keys on Eye.R and Eye.L for blinking.\nFrame 1 is the authored greeting stance. To create a new action, retain a fake user on HELLO before unlinking it.\nProps and headwear are independent collections. Guide and validation records accompany this file.\n')
     bpy.ops.object.select_all(action='DESELECT');rig.select_set(True);bpy.context.view_layer.objects.active=rig

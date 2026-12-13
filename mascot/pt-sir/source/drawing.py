@@ -9,7 +9,7 @@ def f(size,b=False):return ImageFont.truetype('DejaVuSans'+('-Bold' if b else ''
 with tempfile.TemporaryDirectory() as d:
     script="""import bpy,math
 from mathutils import Vector
-s=bpy.context.scene;c=s.camera;t=Vector((0,0,.224));s.render.resolution_x=420;s.render.resolution_y=660;s.render.resolution_percentage=100;c.data.ortho_scale=.528;s.cycles.samples=40
+s=bpy.context.scene;c=s.camera;t=Vector((0,0,.224));s.render.resolution_x=420;s.render.resolution_y=660;s.render.resolution_percentage=100;c.data.ortho_scale=.528;s.cycles.samples=96
 for i in range(3):
  a=i*math.pi/2;c.location=(math.sin(a),-math.cos(a),.224);c.rotation_euler=(t-c.location).to_track_quat('-Z','Y').to_euler()
  s.render.filepath=FOLDER+'/'+str(i)+'.png';bpy.ops.render.render(write_still=True)
@@ -24,7 +24,7 @@ for i in range(3):
         p.text((x+150,top),label,font=f(22,True),fill=wine)
         p.line((x+210,top+36,x+210,top+696),fill='#d6cdbf',width=1)
     def y(z):return round(top+36+330+(56-z)*5)
-    for z,label in [(110,'110'),(100,'100  Crown'),(90,'90'),(84.6,'84.6  Eyes'),(80,'80'),(70,'70'),(62,'62  Chin'),(60,'60'),(50,'50'),(40,'40'),(36,'36  Hip pivot'),(30,'30'),(22,'22  Knee'),(10,'10'),(0,'0  Sole')]:
+    for z,label in [(110,'110'),(100,'100  Crown'),(90,'90'),(82.8,'82.8  Eyes'),(80,'80'),(70,'70'),(57.5,'57.5  Chin'),(60,'60'),(50,'50'),(40,'40'),(31.7,'31.7  Hip pivot'),(30,'30'),(19.3,'19.3  Knee'),(10,'10'),(0,'0  Sole')]:
         p.line((207,y(z),1544,y(z)),fill='#dbcfc0',width=1)
         p.text((44,y(z)-9),label,font=f(15),fill=ink)
     for i,x in enumerate(left):

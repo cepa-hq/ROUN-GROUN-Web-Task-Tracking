@@ -1,0 +1,30 @@
+{
+  "previous": {
+    "chest": {
+      "width": 26.71,
+      "depth": 17.71
+    },
+    "belly": {
+      "width": 26.2,
+      "depth": 19.3
+    },
+    "seat": {
+      "width": 22.5,
+      "depth": 16.0
+    }
+  },
+  "revised": {
+    "chest": {
+      "width": 31.6,
+      "depth": 25.48
+    },
+    "belly": {
+      "width": 34.19,
+      "depth": 30.42
+    },
+    "seat": {
+      "width": 35.06,
+      "depth": 29.28
+    }
+  }
+}

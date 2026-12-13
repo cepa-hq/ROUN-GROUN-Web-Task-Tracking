@@ -8,21 +8,17 @@ Measure from the underside of the trainers to the **bare crown**, with both feet
 
 Use the level orthographic [construction sheet](review/construction-sheet.png) for tracing and the [angle sheet](review/turnarounds.jpg) for rotation. The photographic portraits in [references](references/) establish personality, costume and materials. These numbers are the new 3D construction specification, chosen by interpreting those portraits. They are not measurements of an existing physical puppet.
 
-| Feature | Construction units | How to draw it |
-| --- | ---: | --- |
-| Sole, ankle, knee, hip joints | 0, 7, 22, 36 | Place the ankle under the knee. The trainer extends forward by about 9.5 units from the ankle. |
-| Hip bone centre, spine, upper chest | 32, 44, 56 | Build a gently rounded trunk. The widest clothed chest is about 26.8 units across and 19.3 deep at the belly. |
-| Shoulder joint, neck pivot, head pivot | 60, 63, 67 | Each shoulder pivot is 11 units from centre. Dress over a rounded sleeve cap. |
-| Jaw, head equator, bare crown | 62, 81, 100 | Draw a rounded pear about 34.4 units across at its widest. Maximum depth is about 26.7. Face width increases below the equator. |
-| Eye centres | x ±6.35, z 84.6 | Eyes are about 3.96 wide and 5.2 high. Follow the curvature of the face. Give the dark eyes small lighting-dependent catchlights. |
-| Brows | z 89.1–90.75 | Taper both ends and lift the outer arc. |
-| Moustache | centre near z 79.2, tips z 80 | Two separate outward curls, each extending just over 7 units sideways. |
-| Smile | z 71.3–77.1 | Width 10.7. Keep the corners raised. A small warm tongue sits low in the opening. |
-| Hips, knees, ankles from centre | 6.4, 7.1, 7.3 each side | These are joint locations. They describe a comfortable planted stance. |
-| Beret binding, top of felt | z 91.8–93.7, 102.8 | The dark binding hugs the forehead. The crown leans toward the wearer's right. |
-| Badge and plume | 4.86 disc diameter; plume tip about z 110 | Place the smaller badge over the wearer's left brow. Its full laurel surround is wider than the disc. Let the red feather rise in a single narrow plume. |
+| Landmark | Height in drawing units |
+| --- | ---: |
+| Sole, ankle, knee, hip joint | 0, 6.32, 19.27, 31.70 |
+| Pelvis, spine, upper chest pivots | 28.07, 39.21, 51.21 |
+| Shoulder, neck, head pivots | 55.41, 58.62, 62.97 |
+| Chin, eye centres, bare crown | 57.54, 82.79, 100 |
+| Beret binding, crown of felt, plume tip | 90.97–93.11, about 103, about 110 |
 
-**For exact cross-sections**, take q = (z − 81) / 19 between −1 and +1. At that height the head's horizontal half-width is 16.9 × √(1 − q²) × (1 − 0.19q), and its front-to-back half-depth is 13.25 × √(1 − q²) × (1 − 0.11q). Draw an ellipse through those extents. This preserves the profile and rear volume at any scale. In Blender, +Z is up, the face points toward −Y and the wearer's right hand is on the viewer's left.
+Trace the torso from both the front and the side before placing the arms. At the chest the tracksuit master measures **31.60 units across × 25.48 deep**, at the belly **34.19 × 30.42**, and at the seat **35.06 × 29.28**. These garment cross-sections set the drawing targets at any scale. Round the belly forward, carry the seat behind the hip and taper the fuller calves into the ankles. Follow the back curve continuously from the sides. Use the [front, profile and rear comparison](review/before-after.jpg) to check the silhouette.
+
+For a precise reconstruction, use the base sections in [build.py](source/build.py) with the shared shape mapping in [sculpt.py](source/sculpt.py). In Blender, +Z is up and the face points toward −Y. The wearer's right hand is on the viewer's left in a front view.
 
 ## Colour, finish and insignia
 
@@ -30,10 +26,10 @@ These are base material colours in sRGB. Lighting and colour management determin
 
 | Part | Colour | Finish |
 | --- | --- | --- |
-| Tracksuit | wine #733840, cuffs #602E39 | Soft cotton with fine surface texture and ivory piping |
-| Face and hands | warm cream #F2DCC0 | Matte puppet surface with soft highlights |
+| Tracksuit | wine #873F49, cuffs #713440 | Smooth satin with broad highlights and ivory piping |
+| Face and hands | warm cream #F7DFC2 | Smooth puppet surface with soft highlights |
 | Moustache / eyes | #472C25 / #33251F | Soft moustache, glossier oval eyes |
-| Beret and plume | forest #273D32, crimson #AD2734 | Felt cap and slender feather barbs |
+| Beret and plume | forest #304C3B, crimson #BE3342 | Felt cap and slender feather barbs |
 | Badge | brass #D6AA58 | Polished solid disc with a darker recessed floor; original lowercase wordmark split into two lines. Brass laurel leaves frame the disc. |
 | Footwear and trim | ivory #F6EEDA, champagne #EEE1C4 | Rounded trainers, matte rubber sole and visible laces |
 | Rainwear and camp | marigold #DEA934, olive #5C6346 | Rain shell and boots; checked cloth, knitwear and walking boots for camp |
@@ -51,4 +47,4 @@ Retain the small RG chest embroidery. The cap spells **roun** over **groun**. Th
 | monsoon | Marigold toggle raincoat, wine trousers and rubber boots | Lined hood with a finished back seam |
 | camp | Wine checked overshirt, ochre jumper, olive trousers and boots | Pom-pom beanie and lantern |
 
-The reference photos primarily establish front and three-quarter views. This first model proposes the back of the head, jacket yokes, hood seam, hat profiles, prop backs and shoe heels. Review them in the turnaround before appointing them as final brand standards.
+The reference photos primarily establish front and three-quarter views. The 3D model establishes the back of the head, jacket yokes, hood seam, hat profiles, prop backs and shoe heels. Review them in the turnaround before appointing them as final brand standards.

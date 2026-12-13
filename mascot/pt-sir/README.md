@@ -2,6 +2,7 @@
 
 Open **[the tracksuit master](models/pt-sir-tracksuit.blend)** in Blender 4.3.2 or compatible later Blender. Each of the [five wardrobe models](models/) is a standalone native file with its own full geometry, materials, studio, camera and identically named FK skeleton. The source has no external texture dependency. The kit is ready for posing, animation and 360° design review.
 
+- [Previous and revised silhouettes](review/before-after.jpg) and [measured chest, belly and seat sections](review/silhouette-measurements.json)
 - [Construction sheet](review/construction-sheet.png) and [drawing measurements](BRAND.md)
 - [Six models together](review/wardrobe.jpg), [48-view review](review/turnarounds.jpg) and [master camera orbit](review/master-turntable.mp4)
 - [Verification and design decisions](VERIFICATION.md) and [machine-readable measurements](review/checks.json)

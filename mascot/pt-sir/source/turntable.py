@@ -6,7 +6,7 @@ root=Path(__file__).resolve().parents[1]
 bpy.ops.wm.open_mainfile(filepath=str(root/'models/pt-sir-tracksuit.blend'))
 s=bpy.context.scene
 s.render.resolution_x=480;s.render.resolution_y=540;s.render.resolution_percentage=100
-s.cycles.samples=28;s.render.film_transparent=False
+s.cycles.samples=64;s.render.film_transparent=False
 target=Vector((0,0,.22))
 with tempfile.TemporaryDirectory() as folder:
     for i in range(96):

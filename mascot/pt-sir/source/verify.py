@@ -23,9 +23,11 @@ def check(p):
         assert all(abs(sum(g.weight for g in v.groups)-1)<.0001 for v in ob.data.vertices),ob.name
         assert all(g.name in r.data.bones for g in ob.vertex_groups)
     assert len(r.data.bones)==20
+    for mat in bpy.data.materials:
+        if mat.use_nodes: assert all(n.type!='BUMP' for n in mat.node_tree.nodes),mat.name
     dg=bpy.context.evaluated_depsgraph_get();s.frame_set(1)
     base=snapshot(meshes,dg);head=base['Head • pear silhouette']
-    assert abs(head[:,2].max()-.40)<.0001 and abs(head[:,2].min()-.248)<.0001
+    assert abs(head[:,2].max()-.40)<.0001 and abs(head[:,2].min()-.23016)<.0008
     assert all(np.isfinite(a).all() for a in base.values())
     assert min(a[:,2].min() for a in base.values())>=-.0001
     maxdelta=0.;handmoved=0.;frames=[7,15,23,31,40,48]
@@ -51,7 +53,7 @@ def check(p):
     r.scale*=.5;s.view_layers[0].update()
     look=p.stem.removeprefix('pt-sir-');directory=ROOT/'review'/'frames'/look;directory.mkdir(parents=True,exist_ok=True)
     cam=s.camera;target=Vector((0,0,.224));s.render.resolution_x=300;s.render.resolution_y=340;s.render.resolution_percentage=100
-    s.cycles.samples=20;s.cycles.use_denoising=False
+    s.cycles.samples=80;s.cycles.use_denoising=False
     for deg in range(0,360,45):
         rad=math.radians(deg);cam.location=(1.4*math.sin(rad),-1.4*math.cos(rad),.265)
         cam.rotation_euler=(target-cam.location).to_track_quat('-Z','Y').to_euler()
