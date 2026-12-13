@@ -1,0 +1,182 @@
+[
+  {
+    "file": "pt-sir-camp.blend",
+    "sha256": "c353cc6309f5ac4b9593c3fff4cb61df726b2a92c30639f674754f8baaacff2c",
+    "mesh_objects": 129,
+    "faces": 26012,
+    "bones": 20,
+    "bare_crown_metres": 0.4,
+    "wave_frames": [
+      7,
+      15,
+      23,
+      31,
+      40,
+      48
+    ],
+    "max_non_wrist_displacement_metres": 0.0,
+    "max_palm_displacement_mm": 7.3,
+    "arm_knee_head_blink_and_scale": "passed",
+    "azimuths_degrees": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "external_paths": []
+  },
+  {
+    "file": "pt-sir-cricket.blend",
+    "sha256": "99ffbabbdc6326c718cd4b1eac0d7304703a2a546193d1fa2d11ee5f34b6452d",
+    "mesh_objects": 55,
+    "faces": 23346,
+    "bones": 20,
+    "bare_crown_metres": 0.4,
+    "wave_frames": [
+      7,
+      15,
+      23,
+      31,
+      40,
+      48
+    ],
+    "max_non_wrist_displacement_metres": 0.0,
+    "max_palm_displacement_mm": 7.3,
+    "arm_knee_head_blink_and_scale": "passed",
+    "azimuths_degrees": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "external_paths": []
+  },
+  {
+    "file": "pt-sir-monsoon.blend",
+    "sha256": "c37e160874e810780599130df68ef7df2cbffe5b1ada8ab2572519c5f8d42681",
+    "mesh_objects": 59,
+    "faces": 23992,
+    "bones": 20,
+    "bare_crown_metres": 0.4,
+    "wave_frames": [
+      7,
+      15,
+      23,
+      31,
+      40,
+      48
+    ],
+    "max_non_wrist_displacement_metres": 0.0,
+    "max_palm_displacement_mm": 7.3,
+    "arm_knee_head_blink_and_scale": "passed",
+    "azimuths_degrees": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "external_paths": []
+  },
+  {
+    "file": "pt-sir-presenter.blend",
+    "sha256": "cae47c84baaac1e6076de87dd9b29282d791dada4213ee93f47b0323be141e9d",
+    "mesh_objects": 134,
+    "faces": 26962,
+    "bones": 20,
+    "bare_crown_metres": 0.4,
+    "wave_frames": [
+      7,
+      15,
+      23,
+      31,
+      40,
+      48
+    ],
+    "max_non_wrist_displacement_metres": 0.0,
+    "max_palm_displacement_mm": 7.3,
+    "arm_knee_head_blink_and_scale": "passed",
+    "azimuths_degrees": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "external_paths": []
+  },
+  {
+    "file": "pt-sir-sports-day.blend",
+    "sha256": "f2ac11fed1e20e740054b49c28cc0bdbcd8f10497c2e0cd84f21e2505aa60548",
+    "mesh_objects": 160,
+    "faces": 34308,
+    "bones": 20,
+    "bare_crown_metres": 0.4,
+    "wave_frames": [
+      7,
+      15,
+      23,
+      31,
+      40,
+      48
+    ],
+    "max_non_wrist_displacement_metres": 0.0,
+    "max_palm_displacement_mm": 7.3,
+    "arm_knee_head_blink_and_scale": "passed",
+    "azimuths_degrees": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "external_paths": []
+  },
+  {
+    "file": "pt-sir-tracksuit.blend",
+    "sha256": "b971d7afc5500da42ee599a18c7caa1c5a7cd6482600c83349f347c976cfe7e8",
+    "mesh_objects": 144,
+    "faces": 29810,
+    "bones": 20,
+    "bare_crown_metres": 0.4,
+    "wave_frames": [
+      7,
+      15,
+      23,
+      31,
+      40,
+      48
+    ],
+    "max_non_wrist_displacement_metres": 0.0,
+    "max_palm_displacement_mm": 7.3,
+    "arm_knee_head_blink_and_scale": "passed",
+    "azimuths_degrees": [
+      0,
+      45,
+      90,
+      135,
+      180,
+      225,
+      270,
+      315
+    ],
+    "external_paths": []
+  }
+]
